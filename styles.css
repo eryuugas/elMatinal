@@ -96,3 +96,8 @@ table, caption { background: #fff; }
 caption { padding: .6rem; }
 footer { max-width: none; background: var(--ink); color: #fff; border: 0; }
 @media (max-width: 800px) { .lead { grid-template-columns: minmax(0, 1fr); } }
+
+/* Móvil: la portadilla de apertura no debe ensanchar la página */
+.lead > * { min-width: 0; }
+.lead .cover { width: 100%; }
+@media (max-width: 800px) { .lead .cover { height: auto; min-height: 0; } }
