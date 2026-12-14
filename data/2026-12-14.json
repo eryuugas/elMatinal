@@ -1,0 +1,951 @@
+{
+  "fecha": "2026-12-14",
+  "secciones": {
+    "sporting": {
+      "noticias": [
+        {
+          "titular": "El Sporting se olvida de ganar: seis partidos sin victoria y 393 minutos sin gol",
+          "resumen": "El empate sin goles del domingo en Ipurúa prolonga la mala racha rojiblanca: el Sporting no gana desde el 1 de noviembre en Ceuta y suma tres puntos de los últimos 18. El equipo encadena cuatro partidos sin marcar y queda a cinco puntos del sexto puesto, que ocupa el Burgos. Le quedan dos citas antes del parón: la Copa en Cádiz el jueves y el Leganés en El Molinón.",
+          "fuente": "Cadena SER",
+          "enlace": "https://cadenaser.com/asturias/2026/12/14/el-sporting-se-olvida-de-ganar-ser-gijon/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El Sporting cae al 12.º puesto tras Ipurúa, con Sarco lesionado y Ferrari sancionado",
+          "resumen": "Con la jornada 18 completada salvo el partido del lunes, el Sporting es duodécimo con 25 puntos, empatado con Oviedo y Valladolid. Sarco se retiró con molestias en el gemelo antes de la media hora y su sustituto, Ferrari, fue expulsado por una chilena y se perderá el duelo ante el Leganés. Gelabert y Antonio Casas reaparecieron unos minutos tras sus lesiones.",
+          "fuente": "La Rula Digital",
+          "enlace": "https://laruladigital.es/deportes/sporting-seis-partidos-sin-ganar-393-minutos-sin-gol-sarco-ferrari-bajas-cadiz-leganes/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Larcamón califica de «inadmisible» la roja a Ferrari y lamenta la falta de contundencia",
+          "resumen": "El técnico, que siguió el partido desde la grada por sanción y con fiebre, valoró la primera parte del equipo pero criticó la expulsión de Ferrari cuando el Sporting jugaba con uno más tras la roja a Arbilla. Larcamón admitió que con la plantilla confeccionada le parecía impensable tener tan poco gol. También aseguró que el equipo tiene obligación de ganar al Leganés para cerrar el año.",
+          "fuente": "La Nueva España",
+          "enlace": "https://lne.josefalcon.net/sporting/2026/12/13/larcamon-ve-inadmisible-roja-ferrari-137444720.html",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Yáñez sostiene al Sporting en otro día sin goles",
+          "resumen": "Rubén Yáñez fue el mejor de los rojiblancos en Ipurúa, con varias intervenciones de mérito que evitaron la derrota. El Sporting completó su décimo partido de la temporada sin marcar y es el tercer equipo que menos goles lleva en la categoría, con 16. En cambio, la defensa mejoró: es el octavo equipo que menos encaja, con 20 tantos en contra.",
+          "fuente": "AS",
+          "enlace": "https://as.com/futbol/aprobados-y-suspensos-sportinguistas-otro-dia-sin-goles-f202612-n/",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ],
+      "clasificacion": []
+    },
+    "primera": {
+      "noticias": [
+        {
+          "titular": "El Real Madrid golea 5-0 a Osasuna y se mantiene a ocho puntos del líder",
+          "resumen": "El equipo de Mourinho despidió el año en el Bernabéu con una manita la noche del domingo: Mbappé abrió de penalti y tras el descanso marcaron Bernardo Silva, Güler, Vinícius y Carlos Espí. Osasuna no disparó entre los tres palos en todo el partido. El Madrid suma 40 puntos y sigue segundo, a ocho del Barcelona.",
+          "fuente": "OneFootball",
+          "enlace": "https://onefootball.com/es/noticias/real-madrid-5-0-osasuna-fiesta-para-despedir-el-ano-en-el-bernabeu-43956240",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El Barcelona arrasa en Málaga (0-6) y sigue líder intratable",
+          "resumen": "Dobletes de Fermín López y Gabriel Jesús, un penalti de Raphinha y un tanto de Adeyemi firmaron el sábado la goleada azulgrana en La Rosaleda. El Barça lidera con 48 puntos en 17 partidos, con 68 goles a favor. El Málaga continúa colista con 5 puntos y todavía no ha ganado en toda la temporada.",
+          "fuente": "Cadena SER",
+          "enlace": "https://cadenaser.com/andalucia/2026/12/12/el-malaga-con-mucho-corazon-y-carencias-cae-goleado-ante-un-poderoso-barcelona-0-6-ser-malaga/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El Atlético tropieza otra vez: el Valencia le empata dos veces en el Metropolitano (2-2)",
+          "resumen": "El Atlético se adelantó dos veces el domingo, con un gol en propia puerta de Copete y una falta de Grimaldo, pero Sadiq y Danjuma igualaron para el Valencia antes del descanso. Los de Simeone encadenan tres jornadas sin ganar y quedan terceros con 35 puntos, a trece del liderato. Ni la expulsión de Hugo Duro en el 87 les permitió llevarse el partido.",
+          "fuente": "diariodia.es",
+          "enlace": "https://diariodia.es/2026/12/13/el-atletico-no-sale-del-tunel/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "La Real Sociedad vuelve a ganar y deja al Getafe en descenso (2-0)",
+          "resumen": "Un golazo de Carlos Soler y un penalti de Oyarzabal dieron el domingo a la Real su primera victoria liguera tras cuatro derrotas seguidas. Los txuri-urdin suben al sexto puesto con 25 puntos y vuelven a zona europea. El Getafe, con solo ocho goles en 16 jornadas, cierra la jornada en puestos de descenso con 13 puntos.",
+          "fuente": "AS",
+          "enlace": "https://as.com/futbol/primera/la-real-vuelve-a-sonreir-para-cerrar-el-ano-en-anoeta-y-deja-tocado-al-getafe-f202612-n/",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ],
+      "clasificacion": [
+        {
+          "posicion": 1,
+          "equipo": "Barcelona",
+          "puntos": 48,
+          "jugados": 17,
+          "ganados": 16,
+          "empatados": 0,
+          "perdidos": 1
+        },
+        {
+          "posicion": 2,
+          "equipo": "Real Madrid",
+          "puntos": 40,
+          "jugados": 17,
+          "ganados": 13,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 3,
+          "equipo": "Atlético de Madrid",
+          "puntos": 35,
+          "jugados": 17,
+          "ganados": 11,
+          "empatados": 2,
+          "perdidos": 4
+        },
+        {
+          "posicion": 4,
+          "equipo": "Betis",
+          "puntos": 31,
+          "jugados": 16,
+          "ganados": 9,
+          "empatados": 4,
+          "perdidos": 3
+        },
+        {
+          "posicion": 5,
+          "equipo": "Sevilla",
+          "puntos": 26,
+          "jugados": 16,
+          "ganados": 7,
+          "empatados": 5,
+          "perdidos": 4
+        },
+        {
+          "posicion": 6,
+          "equipo": "Real Sociedad",
+          "puntos": 25,
+          "jugados": 17,
+          "ganados": 8,
+          "empatados": 1,
+          "perdidos": 8
+        },
+        {
+          "posicion": 7,
+          "equipo": "Athletic Club",
+          "puntos": 24,
+          "jugados": 16,
+          "ganados": 6,
+          "empatados": 6,
+          "perdidos": 4
+        },
+        {
+          "posicion": 8,
+          "equipo": "Villarreal",
+          "puntos": 24,
+          "jugados": 16,
+          "ganados": 7,
+          "empatados": 3,
+          "perdidos": 6
+        },
+        {
+          "posicion": 9,
+          "equipo": "Alavés",
+          "puntos": 21,
+          "jugados": 16,
+          "ganados": 5,
+          "empatados": 6,
+          "perdidos": 5
+        },
+        {
+          "posicion": 10,
+          "equipo": "Racing de Santander",
+          "puntos": 21,
+          "jugados": 16,
+          "ganados": 6,
+          "empatados": 3,
+          "perdidos": 7
+        },
+        {
+          "posicion": 11,
+          "equipo": "Deportivo",
+          "puntos": 19,
+          "jugados": 16,
+          "ganados": 4,
+          "empatados": 7,
+          "perdidos": 5
+        },
+        {
+          "posicion": 12,
+          "equipo": "Osasuna",
+          "puntos": 19,
+          "jugados": 16,
+          "ganados": 5,
+          "empatados": 4,
+          "perdidos": 7
+        },
+        {
+          "posicion": 13,
+          "equipo": "Rayo Vallecano",
+          "puntos": 18,
+          "jugados": 16,
+          "ganados": 5,
+          "empatados": 3,
+          "perdidos": 8
+        },
+        {
+          "posicion": 14,
+          "equipo": "Espanyol",
+          "puntos": 17,
+          "jugados": 15,
+          "ganados": 4,
+          "empatados": 5,
+          "perdidos": 6
+        },
+        {
+          "posicion": 15,
+          "equipo": "Valencia",
+          "puntos": 17,
+          "jugados": 16,
+          "ganados": 4,
+          "empatados": 5,
+          "perdidos": 7
+        },
+        {
+          "posicion": 16,
+          "equipo": "Celta",
+          "puntos": 13,
+          "jugados": 15,
+          "ganados": 2,
+          "empatados": 7,
+          "perdidos": 6
+        },
+        {
+          "posicion": 17,
+          "equipo": "Levante",
+          "puntos": 13,
+          "jugados": 16,
+          "ganados": 2,
+          "empatados": 7,
+          "perdidos": 7
+        },
+        {
+          "posicion": 18,
+          "equipo": "Getafe",
+          "puntos": 13,
+          "jugados": 16,
+          "ganados": 3,
+          "empatados": 4,
+          "perdidos": 9
+        },
+        {
+          "posicion": 19,
+          "equipo": "Elche",
+          "puntos": 12,
+          "jugados": 16,
+          "ganados": 2,
+          "empatados": 6,
+          "perdidos": 8
+        },
+        {
+          "posicion": 20,
+          "equipo": "Málaga",
+          "puntos": 5,
+          "jugados": 16,
+          "ganados": 0,
+          "empatados": 5,
+          "perdidos": 11
+        }
+      ]
+    },
+    "segunda": {
+      "noticias": [
+        {
+          "titular": "El Castellón golea en Córdoba (1-4) y se escapa como líder de Segunda",
+          "resumen": "El líder remontó el domingo en El Arcángel, donde no ganaba desde 1976: Percan adelantó al Córdoba, pero Nieto empató antes del descanso y Suero, Jakobsen y Camara sentenciaron en la segunda parte. El Castellón suma 43 puntos, cuatro más que el Almería y once más que el Granada. Es el equipo menos goleado de la categoría, con solo seis tantos en contra.",
+          "fuente": "Cadena SER",
+          "enlace": "https://cadenaser.com/comunitat-valenciana/2026/12/13/ni-la-historia-puede-con-este-castellon-el-conjunto-albinegro-golea-1-4-en-cordoba-y-es-todavia-mas-lider-de-segunda-radio-castellon/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Un doblete de Arnu da al Valladolid el triunfo ante el Tenerife (2-1)",
+          "resumen": "Adrián Arnuncio marcó los dos goles locales en la primera parte del partido del domingo en Zorrilla. El Tenerife recortó de penalti por medio de Gomis en la jugada de la expulsión de Clerc, pero no supo aprovechar más de media hora en superioridad. El Valladolid sube al décimo puesto con 25 puntos, empatado con Oviedo y Sporting, y el Tenerife cae al decimotercero con 23.",
+          "fuente": "eM30",
+          "enlace": "https://www.emesa-m30.es/valladolid-tenerife-2-1-arnu-zorrilla/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El Oviedo de Raúl sufre y logra su primera victoria ante la Real Sociedad B (2-1)",
+          "resumen": "Carlos Fernández adelantó al Oviedo de cabeza antes del descanso y Chaira amplió la ventaja aprovechando un error de la zaga visitante. La expulsión de Carlos Domínguez y el gol de falta de Mariezkurrena metieron el miedo en el Tartiere, pero Escandell aseguró los tres puntos en el añadido. Es el primer triunfo de Raúl González al quinto intento y deja al Oviedo undécimo con 25 puntos.",
+          "fuente": "FútbolAsturiano.es",
+          "enlace": "https://www.futbolasturiano.es/evento/real-oviedo-real-sociedad-b-3/",
+          "imagen": "https://futbolasturiano-media.fra1.cdn.digitaloceanspaces.com/8d90dd52059a83a2a039e46f2e3c9954-300x200.jpeg",
+          "credito_imagen": "FútbolAsturiano.es"
+        },
+        {
+          "titular": "El Mallorca gana con diez al Burgos y se afianza en zona de play-off (1-0)",
+          "resumen": "Un cabezazo de John Donald a la salida de un córner de Pablo Torre decidió el domingo el partido de Son Moix. El Mallorca jugó los últimos veinte minutos con uno menos por la expulsión de Adrián Fuentes, pero resistió el empuje burgalés con Tenas como sostén. Los bermellones son quintos con 31 puntos y el Burgos conserva la sexta plaza con 30.",
+          "fuente": "Burgosdeporte.com",
+          "enlace": "https://www.burgosdeporte.com/?p=163620",
+          "imagen": "https://www.burgosdeporte.com/wp-content/uploads/2026/12/8f626436eac929937f1d7e5db8d12f31.jpeg",
+          "credito_imagen": "LaLiga Hypermotion"
+        }
+      ],
+      "clasificacion": [
+        {
+          "posicion": 1,
+          "equipo": "Castellón",
+          "puntos": 43,
+          "jugados": 18,
+          "ganados": 13,
+          "empatados": 4,
+          "perdidos": 1
+        },
+        {
+          "posicion": 2,
+          "equipo": "Almería",
+          "puntos": 39,
+          "jugados": 18,
+          "ganados": 12,
+          "empatados": 3,
+          "perdidos": 3
+        },
+        {
+          "posicion": 3,
+          "equipo": "Granada",
+          "puntos": 32,
+          "jugados": 18,
+          "ganados": 9,
+          "empatados": 5,
+          "perdidos": 4
+        },
+        {
+          "posicion": 4,
+          "equipo": "Girona",
+          "puntos": 31,
+          "jugados": 18,
+          "ganados": 9,
+          "empatados": 4,
+          "perdidos": 5
+        },
+        {
+          "posicion": 5,
+          "equipo": "Mallorca",
+          "puntos": 31,
+          "jugados": 18,
+          "ganados": 8,
+          "empatados": 7,
+          "perdidos": 3
+        },
+        {
+          "posicion": 6,
+          "equipo": "Burgos",
+          "puntos": 30,
+          "jugados": 18,
+          "ganados": 9,
+          "empatados": 3,
+          "perdidos": 6
+        },
+        {
+          "posicion": 7,
+          "equipo": "Eibar",
+          "puntos": 29,
+          "jugados": 18,
+          "ganados": 8,
+          "empatados": 5,
+          "perdidos": 5
+        },
+        {
+          "posicion": 8,
+          "equipo": "Córdoba",
+          "puntos": 29,
+          "jugados": 18,
+          "ganados": 9,
+          "empatados": 2,
+          "perdidos": 7
+        },
+        {
+          "posicion": 9,
+          "equipo": "Las Palmas",
+          "puntos": 27,
+          "jugados": 18,
+          "ganados": 8,
+          "empatados": 3,
+          "perdidos": 7
+        },
+        {
+          "posicion": 10,
+          "equipo": "Real Valladolid",
+          "puntos": 25,
+          "jugados": 18,
+          "ganados": 7,
+          "empatados": 4,
+          "perdidos": 7
+        },
+        {
+          "posicion": 11,
+          "equipo": "Real Oviedo",
+          "puntos": 25,
+          "jugados": 18,
+          "ganados": 7,
+          "empatados": 4,
+          "perdidos": 7
+        },
+        {
+          "posicion": 12,
+          "equipo": "Sporting de Gijón",
+          "puntos": 25,
+          "jugados": 18,
+          "ganados": 7,
+          "empatados": 4,
+          "perdidos": 7,
+          "destacado": true
+        },
+        {
+          "posicion": 13,
+          "equipo": "CD Tenerife",
+          "puntos": 23,
+          "jugados": 18,
+          "ganados": 5,
+          "empatados": 8,
+          "perdidos": 5
+        },
+        {
+          "posicion": 14,
+          "equipo": "Sabadell",
+          "puntos": 22,
+          "jugados": 18,
+          "ganados": 4,
+          "empatados": 10,
+          "perdidos": 4
+        },
+        {
+          "posicion": 15,
+          "equipo": "Eldense",
+          "puntos": 21,
+          "jugados": 17,
+          "ganados": 6,
+          "empatados": 3,
+          "perdidos": 8
+        },
+        {
+          "posicion": 16,
+          "equipo": "Leganés",
+          "puntos": 20,
+          "jugados": 18,
+          "ganados": 5,
+          "empatados": 5,
+          "perdidos": 8
+        },
+        {
+          "posicion": 17,
+          "equipo": "Albacete",
+          "puntos": 18,
+          "jugados": 18,
+          "ganados": 5,
+          "empatados": 3,
+          "perdidos": 10
+        },
+        {
+          "posicion": 18,
+          "equipo": "Andorra",
+          "puntos": 17,
+          "jugados": 17,
+          "ganados": 5,
+          "empatados": 2,
+          "perdidos": 10
+        },
+        {
+          "posicion": 19,
+          "equipo": "Celta Fortuna",
+          "puntos": 16,
+          "jugados": 18,
+          "ganados": 3,
+          "empatados": 7,
+          "perdidos": 8
+        },
+        {
+          "posicion": 20,
+          "equipo": "Real Sociedad B",
+          "puntos": 16,
+          "jugados": 18,
+          "ganados": 4,
+          "empatados": 4,
+          "perdidos": 10
+        },
+        {
+          "posicion": 21,
+          "equipo": "Cádiz",
+          "puntos": 15,
+          "jugados": 18,
+          "ganados": 3,
+          "empatados": 6,
+          "perdidos": 9
+        },
+        {
+          "posicion": 22,
+          "equipo": "Ceuta",
+          "puntos": 7,
+          "jugados": 18,
+          "ganados": 1,
+          "empatados": 4,
+          "perdidos": 13
+        }
+      ]
+    },
+    "champions": {
+      "noticias": [
+        {
+          "titular": "El Madrid y el Barça, a tres victorias de una final de Champions histórica en el Metropolitano",
+          "resumen": "Tras seis jornadas, el Real Madrid lidera la fase liga con 18 puntos y el Barcelona es segundo con 15. Si ambos terminan entre los dos primeros, quedarían en lados opuestos del cuadro y solo podrían encontrarse en la final del 5 de junio de 2027 en el Metropolitano. Al Madrid le basta ganar uno de sus dos partidos restantes; el Barça necesita ganar los dos.",
+          "fuente": "OneFootball",
+          "enlace": "https://onefootball.com/es/noticias/el-barca-y-el-real-madrid-estan-a-tres-victorias-de-una-final-historica-de-champions-en-el-metropolitano-43946862",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Jornada 6: pleno español con tres equipos en el top 8 y la Champions en pausa hasta enero",
+          "resumen": "La última jornada europea, disputada el 8 y 9 de diciembre, dejó al Real Madrid líder con pleno de victorias tras ganar 2-4 al Arsenal, al Barcelona segundo tras vencer 2-1 al Manchester City y al Betis quinto. Villarreal y Atlético están en zona de eliminatoria previa. La competición no vuelve hasta el 19 y 20 de enero de 2027.",
+          "fuente": "eM30",
+          "enlace": "https://www.emesa-m30.es/champions-league-jornada-6-equipos-espanoles/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Alkorta avisa al Madrid: para ganar la Champions necesitará a Vinícius al cien por cien",
+          "resumen": "Tras la goleada liguera del domingo ante Osasuna, Rafa Alkorta advirtió en Carrusel Canalla de que el Real Madrid necesitará recuperar la mejor versión de Vinícius, suplente ahora de Diomande, si quiere ganar la Champions. El exfutbolista insistió en que, con tanta temporada por delante, el equipo necesita a todos sus jugadores enchufados.",
+          "fuente": "Cadena SER",
+          "enlace": "https://cadenaser.com/nacional/2026/12/14/le-van-a-necesitar-alkorta-advierte-de-la-importancia-de-tener-a-todos-los-jugadores-del-madrid-enchufados-para-ganar-la-champions-cadena-ser/",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ],
+      "clasificacion": [
+        {
+          "posicion": 1,
+          "equipo": "Real Madrid",
+          "puntos": 18,
+          "jugados": 6,
+          "ganados": 6,
+          "empatados": 0,
+          "perdidos": 0
+        },
+        {
+          "posicion": 2,
+          "equipo": "FC Barcelona",
+          "puntos": 15,
+          "jugados": 6,
+          "ganados": 5,
+          "empatados": 0,
+          "perdidos": 1
+        },
+        {
+          "posicion": 3,
+          "equipo": "Paris Saint-Germain",
+          "puntos": 14,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 2,
+          "perdidos": 0
+        },
+        {
+          "posicion": 4,
+          "equipo": "Como",
+          "puntos": 13,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 1,
+          "perdidos": 1
+        },
+        {
+          "posicion": 5,
+          "equipo": "Real Betis",
+          "puntos": 13,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 1,
+          "perdidos": 1
+        },
+        {
+          "posicion": 6,
+          "equipo": "Borussia Dortmund",
+          "puntos": 13,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 1,
+          "perdidos": 1
+        },
+        {
+          "posicion": 7,
+          "equipo": "Liverpool",
+          "puntos": 12,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 0,
+          "perdidos": 2
+        },
+        {
+          "posicion": 8,
+          "equipo": "Sporting CP",
+          "puntos": 11,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 2,
+          "perdidos": 1
+        },
+        {
+          "posicion": 9,
+          "equipo": "Arsenal",
+          "puntos": 11,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 2,
+          "perdidos": 1
+        },
+        {
+          "posicion": 10,
+          "equipo": "Aston Villa",
+          "puntos": 10,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 1,
+          "perdidos": 2
+        },
+        {
+          "posicion": 11,
+          "equipo": "Manchester City",
+          "puntos": 10,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 1,
+          "perdidos": 2
+        },
+        {
+          "posicion": 12,
+          "equipo": "Galatasaray",
+          "puntos": 10,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 1,
+          "perdidos": 2
+        },
+        {
+          "posicion": 13,
+          "equipo": "Inter",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 14,
+          "equipo": "Porto",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 15,
+          "equipo": "Club Brugge",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 16,
+          "equipo": "Villarreal",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 17,
+          "equipo": "Fenerbahçe",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 3,
+          "perdidos": 1
+        },
+        {
+          "posicion": 18,
+          "equipo": "Bayern München",
+          "puntos": 8,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 2,
+          "perdidos": 2
+        },
+        {
+          "posicion": 19,
+          "equipo": "Atlético de Madrid",
+          "puntos": 8,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 2,
+          "perdidos": 2
+        },
+        {
+          "posicion": 20,
+          "equipo": "Manchester United",
+          "puntos": 8,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 2,
+          "perdidos": 2
+        },
+        {
+          "posicion": 21,
+          "equipo": "Shakhtar Donetsk",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 22,
+          "equipo": "LASK",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 23,
+          "equipo": "Stuttgart",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 24,
+          "equipo": "Viking",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 25,
+          "equipo": "Napoli",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 26,
+          "equipo": "RB Leipzig",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 27,
+          "equipo": "Lille",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 28,
+          "equipo": "Bodø/Glimt",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 29,
+          "equipo": "Roma",
+          "puntos": 6,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 3,
+          "perdidos": 2
+        },
+        {
+          "posicion": 30,
+          "equipo": "Lens",
+          "puntos": 6,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 0,
+          "perdidos": 4
+        },
+        {
+          "posicion": 31,
+          "equipo": "PSV Eindhoven",
+          "puntos": 5,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 2,
+          "perdidos": 3
+        },
+        {
+          "posicion": 32,
+          "equipo": "Slavia Praha",
+          "puntos": 4,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 1,
+          "perdidos": 4
+        },
+        {
+          "posicion": 33,
+          "equipo": "AEK Atenas",
+          "puntos": 4,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 1,
+          "perdidos": 4
+        },
+        {
+          "posicion": 34,
+          "equipo": "Feyenoord",
+          "puntos": 3,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 0,
+          "perdidos": 5
+        },
+        {
+          "posicion": 35,
+          "equipo": "Sabah",
+          "puntos": 3,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 0,
+          "perdidos": 5
+        },
+        {
+          "posicion": 36,
+          "equipo": "Slovan Bratislava",
+          "puntos": 0,
+          "jugados": 6,
+          "ganados": 0,
+          "empatados": 0,
+          "perdidos": 6
+        }
+      ]
+    },
+    "copa": {
+      "noticias": [
+        {
+          "titular": "El Sporting se juega los octavos de Copa el jueves en Cádiz",
+          "resumen": "El Cádiz–Sporting de dieciseisavos se disputa el jueves 17 a las 19:00 en el Nuevo Mirandilla, a partido único con prórroga y penaltis si hay empate, y se podrá ver en Movistar Plus+ Deportes. El Cádiz llega a esta ronda por primera vez desde 2021-22, mientras que el Sporting busca un respiro copero en plena mala racha liguera.",
+          "fuente": "Cadismo Digital",
+          "enlace": "https://cadismodigital.com/cadiz-cf-sporting-de-gijon-de-copa-jueves-17-de-diciembre-a-las-1900-en-el-nuevo-mirandilla/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Semana de Copa: los dieciseisavos se juegan de martes a jueves a partido único",
+          "resumen": "La ronda arranca este martes con el Zaragoza–Barcelona como duelo estrella y sigue el miércoles con el Arosa–Atlético, antes de cerrarse el jueves con el Cádiz–Sporting, el Granada–Athletic y el Real Ávila–Real Madrid. Todas las eliminatorias son a partido único en casa del equipo de menor categoría, con prórroga y penaltis si hace falta.",
+          "fuente": "OneFootball",
+          "enlace": "https://onefootball.com/es/noticias/copa-del-rey-todos-los-cruces-de-dieciseisavos-de-esta-semana-con-dias-y-horarios-43958585",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El Barça debuta en Copa en Zaragoza sin Pedri ni Lamine Yamal",
+          "resumen": "El líder de LaLiga estrena la Copa este martes a las 21:00 en el Ibercaja Estadio ante el Real Zaragoza, de Primera Federación, en abierto por La 1 y TV3. Hansi Flick no podrá contar con Pedri, Xavi Espart ni Lamine Yamal, y deberá medir cargas sin perder competitividad en una eliminatoria a una sola noche.",
+          "fuente": "OneFootball",
+          "enlace": "https://onefootball.com/es/noticias/barcelona-vuelve-a-jugar-este-martes-ante-el-real-zaragoza-por-la-copa-del-rey-horario-y-tv-43958476",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ]
+    },
+    "politica": {
+      "noticias": [
+        {
+          "titular": "Sánchez y Feijóo acuerdan los equipos del traspaso de poderes y Vox participará",
+          "resumen": "Pedro Sánchez y Alberto Núñez Feijóo se reunieron este lunes dos horas en La Moncloa para iniciar el traspaso de poderes tras las elecciones del 29 de noviembre. Bolaños y Diego Rubio coordinarán el equipo del Gobierno en funciones, y Alma Ezcurra y Marta Varela el del PP, al que se sumará un representante de Vox. Feijóo pidió información sobre seis asuntos, entre ellos el Consejo Europeo, Gibraltar, Marruecos y los Presupuestos, y reclamó que no se aprueben indultos.",
+          "fuente": "El País",
+          "enlace": "https://elpais.com/espana/2026-12-14/vox-formara-parte-del-traspaso-de-poderes-tras-aceptar-la-invitacion-de-feijoo.html",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Cataluña despide a Pasqual Maragall, fallecido el domingo a los 85 años",
+          "resumen": "El expresidente de la Generalitat y exalcalde de Barcelona murió el domingo tras años conviviendo con el alzhéimer, diagnosticado en 2007. La Generalitat ha decretado cuatro días de luto y la capilla ardiente se instalará el miércoles en el Palau de la Generalitat. Dirigentes de todo el arco político han destacado su papel en la transformación de Barcelona y en el Estatut.",
+          "fuente": "El País",
+          "enlace": "https://elpais.com/espana/catalunya/2026-12-13/el-mundo-de-la-politica-y-el-deporte-llora-la-muerte-de-pasqual-maragall.html",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Puigdemont frena su agenda tras la muerte de Maragall",
+          "resumen": "Carles Puigdemont regresó el sábado a Cataluña tras nueve años en Bélgica, una vez que el Tribunal Supremo le aplicó la ley de amnistía, y anunció su intención de reactivar el independentismo. Este lunes, Junts ha reorganizado su agenda por el luto oficial y ha aplazado sin fecha la presentación de su estrategia prevista para el jueves. El regreso se produce con un mapa político distinto: Illa preside la Generalitat y PP y Vox negocian Gobierno en Madrid.",
+          "fuente": "medios.uy",
+          "enlace": "https://medios.uy/mundo/europa/puigdemont-volvio-a-espana-tras-nueve-anos-la-muerte-de-maragall-freno-su-agenda-politica",
+          "imagen": "https://medios.uy/images/internacionales/paises/españa/barcelona/20261214-puigdemont-regreso-espana-cataluna-medios_uy.jpg",
+          "credito_imagen": "medios.uy"
+        },
+        {
+          "titular": "Más de 30.000 personas marchan en Madrid por la educación pública",
+          "resumen": "La manifestación del domingo, de Atocha a la plaza de España, reunió a más de 30.000 personas según la Delegación del Gobierno, cuando se cumplen dos meses de la huelga indefinida del profesorado madrileño. Los docentes reclaman menos horas lectivas, ratios más bajas y una subida salarial, y piden a la Consejería que negocie. La consejera Mercedes Zarzalejo ha calificado las reivindicaciones de inasumibles.",
+          "fuente": "eldiariodemadrid.es",
+          "enlace": "https://www.eldiariodemadrid.es/sociedad/educacion/manifestacion-educacion-publica-madrid-30000-personas-huelga-profesores/20261214090231149475.html",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ]
+    },
+    "espana": {
+      "noticias": [
+        {
+          "titular": "Huelga en Osakidetza: Salud cifra el seguimiento en el 12,96 % y los sindicatos hablan de éxito",
+          "resumen": "La plantilla de la sanidad pública vasca ha secundado este lunes una huelga en los tres territorios para exigir la renovación de un marco laboral que lleva cerca de 20 años sin actualizarse. El Departamento de Salud cifra el seguimiento de la mañana en el 12,96 %, mientras los sindicatos destacan el amplio respaldo, sobre todo entre el personal administrativo.",
+          "fuente": "Orain.eus",
+          "enlace": "https://orain.eus/es/actualidad/economia/2026/12/13/osakidetza-afronta-este-lunes-una-huelga-en-toda-euskadi-exigir-la-renovacion-sus-condiciones-laborales/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El IEE prevé que España crezca un 1,9 % en 2027, por encima de la eurozona",
+          "resumen": "El Instituto de Estudios Económicos estima que la economía española cerrará 2026 creciendo un 2,6 % y se desacelerará hasta el 1,9 % en 2027, frente al 1,2 % previsto para la eurozona. El informe, presentado este lunes, alerta de la deuda cercana al 100 % del PIB y pide mejorar la eficiencia del gasto público, donde España ocupa el puesto 21 de 27 en la UE.",
+          "fuente": "Instituto de Estudios Económicos",
+          "enlace": "https://www.ieemadrid.es/es/actualidad/noticias-del-iee/la-eficiencia-del-gasto-publico-clave-para-la-consolidacion-fiscal-ante",
+          "imagen": "https://www.ieemadrid.es/sites/ceoe-iee/files/inline-images/cuadro-macro.jpg",
+          "credito_imagen": "Instituto de Estudios Económicos"
+        },
+        {
+          "titular": "Landaluce se corona en las Next Gen ATP Finals y sigue los pasos de Alcaraz",
+          "resumen": "Martín Landaluce ganó el domingo en Reggio Calabria las Next Gen ATP Finals al derrotar en la final al estadounidense Darwin Blanch por 4-0, 4-2, 3-4(4) y 4-2. El madrileño, de 20 años, es el segundo español que levanta el título tras Carlos Alcaraz en 2021 y cierra así la mejor temporada de su carrera.",
+          "fuente": "ATP Tour",
+          "enlace": "https://www.atptour.com/es/news/next-gen-atp-finals-2026-domingo-final-landaluce-blanch",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El salario mínimo sube, pero uno de cada nueve trabajadores sigue en pobreza laboral",
+          "resumen": "Pese a la subida del SMI aprobada para 2027, hasta 1.286 euros al mes en 14 pagas, el encarecimiento de la vivienda y los suministros mantiene en pobreza laboral al 11,6 % de los trabajadores, según EAPN-ES. La tasa de riesgo de pobreza se sitúa en el 25,7 % y alrededor de un tercio de los hogares no puede afrontar gastos imprevistos.",
+          "fuente": "SomosPeriodismo",
+          "enlace": "https://somosperiodismo.es/laboratorio/el-salario-minimo-sube-pero-un-116-de-trabajadores-sigue-en-pobreza-laboral-y-un-tercio-de-hogares-no-puede-afrontar-imprevistos/",
+          "imagen": "https://somosperiodismo.es/wp-content/uploads/2026/12/fot-portada.jpg",
+          "credito_imagen": "Closingap"
+        }
+      ]
+    }
+  }
+}
