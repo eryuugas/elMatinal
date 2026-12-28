@@ -1,0 +1,958 @@
+{
+  "fecha": "2026-12-24",
+  "secciones": {
+    "sporting": {
+      "noticias": [
+        {
+          "titular": "Más de 6.000 entradas de abonados vendidas para el partido ante el Barça",
+          "resumen": "Los abonados rojiblancos retiraron más de 6.000 suplementos en la primera jornada de venta para los octavos de Copa ante el FC Barcelona, con colas de hora y media en El Molinón. El club anunció precios para simpatizantes y público general de hasta 200 euros, con experiencias VIP de hasta 500. La recaudación estimada podría acercarse al millón de euros.",
+          "fuente": "AS",
+          "enlace": "https://as.com/futbol/mas-de-6000-entradas-de-abonados-vendidas-para-el-partido-ante-el-barca-f202612-n/",
+          "imagen": "",
+          "credito_imagen": "AS"
+        },
+        {
+          "titular": "Luis Enrique: “Voy con el Sporting contra el Barça”",
+          "resumen": "Luis Enrique aseguró en Gavà que apoyará al Sporting en la eliminatoria copera frente al Barcelona, su segundo equipo. Añadió que, si volviera a entrenar en España, el único club que podría convencerle sería el rojiblanco. Lo dijo en la presentación de la Casa de las Xanas, proyecto de su fundación para niños con enfermedades graves y sus familias.",
+          "fuente": "Cadena SER",
+          "enlace": "https://cadenaser.com/asturias/2026/12/23/luis-enrique-voy-con-el-sporting-contra-el-barca-ser-gijon/",
+          "imagen": "",
+          "credito_imagen": "Cadena SER"
+        },
+        {
+          "titular": "Entradas para el Sporting-Barça desde 80 euros para simpatizantes",
+          "resumen": "Los Socios Simpatizantes podrán comprar su localidad los días 28 y 29 de diciembre desde 80 euros según el carné y la grada. Del 30 de diciembre al 3 de enero habrá venta prioritaria de hasta dos entradas adicionales para abonados y simpatizantes. Si quedaran, el público general podría adquirirlas desde el 4 de enero por entre 110 y 200 euros.",
+          "fuente": "FutbolAsturiano.es",
+          "enlace": "https://www.futbolasturiano.es/entradas-para-el-sporting-barca-desde-80-euros-para-simpatizantes/",
+          "imagen": "",
+          "credito_imagen": "FutbolAsturiano.es"
+        }
+      ]
+    },
+    "primera": {
+      "noticias": [
+        {
+          "titular": "Oficial: Marc Bernal, renovado hasta 2031",
+          "resumen": "El Barcelona anunció la ampliación del contrato de Marc Bernal hasta junio de 2031, dos años más de lo previsto. El mediocentro suma 18 partidos entre todas las competiciones esta temporada. El club lo considera una pieza de presente y futuro pese a la competencia en su puesto.",
+          "fuente": "AS",
+          "enlace": "https://as.com/futbol/primera/oficial-marc-bernal-renovado-hasta-2031-f202612-n/",
+          "imagen": "",
+          "credito_imagen": "AS"
+        },
+        {
+          "titular": "Simeone, un superviviente de otros tiempos",
+          "resumen": "Diego Pablo Simeone cumplió 15 años ininterrumpidos en el banquillo del Atlético de Madrid, al que llegó el 23 de diciembre de 2011. Su contrato llega al menos hasta el 30 de junio de 2027 y Enrique Cerezo transmitió tranquilidad sobre su continuidad. AS recuerda que es el entrenador con más triunfos en la historia de LaLiga, con 345.",
+          "fuente": "AS",
+          "enlace": "https://as.com/futbol/primera/simeone-un-superviviente-de-otros-tiempos-f202612-n/",
+          "imagen": "",
+          "credito_imagen": "AS"
+        },
+        {
+          "titular": "Vinicius: cinco goles, tres asistencias y cero puntos desde agosto",
+          "resumen": "El País analiza el flojo arranque de temporada de Vinicius, con cinco goles y tres asistencias desde agosto y ninguna participación decisiva para sumar puntos. Mourinho mantiene la esperanza de recuperar su mejor versión en las eliminatorias de Champions. El jugador reconoció que no empezó bien el curso, aunque confía en revertir la racha.",
+          "fuente": "El País",
+          "enlace": "https://elpais.com/deportes/futbol/2026-12-23/vinicius-cinco-goles-tres-asistencias-y-cero-puntos-desde-agosto.html",
+          "imagen": "",
+          "credito_imagen": "El País"
+        },
+        {
+          "titular": "Luis Enrique responde a las quejas arbitrales de Mourinho: “Hay dos caminos: excusas o resultados”",
+          "resumen": "En la presentación de la Casa de las Xanas en Gavà, Luis Enrique respondió a las críticas arbitrales de Mourinho defendiendo que el Barcelona lidera LaLiga con ocho puntos de ventaja. Resumió su filosofía en elegir resultados frente a excusas. Aun así elogió a Mourinho y dijo que le encantaría enfrentarse a su Real Madrid.",
+          "fuente": "DAZN",
+          "enlace": "https://www.dazn.com/es-ES/news/futbol/luis-enrique-respuesta-quejas-arbitrales-jose-mourinho-hay-dos-caminos-excusas-resultados-nosotros-vamos-a-resultados/zfjxkpnpyp66168h97jrp3vgz",
+          "imagen": "https://news-frontend.news.indazn.com/_next/image?url=https%3A%2F%2Fcms-images.acc.indazn.com%2Fdi%2Flibrary%2FDAZN_News%2Fcb%2F81%2Fluis-enrique-jose-mourinho-pep-guardiola-1996_vtik1lvr4mmn1ds38ep2ck1wv.png%3Ft%3D-1548721862%26quality%3D100%26w%3D684&w=1200&q=75",
+          "credito_imagen": "DAZN / IMAGO / Jan Huebner"
+        }
+      ],
+      "clasificacion": [
+        {
+          "posicion": 1,
+          "equipo": "FC Barcelona",
+          "puntos": 51,
+          "jugados": 18,
+          "ganados": 17,
+          "empatados": 0,
+          "perdidos": 1
+        },
+        {
+          "posicion": 2,
+          "equipo": "Real Madrid CF",
+          "puntos": 43,
+          "jugados": 18,
+          "ganados": 14,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 3,
+          "equipo": "Club Atlético de Madrid",
+          "puntos": 38,
+          "jugados": 18,
+          "ganados": 12,
+          "empatados": 2,
+          "perdidos": 4
+        },
+        {
+          "posicion": 4,
+          "equipo": "Real Betis Balompié",
+          "puntos": 31,
+          "jugados": 17,
+          "ganados": 9,
+          "empatados": 4,
+          "perdidos": 4
+        },
+        {
+          "posicion": 5,
+          "equipo": "Sevilla FC",
+          "puntos": 29,
+          "jugados": 17,
+          "ganados": 8,
+          "empatados": 5,
+          "perdidos": 4
+        },
+        {
+          "posicion": 6,
+          "equipo": "Athletic Club",
+          "puntos": 27,
+          "jugados": 17,
+          "ganados": 7,
+          "empatados": 6,
+          "perdidos": 4
+        },
+        {
+          "posicion": 7,
+          "equipo": "Villarreal CF",
+          "puntos": 27,
+          "jugados": 17,
+          "ganados": 8,
+          "empatados": 3,
+          "perdidos": 6
+        },
+        {
+          "posicion": 8,
+          "equipo": "Real Sociedad de Fútbol",
+          "puntos": 25,
+          "jugados": 18,
+          "ganados": 8,
+          "empatados": 1,
+          "perdidos": 9
+        },
+        {
+          "posicion": 9,
+          "equipo": "Deportivo Alavés",
+          "puntos": 24,
+          "jugados": 17,
+          "ganados": 6,
+          "empatados": 6,
+          "perdidos": 5
+        },
+        {
+          "posicion": 10,
+          "equipo": "RCD Espanyol de Barcelona",
+          "puntos": 21,
+          "jugados": 17,
+          "ganados": 5,
+          "empatados": 6,
+          "perdidos": 6
+        },
+        {
+          "posicion": 11,
+          "equipo": "Rayo Vallecano de Madrid",
+          "puntos": 21,
+          "jugados": 17,
+          "ganados": 6,
+          "empatados": 3,
+          "perdidos": 8
+        },
+        {
+          "posicion": 12,
+          "equipo": "Real Racing Club de Santander",
+          "puntos": 21,
+          "jugados": 17,
+          "ganados": 6,
+          "empatados": 3,
+          "perdidos": 8
+        },
+        {
+          "posicion": 13,
+          "equipo": "RC Deportivo La Coruña",
+          "puntos": 19,
+          "jugados": 17,
+          "ganados": 4,
+          "empatados": 7,
+          "perdidos": 6
+        },
+        {
+          "posicion": 14,
+          "equipo": "CA Osasuna",
+          "puntos": 19,
+          "jugados": 17,
+          "ganados": 5,
+          "empatados": 4,
+          "perdidos": 8
+        },
+        {
+          "posicion": 15,
+          "equipo": "Valencia CF",
+          "puntos": 17,
+          "jugados": 17,
+          "ganados": 4,
+          "empatados": 5,
+          "perdidos": 8
+        },
+        {
+          "posicion": 16,
+          "equipo": "Getafe CF",
+          "puntos": 16,
+          "jugados": 17,
+          "ganados": 4,
+          "empatados": 4,
+          "perdidos": 9
+        },
+        {
+          "posicion": 17,
+          "equipo": "RC Celta de Vigo",
+          "puntos": 14,
+          "jugados": 17,
+          "ganados": 2,
+          "empatados": 8,
+          "perdidos": 7
+        },
+        {
+          "posicion": 18,
+          "equipo": "Levante UD",
+          "puntos": 13,
+          "jugados": 17,
+          "ganados": 2,
+          "empatados": 7,
+          "perdidos": 8
+        },
+        {
+          "posicion": 19,
+          "equipo": "Elche CF",
+          "puntos": 12,
+          "jugados": 17,
+          "ganados": 2,
+          "empatados": 6,
+          "perdidos": 9
+        },
+        {
+          "posicion": 20,
+          "equipo": "Málaga CF",
+          "puntos": 5,
+          "jugados": 17,
+          "ganados": 0,
+          "empatados": 5,
+          "perdidos": 12
+        }
+      ]
+    },
+    "segunda": {
+      "noticias": [
+        {
+          "titular": "El Castellón, campeón de invierno: las tres veces anteriores acabó ascendiendo",
+          "resumen": "El Castellón se aseguró terminar la primera vuelta como líder pese a quedar dos jornadas, con 46 puntos tras 19 partidos. El equipo de Pablo Hernández suma 14 victorias, cuatro empates y una derrota, con solo seis goles encajados. Las tres ocasiones anteriores en que fue campeón de invierno terminaron con ascenso a Primera.",
+          "fuente": "AS",
+          "enlace": "https://as.com/futbol/segunda/el-castellon-campeon-de-invierno-las-tres-veces-anteriores-acabo-ascendiendo-f202612-n/",
+          "imagen": "",
+          "credito_imagen": "AS"
+        },
+        {
+          "titular": "La carrera por el Pichichi: Arnu comparte el liderato con Percán y Marín",
+          "resumen": "Arnu llegó al parón navideño como máximo goleador de Segunda con diez tantos, empatado con Diego Percán, del Córdoba, y Álvaro Marín, del Celta Fortuna. El delantero del Valladolid marcó cinco goles entre las dos últimas jornadas. Israel Suero, Miguel de la Fuente y Enric Gallego les siguen con nueve.",
+          "fuente": "Pucela Fichajes",
+          "enlace": "https://pucelafichajes.com/la-carrera-por-el-pichichi-arnu-comparte-el-liderato-con-percan-y-marin/",
+          "imagen": "https://pucelafichajes.com/wp-content/uploads/2026/12/1798014161369-b59e49be.webp",
+          "credito_imagen": "Pucela Fichajes"
+        },
+        {
+          "titular": "Clubes de Segunda se interesan por Iban Ribeiro",
+          "resumen": "Cádiz y Granada siguen a Iban Ribeiro, delantero del Cartagena con once goles esta temporada en Primera Federación, según Estadio Deportivo. El Cádiz insistiría para incorporarlo en enero y el Granada valoraría una operación de verano. El Cartagena se remite a su cláusula de 500.000 euros.",
+          "fuente": "Estadio Deportivo",
+          "enlace": "https://www.estadiodeportivo.com/futbol/segunda-division/clubes-de-segunda-se-interesan-por-iban-ribeiro-20261223-552817.html",
+          "imagen": "",
+          "credito_imagen": "Estadio Deportivo"
+        },
+        {
+          "titular": "Dos de los cinco máximos asistentes de Segunda son del Real Valladolid",
+          "resumen": "Víctor Jr y Julien Ponceau acumulan 13 asistencias entre ambos y sitúan al Valladolid como único equipo con dos jugadores entre los cinco mejores asistentes. Víctor Jr comparte el liderato con Carracedo, del Córdoba, con siete pases de gol, y Ponceau suma seis. Han participado directamente en el 41,94 % de los goles ligueros blanquivioletas.",
+          "fuente": "Pucela Fichajes",
+          "enlace": "https://pucelafichajes.com/dos-de-los-cinco-maximos-asistentes-de-segunda-son-del-real-valladolid/",
+          "imagen": "https://pucelafichajes.com/wp-content/uploads/2026/12/1798017406380-130e7e25.webp",
+          "credito_imagen": "Pucela Fichajes"
+        }
+      ],
+      "clasificacion": [
+        {
+          "posicion": 1,
+          "equipo": "CD Castellón",
+          "puntos": 46,
+          "jugados": 19,
+          "ganados": 14,
+          "empatados": 4,
+          "perdidos": 1
+        },
+        {
+          "posicion": 2,
+          "equipo": "UD Almería",
+          "puntos": 39,
+          "jugados": 19,
+          "ganados": 12,
+          "empatados": 3,
+          "perdidos": 4
+        },
+        {
+          "posicion": 3,
+          "equipo": "Burgos CF",
+          "puntos": 33,
+          "jugados": 19,
+          "ganados": 10,
+          "empatados": 3,
+          "perdidos": 6
+        },
+        {
+          "posicion": 4,
+          "equipo": "SD Eibar",
+          "puntos": 32,
+          "jugados": 19,
+          "ganados": 9,
+          "empatados": 5,
+          "perdidos": 5
+        },
+        {
+          "posicion": 5,
+          "equipo": "RCD Mallorca",
+          "puntos": 32,
+          "jugados": 19,
+          "ganados": 8,
+          "empatados": 8,
+          "perdidos": 3
+        },
+        {
+          "posicion": 6,
+          "equipo": "Granada CF",
+          "puntos": 32,
+          "jugados": 19,
+          "ganados": 9,
+          "empatados": 5,
+          "perdidos": 5
+        },
+        {
+          "posicion": 7,
+          "equipo": "Girona FC",
+          "puntos": 31,
+          "jugados": 19,
+          "ganados": 9,
+          "empatados": 4,
+          "perdidos": 6
+        },
+        {
+          "posicion": 8,
+          "equipo": "Córdoba CF",
+          "puntos": 30,
+          "jugados": 19,
+          "ganados": 9,
+          "empatados": 3,
+          "perdidos": 7
+        },
+        {
+          "posicion": 9,
+          "equipo": "Real Valladolid",
+          "puntos": 28,
+          "jugados": 19,
+          "ganados": 8,
+          "empatados": 4,
+          "perdidos": 7
+        },
+        {
+          "posicion": 10,
+          "equipo": "Real Sporting de Gijón",
+          "puntos": 28,
+          "jugados": 19,
+          "ganados": 8,
+          "empatados": 4,
+          "perdidos": 7,
+          "destacado": true
+        },
+        {
+          "posicion": 11,
+          "equipo": "UD Las Palmas",
+          "puntos": 27,
+          "jugados": 19,
+          "ganados": 8,
+          "empatados": 3,
+          "perdidos": 8
+        },
+        {
+          "posicion": 12,
+          "equipo": "Real Oviedo",
+          "puntos": 26,
+          "jugados": 19,
+          "ganados": 7,
+          "empatados": 5,
+          "perdidos": 7
+        },
+        {
+          "posicion": 13,
+          "equipo": "CE Sabadell FC",
+          "puntos": 25,
+          "jugados": 19,
+          "ganados": 5,
+          "empatados": 10,
+          "perdidos": 4
+        },
+        {
+          "posicion": 14,
+          "equipo": "CD Tenerife",
+          "puntos": 24,
+          "jugados": 19,
+          "ganados": 5,
+          "empatados": 9,
+          "perdidos": 5
+        },
+        {
+          "posicion": 15,
+          "equipo": "CD Eldense",
+          "puntos": 24,
+          "jugados": 19,
+          "ganados": 7,
+          "empatados": 3,
+          "perdidos": 9
+        },
+        {
+          "posicion": 16,
+          "equipo": "FC Andorra",
+          "puntos": 23,
+          "jugados": 19,
+          "ganados": 7,
+          "empatados": 2,
+          "perdidos": 10
+        },
+        {
+          "posicion": 17,
+          "equipo": "CD Leganés",
+          "puntos": 20,
+          "jugados": 19,
+          "ganados": 5,
+          "empatados": 5,
+          "perdidos": 9
+        },
+        {
+          "posicion": 18,
+          "equipo": "Albacete Balompié",
+          "puntos": 19,
+          "jugados": 19,
+          "ganados": 5,
+          "empatados": 4,
+          "perdidos": 10
+        },
+        {
+          "posicion": 19,
+          "equipo": "Real Sociedad B",
+          "puntos": 17,
+          "jugados": 19,
+          "ganados": 4,
+          "empatados": 5,
+          "perdidos": 10
+        },
+        {
+          "posicion": 20,
+          "equipo": "RC Celta Fortuna",
+          "puntos": 16,
+          "jugados": 19,
+          "ganados": 3,
+          "empatados": 7,
+          "perdidos": 9
+        },
+        {
+          "posicion": 21,
+          "equipo": "Cádiz CF",
+          "puntos": 15,
+          "jugados": 19,
+          "ganados": 3,
+          "empatados": 6,
+          "perdidos": 10
+        },
+        {
+          "posicion": 22,
+          "equipo": "AD Ceuta FC",
+          "puntos": 7,
+          "jugados": 19,
+          "ganados": 1,
+          "empatados": 4,
+          "perdidos": 14
+        }
+      ]
+    },
+    "champions": {
+      "noticias": [
+        {
+          "titular": "Rodri: “Vine para dar un empujón y lograr la Champions que se resiste”",
+          "resumen": "Rodri explicó en la revista del FC Barcelona que eligió el club por sus valores, por conocer a muchos jugadores y por el reto deportivo. Señaló la Champions como el título que más ilusión genera y aseguró que llegó para dar el empujón necesario para ganarla. También defendió al mediocentro como gobernador del ritmo de los equipos campeones.",
+          "fuente": "AS",
+          "enlace": "https://as.com/futbol/primera/rodri-vine-para-dar-un-empujon-y-lograr-la-champions-que-se-resiste-f202612-n/",
+          "imagen": "",
+          "credito_imagen": "AS"
+        },
+        {
+          "titular": "Laporta se lo pide todo",
+          "resumen": "Joan Laporta pidió para 2027 seguir ganando títulos, con la Liga y la Champions como grandes objetivos del Barcelona. Elogió la mezcla de experiencia, juventud y talento de La Masia, así como el trabajo de Hansi Flick. En lo institucional citó la recuperación económica y el avance del Spotify Camp Nou.",
+          "fuente": "AS",
+          "enlace": "https://as.com/futbol/primera/laporta-se-lo-pide-todo-f202612-n/",
+          "imagen": "",
+          "credito_imagen": "AS"
+        },
+        {
+          "titular": "Luis Enrique: “No me importaría enfrentarme al Madrid, al Barça no lo quiero ni en pintura”",
+          "resumen": "Luis Enrique dijo en Gavà que no querría una hipotética final de Champions contra el Barcelona, pero sí le gustaría medirse al Real Madrid de Mourinho. Elogió el juego y los valores azulgranas y vio muy complicado volver a entrenarlos. Añadió que, si regresara a España, solo contemplaría al Sporting de Gijón.",
+          "fuente": "AS",
+          "enlace": "https://as.com/futbol/luis-enrique-no-me-importaria-enfrentarme-al-madrid-al-barca-no-lo-quiero-ni-en-pintura-f202612-n/",
+          "imagen": "",
+          "credito_imagen": "AS"
+        }
+      ],
+      "clasificacion": [
+        {
+          "posicion": 1,
+          "equipo": "Real Madrid CF",
+          "puntos": 18,
+          "jugados": 6,
+          "ganados": 6,
+          "empatados": 0,
+          "perdidos": 0
+        },
+        {
+          "posicion": 2,
+          "equipo": "FC Barcelona",
+          "puntos": 15,
+          "jugados": 6,
+          "ganados": 5,
+          "empatados": 0,
+          "perdidos": 1
+        },
+        {
+          "posicion": 3,
+          "equipo": "Paris Saint-Germain FC",
+          "puntos": 14,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 2,
+          "perdidos": 0
+        },
+        {
+          "posicion": 4,
+          "equipo": "Como 1907",
+          "puntos": 13,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 1,
+          "perdidos": 1
+        },
+        {
+          "posicion": 5,
+          "equipo": "Real Betis Balompié",
+          "puntos": 13,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 1,
+          "perdidos": 1
+        },
+        {
+          "posicion": 6,
+          "equipo": "Borussia Dortmund",
+          "puntos": 13,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 1,
+          "perdidos": 1
+        },
+        {
+          "posicion": 7,
+          "equipo": "Liverpool FC",
+          "puntos": 12,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 0,
+          "perdidos": 2
+        },
+        {
+          "posicion": 8,
+          "equipo": "Sporting Clube de Portugal",
+          "puntos": 11,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 2,
+          "perdidos": 1
+        },
+        {
+          "posicion": 9,
+          "equipo": "Arsenal FC",
+          "puntos": 11,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 2,
+          "perdidos": 1
+        },
+        {
+          "posicion": 10,
+          "equipo": "Aston Villa FC",
+          "puntos": 10,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 1,
+          "perdidos": 2
+        },
+        {
+          "posicion": 11,
+          "equipo": "Manchester City FC",
+          "puntos": 10,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 1,
+          "perdidos": 2
+        },
+        {
+          "posicion": 12,
+          "equipo": "Galatasaray SK",
+          "puntos": 10,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 1,
+          "perdidos": 2
+        },
+        {
+          "posicion": 13,
+          "equipo": "FC Internazionale Milano",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 14,
+          "equipo": "FC Porto",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 15,
+          "equipo": "Club Brugge KV",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 16,
+          "equipo": "Villarreal CF",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 17,
+          "equipo": "Fenerbahçe SK",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 3,
+          "perdidos": 1
+        },
+        {
+          "posicion": 18,
+          "equipo": "FC Bayern München",
+          "puntos": 8,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 2,
+          "perdidos": 2
+        },
+        {
+          "posicion": 19,
+          "equipo": "Club Atlético de Madrid",
+          "puntos": 8,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 2,
+          "perdidos": 2
+        },
+        {
+          "posicion": 20,
+          "equipo": "Manchester United FC",
+          "puntos": 8,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 2,
+          "perdidos": 2
+        },
+        {
+          "posicion": 21,
+          "equipo": "FK Shakhtar Donetsk",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 22,
+          "equipo": "LASK Linz",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 23,
+          "equipo": "VfB Stuttgart",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 24,
+          "equipo": "Viking FK",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 25,
+          "equipo": "SSC Napoli",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 26,
+          "equipo": "RB Leipzig",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 27,
+          "equipo": "Lille OSC",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 28,
+          "equipo": "FK Bodø/Glimt",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 29,
+          "equipo": "AS Roma",
+          "puntos": 6,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 3,
+          "perdidos": 2
+        },
+        {
+          "posicion": 30,
+          "equipo": "Racing Club de Lens",
+          "puntos": 6,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 0,
+          "perdidos": 4
+        },
+        {
+          "posicion": 31,
+          "equipo": "PSV",
+          "puntos": 5,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 2,
+          "perdidos": 3
+        },
+        {
+          "posicion": 32,
+          "equipo": "SK Slavia Praha",
+          "puntos": 4,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 1,
+          "perdidos": 4
+        },
+        {
+          "posicion": 33,
+          "equipo": "PAE AEK",
+          "puntos": 4,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 1,
+          "perdidos": 4
+        },
+        {
+          "posicion": 34,
+          "equipo": "Feyenoord Rotterdam",
+          "puntos": 3,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 0,
+          "perdidos": 5
+        },
+        {
+          "posicion": 35,
+          "equipo": "Sabah FK",
+          "puntos": 3,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 0,
+          "perdidos": 5
+        },
+        {
+          "posicion": 36,
+          "equipo": "ŠK Slovan Bratislava",
+          "puntos": 0,
+          "jugados": 6,
+          "ganados": 0,
+          "empatados": 0,
+          "perdidos": 6
+        }
+      ]
+    },
+    "copa": {
+      "noticias": [
+        {
+          "titular": "Dónde ver Sporting-Barça de Copa: hora, TV y entradas",
+          "resumen": "El Sporting-Barcelona de octavos se disputará el jueves 7 de enero de 2027 a las 21:00 en El Molinón, a partido único. En España se emitirá por Movistar Plus+ y Orange TV, aunque aún no se había concretado el canal. El Barcelona abrió el 23 de diciembre el plazo para que sus socios solicitaran entrada, hasta el 27 a las 23:59.",
+          "fuente": "Barça Hoy",
+          "enlace": "https://barcahoy.com/donde-ver-sporting-barca-copa-del-rey-horario-entradas",
+          "imagen": "https://barcahoy.com/data/fotosno/dani-olmo-zaragoza-barca-copa-del-rey.jpg",
+          "credito_imagen": "Barça Hoy"
+        },
+        {
+          "titular": "Abierto el proceso de entradas para el CD Castellón-Real Betis Balompié",
+          "resumen": "El Betis abrió el 23 de diciembre la solicitud de las 300 entradas visitantes para visitar al Castellón el 7 de enero en Castalia. Las localidades cuestan 35 euros y se repartirán entre socios abonados, socios Soy Bético y peñas. El plazo estará abierto hasta el 28 de diciembre a las 9:00.",
+          "fuente": "Real Betis Balompié",
+          "enlace": "https://www.realbetisbalompie.es/noticias/actualidad/abierto-el-proceso-de-entradas-para-el-cd-castellon-ndash-real-betis-balompie-32967",
+          "imagen": "",
+          "credito_imagen": "Real Betis Balompié"
+        },
+        {
+          "titular": "Los desorbitados precios del Rayo Majadahonda-Atlético de Madrid",
+          "resumen": "El Rayo Majadahonda recibirá al Atlético el 5 de enero en el Cerro del Espino, en el partido que abrirá los octavos. Sus abonados pagarán 25 euros en fondo y 45 en tribuna, pero el público general pagará entre 60 y 100. Los socios atléticos, según la información, solo dispondrán de localidades de 75 euros.",
+          "fuente": "VIP Deportivo",
+          "enlace": "https://vipdeportivo.es/los-desorbitados-precios-del-rayo-majadahonda-atletico-de-madrid/",
+          "imagen": "https://vipdeportivo.es/wp-content/uploads/2026/12/6b1fd13a3cea4.jpeg",
+          "credito_imagen": "Marca, vía VIP Deportivo"
+        }
+      ]
+    },
+    "politica": {
+      "noticias": [
+        {
+          "titular": "Cayetana Álvarez de Toledo, en su debut como presidenta del Congreso: “Esta tiene que ser la legislatura de la regeneración democrática”",
+          "resumen": "Cayetana Álvarez de Toledo fue elegida presidenta del Congreso con 186 votos en la sesión constitutiva de la XVI legislatura, por delante de Francina Armengol, que asumirá la Vicepresidencia Segunda. Anunció una reforma del Reglamento y defendió que el Gobierno rinda cuentas y los Presupuestos salgan cada año. Según la Cadena SER, Ada Colau y Patxi López criticaron su elección.",
+          "fuente": "Cadena SER",
+          "enlace": "https://cadenaser.com/nacional/2026/12/23/cayetana-alvarez-de-toledo-en-su-debut-como-presidenta-del-congreso-esta-tiene-que-ser-la-legislatura-de-la-regeneracion-democratica-cadena-ser/",
+          "imagen": "",
+          "credito_imagen": "Cadena SER"
+        },
+        {
+          "titular": "Cuenta atrás para la ronda de consultas con el Rey",
+          "resumen": "Felipe VI recibirá a los representantes políticos los días 28 y 29 de diciembre, tras constituirse las Cortes. La ronda se cerrará el martes 29 a las 12.00 con Alberto Núñez Feijóo, después de Santiago Abascal y Francina Armengol. El País señala que el Rey podría encargar Gobierno esa misma tarde y que la investidura sería, como pronto, la segunda semana de enero.",
+          "fuente": "El País",
+          "enlace": "https://elpais.com/espana/2026-12-23/cuenta-atras-para-la-ronda-de-consultas-con-el-rey.html",
+          "imagen": "",
+          "credito_imagen": "El País"
+        },
+        {
+          "titular": "Santiago Abascal descarta quedarse fuera del Gobierno si entra su partido",
+          "resumen": "Santiago Abascal afirmó que, si Vox entra en el Gobierno, él también formará parte del Ejecutivo, aunque sigue sin aclarar si habrá coalición con el PP. Vox ya garantizó sus 52 votos para la investidura de Feijóo, incluso sin acuerdo programático. Según El País, fuentes de Vox sitúan el posible cierre del acuerdo en la primera quincena de enero.",
+          "fuente": "El País",
+          "enlace": "https://elpais.com/espana/2026-12-23/santiago-abascal-descarta-quedarse-fuera-del-gobierno-si-entra-su-partido.html",
+          "imagen": "",
+          "credito_imagen": "El País"
+        },
+        {
+          "titular": "La Mesa del Congreso cesa al letrado mayor y propone reducir a la mitad la asignación por grupo parlamentario",
+          "resumen": "La Mesa del Congreso, con mayoría de PP y Vox, cesó a Fernando Galindo como secretario general y letrado mayor y lo sustituyó por Sara Sieira. También se planteó reducir la asignación fija de los grupos, decisión aplazada al 7 de enero por la oposición del PSOE y ERC. El País recoge que fuentes socialistas advierten de que el recorte podría asfixiar a los grupos pequeños.",
+          "fuente": "El País",
+          "enlace": "https://elpais.com/espana/2026-12-23/la-mesa-del-congreso-cesa-al-letrado-mayor-y-propone-reducir-a-la-mitad-la-asignacion-por-grupo-parlamentario.html",
+          "imagen": "",
+          "credito_imagen": "El País"
+        },
+        {
+          "titular": "El Constitucional suspende la prioridad nacional de Vox",
+          "resumen": "El Tribunal Constitucional suspendió varios preceptos de la ley valenciana de acompañamiento aprobada por PP y Vox, entre ellos requisitos de empadronamiento y arraigo para vivienda protegida y prestaciones sociales. La suspensión, publicada en el BOE el 23 de diciembre, es temporal y no equivale a declarar la norma inconstitucional. El tribunal tiene hasta cinco meses para mantenerla o levantarla.",
+          "fuente": "El Folio",
+          "enlace": "https://elfolio.es/prioridad-nacional-de-pp-y-vox/",
+          "imagen": "",
+          "credito_imagen": "El Folio"
+        }
+      ]
+    },
+    "espana": {
+      "noticias": [
+        {
+          "titular": "La economía española creció en el trimestre de verano un 0,7%, una décima más de lo previsto",
+          "resumen": "El PIB español creció un 0,7% en el tercer trimestre, una décima más de lo avanzado, y un 2,7% interanual, según datos definitivos del INE recogidos por El País. El consumo de los hogares avanzó un 0,8% y sostuvo buena parte del crecimiento. Las casas de análisis citadas prevén cerrar 2026 con un crecimiento del 2,6%.",
+          "fuente": "El País",
+          "enlace": "https://elpais.com/economia/2026-12-23/la-economia-espanola-crecio-en-el-trimestre-de-verano-un-07-una-decima-mas-de-lo-previsto.html",
+          "imagen": "",
+          "credito_imagen": "El País"
+        },
+        {
+          "titular": "Absueltos Ignacio González y el resto de acusados por los campos de golf del ‘caso Lezo’",
+          "resumen": "La Audiencia Nacional absolvió a Ignacio González y a otros cuatro acusados en la pieza del caso Lezo sobre instalaciones deportivas del Canal de Isabel II. El tribunal acredita irregularidades y beneficios para una empresa vinculada a familiares de González, pero no pruebas suficientes de que él las conociera o impulsara. Anticorrupción pedía cinco años de cárcel para cada acusado.",
+          "fuente": "El País",
+          "enlace": "https://elpais.com/espana/2026-12-23/absueltos-ignacio-gonzalez-y-el-resto-de-acusados-por-los-campos-de-golf-del-caso-lezo.html",
+          "imagen": "",
+          "credito_imagen": "El País"
+        },
+        {
+          "titular": "España no participará en Eurovisión 2027: RTVE ratifica su retirada tras una votación",
+          "resumen": "El Consejo de Administración de RTVE ratificó por diez votos a cinco que España no participará en Eurovisión 2027 por la presencia de Israel. Será el segundo año consecutivo de ausencia española, según Los 40. Irlanda, Islandia, Países Bajos y Eslovenia también mantienen su retirada.",
+          "fuente": "Los 40",
+          "enlace": "https://los40.com/2026/12/23/espana-no-participara-en-eurovision-2027-rtve-ratifica-su-retirada-tras-una-votacion/",
+          "imagen": "",
+          "credito_imagen": "Los 40"
+        },
+        {
+          "titular": "Arranca la primera fase de la operación salida de Navidad para 6,3 millones de desplazamientos",
+          "resumen": "La DGT activó la primera fase del dispositivo navideño, hasta el domingo 27, con 6,3 millones de desplazamientos previstos por carreteras interurbanas. En toda la operación, hasta el 6 de enero, se esperan 23,9 millones de viajes. Estrena la obligación de dejar un carril de emergencia en autopistas y autovías ante vehículos de urgencia.",
+          "fuente": "HuffPost",
+          "enlace": "https://www.huffingtonpost.es/sociedad/arranca-primera-fase-operacion-salida-navidad-63-millones-desplazamientos-f202612.html",
+          "imagen": "",
+          "credito_imagen": "HuffPost"
+        },
+        {
+          "titular": "Los pensionistas cobrarán en enero una subida del 3,5% y las mínimas entre el 8,8% y el 14,2%",
+          "resumen": "Las pensiones contributivas y de Clases Pasivas subirán un 3,5% desde el 1 de enero de 2027, y las mínimas y no contributivas entre el 8,8% y el 14,2%, según Algeciras Ahora. El Ingreso Mínimo Vital aumentará un 14,1% y la pensión máxima quedará en 3.481 euros brutos mensuales en catorce pagas. La subida se aplicará automáticamente en la nómina de enero.",
+          "fuente": "Algeciras Ahora",
+          "enlace": "https://www.algecirasahora.es/los-pensionistas-cobraran-en-enero-una-subida-del-35-y-las-minimas-entre-el-88-y-el-142/",
+          "imagen": "https://www.algecirasahora.es/wp-content/uploads/2026/12/Asi-se-aplicara-en-2027-la-subida-definitiva-de-las-pensiones-1.jpg",
+          "credito_imagen": "Algeciras Ahora"
+        }
+      ]
+    }
+  }
+}

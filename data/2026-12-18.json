@@ -1,0 +1,926 @@
+{
+  "fecha": "2026-12-18",
+  "secciones": {
+    "sporting": {
+      "noticias": [
+        {
+          "titular": "Sporting de Gijón elimina al Cádiz y avanza en la Copa del Rey",
+          "resumen": "El Sporting remontó dos veces en el Nuevo Mirandilla y ganó 2-4 en la prórroga para meterse en octavos de la Copa del Rey. Duñabeitia empató en el 85 tras la expulsión de Borja Vázquez y, ya en el tiempo extra, Gelabert igualó el 2-1 de Cordero antes del doblete decisivo de Antonio Casas.",
+          "fuente": "ESPN (EFE)",
+          "enlace": "https://www.espn.cl/futbol/nota/_/id/17652388/sporting-gijon-cadiz-copa-rey-octavos",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Los titulares de la rueda de prensa de Larcamón tras pasar a octavos: de la final a un mensaje a Diego",
+          "resumen": "Nicolás Larcamón celebró la respuesta colectiva en Cádiz y pidió trasladar esa determinación a la Liga, con el Leganés del domingo en El Molinón como «una final» para cerrar el año. El técnico también dejó un mensaje a Diego Sánchez: «le dije que se tiene que quedar».",
+          "fuente": "La Nueva España",
+          "enlace": "https://lne.josefalcon.net/sporting/2026/12/17/titulares-rueda-prensa-larcamon-entrenador-137617962.html",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Gelabert y Casas guían al Sporting a octavos",
+          "resumen": "La crónica asturiana subraya el revulsivo que supusieron Gelabert y Casas desde el banquillo, con tres goles rojiblancos en nueve minutos de prórroga. El Sporting conocerá hoy a su rival de octavos, que será un Primera y visitará El Molinón, antes de recibir el domingo al Leganés en Liga.",
+          "fuente": "FutbolAsturiano.es",
+          "enlace": "https://www.futbolasturiano.es/evento/cadiz-cf-vs-real-sporting/",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ]
+    },
+    "primera": {
+      "noticias": [
+        {
+          "titular": "Última ronda antes del parón navideño con Barcelona-Real Sociedad y Deportivo-Real Madrid",
+          "resumen": "La jornada 17, última antes del parón, trae la visita de la Real Sociedad al líder Barcelona, que defiende ocho puntos de ventaja sin Lamine Yamal y con Raphinha en racha. El Real Madrid vuelve a Riazor nueve años después y el Atlético visita a un Celta que lleva siete jornadas sin ganar.",
+          "fuente": "Hondudiario (EFE)",
+          "enlace": "https://www.hondudiario.com/2026/12/17/ultima-ronda-antes-del-paron-navideno-con-barcelona-real-sociedad-y-deportivo-real-madrid/",
+          "imagen": "https://www.hondudiario.com/wp-content/uploads/2026/12/FotoJet-11-16.avif",
+          "credito_imagen": "Hondudiario"
+        },
+        {
+          "titular": "Jokin Aperribay sobre la posibilidad de la 'Superliga española': «A nadie se le pasa por la cabeza, nada de lo que ha salido es cierto»",
+          "resumen": "El presidente de la Real Sociedad negó en la junta de accionistas que exista propuesta o conversaciones para reducir Primera a una élite de ocho clubes. Aperribay defendió el formato actual: «Nosotros estamos encantados en la liga de 20».",
+          "fuente": "Cadena SER",
+          "enlace": "https://cadenaser.com/euskadi/2026/12/17/jokin-aperribay-sobre-la-posibilidad-de-la-superliga-espanola-a-nadie-se-la-pasa-por-la-cabeza-nada-de-lo-que-ha-salido-es-cierto-radio-san-sebastian/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "LaLiga al día: resumen del 17 de diciembre",
+          "resumen": "El resumen de la jornada deja al Barcelona líder con 48 puntos, seguido de Real Madrid (40) y Atlético (35), con Betis y Sevilla completando la zona alta. Raphinha manda entre los goleadores con 22 tantos, por delante de Mbappé.",
+          "fuente": "ADN Blaugrana",
+          "enlace": "https://www.adnblaugrana.com/es/noticias/liga-diario-2026-12-17",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ],
+      "clasificacion": [
+        {
+          "posicion": 1,
+          "equipo": "FC Barcelona",
+          "puntos": 48,
+          "jugados": 17,
+          "ganados": 16,
+          "empatados": 0,
+          "perdidos": 1
+        },
+        {
+          "posicion": 2,
+          "equipo": "Real Madrid",
+          "puntos": 40,
+          "jugados": 17,
+          "ganados": 13,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 3,
+          "equipo": "Atlético de Madrid",
+          "puntos": 35,
+          "jugados": 17,
+          "ganados": 11,
+          "empatados": 2,
+          "perdidos": 4
+        },
+        {
+          "posicion": 4,
+          "equipo": "Real Betis",
+          "puntos": 31,
+          "jugados": 16,
+          "ganados": 9,
+          "empatados": 4,
+          "perdidos": 3
+        },
+        {
+          "posicion": 5,
+          "equipo": "Sevilla",
+          "puntos": 26,
+          "jugados": 16,
+          "ganados": 7,
+          "empatados": 5,
+          "perdidos": 4
+        },
+        {
+          "posicion": 6,
+          "equipo": "Real Sociedad",
+          "puntos": 25,
+          "jugados": 17,
+          "ganados": 8,
+          "empatados": 1,
+          "perdidos": 8
+        },
+        {
+          "posicion": 7,
+          "equipo": "Athletic Club",
+          "puntos": 24,
+          "jugados": 16,
+          "ganados": 6,
+          "empatados": 6,
+          "perdidos": 4
+        },
+        {
+          "posicion": 8,
+          "equipo": "Villarreal",
+          "puntos": 24,
+          "jugados": 16,
+          "ganados": 7,
+          "empatados": 3,
+          "perdidos": 6
+        },
+        {
+          "posicion": 9,
+          "equipo": "Alavés",
+          "puntos": 21,
+          "jugados": 16,
+          "ganados": 5,
+          "empatados": 6,
+          "perdidos": 5
+        },
+        {
+          "posicion": 10,
+          "equipo": "Racing de Santander",
+          "puntos": 21,
+          "jugados": 16,
+          "ganados": 6,
+          "empatados": 3,
+          "perdidos": 7
+        },
+        {
+          "posicion": 11,
+          "equipo": "Deportivo de la Coruña",
+          "puntos": 19,
+          "jugados": 16,
+          "ganados": 4,
+          "empatados": 7,
+          "perdidos": 5
+        },
+        {
+          "posicion": 12,
+          "equipo": "Osasuna",
+          "puntos": 19,
+          "jugados": 16,
+          "ganados": 5,
+          "empatados": 4,
+          "perdidos": 7
+        },
+        {
+          "posicion": 13,
+          "equipo": "Espanyol",
+          "puntos": 18,
+          "jugados": 16,
+          "ganados": 4,
+          "empatados": 6,
+          "perdidos": 6
+        },
+        {
+          "posicion": 14,
+          "equipo": "Rayo Vallecano",
+          "puntos": 18,
+          "jugados": 16,
+          "ganados": 5,
+          "empatados": 3,
+          "perdidos": 8
+        },
+        {
+          "posicion": 15,
+          "equipo": "Valencia",
+          "puntos": 17,
+          "jugados": 16,
+          "ganados": 4,
+          "empatados": 5,
+          "perdidos": 7
+        },
+        {
+          "posicion": 16,
+          "equipo": "Celta de Vigo",
+          "puntos": 14,
+          "jugados": 16,
+          "ganados": 2,
+          "empatados": 8,
+          "perdidos": 6
+        },
+        {
+          "posicion": 17,
+          "equipo": "Levante UD",
+          "puntos": 13,
+          "jugados": 16,
+          "ganados": 2,
+          "empatados": 7,
+          "perdidos": 7
+        },
+        {
+          "posicion": 18,
+          "equipo": "Getafe",
+          "puntos": 13,
+          "jugados": 16,
+          "ganados": 3,
+          "empatados": 4,
+          "perdidos": 9
+        },
+        {
+          "posicion": 19,
+          "equipo": "Elche",
+          "puntos": 12,
+          "jugados": 16,
+          "ganados": 2,
+          "empatados": 6,
+          "perdidos": 8
+        },
+        {
+          "posicion": 20,
+          "equipo": "Málaga",
+          "puntos": 5,
+          "jugados": 16,
+          "ganados": 0,
+          "empatados": 5,
+          "perdidos": 11
+        }
+      ]
+    },
+    "segunda": {
+      "noticias": [
+        {
+          "titular": "El desafortunado motivo que truncó la llegada de Pacheta al banquillo del Almería: «Tarde o temprano, será su entrenador»",
+          "resumen": "El Castellón-Granada es el plato fuerte de la jornada: el líder puede abrir catorce puntos sobre el tercer clasificado si gana en Castalia. La SER recuerda que Pacheta estuvo firmado por el Almería y con las maletas en el coche, pero el covid truncó su llegada y acabó en el Granada.",
+          "fuente": "Cadena SER",
+          "enlace": "https://cadenaser.com/nacional/2026/12/17/el-desafortunado-motivo-que-trunco-la-llegada-de-pacheta-al-banquillo-del-almeria-tarde-o-temprano-sera-su-entrenador-cadena-ser/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Una brecha histórica",
+          "resumen": "AS dimensiona el arranque del Castellón: 43 puntos en 18 jornadas, mejor registro histórico de Segunda con 22 equipos, con cuatro puntos sobre el Almería y once sobre el Granada. Solo ha encajado seis goles y viene de meterse en octavos de Copa 35 años después.",
+          "fuente": "AS",
+          "enlace": "https://as.com/futbol/segunda/una-brecha-historica-f202612-n/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "FC Andorra y Tenerife rinden homenaje a Jesús de Miguel",
+          "resumen": "Andorra y Tenerife se reencontraron en Copa mes y medio después del partido liguero marcado por la muerte de Jesús de Miguel, en un duelo cargado de emoción y bajo aguanieve. El Tenerife empató 1-1 y se llevó la eliminatoria en los penaltis.",
+          "fuente": "Infinews",
+          "enlace": "https://infinews.com/eventos/fc-andorra-y-tenerife-se-enfrentan-en-duelo-liguero",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ],
+      "clasificacion": [
+        {
+          "posicion": 1,
+          "equipo": "CD Castellón",
+          "puntos": 43,
+          "jugados": 18,
+          "ganados": 13,
+          "empatados": 4,
+          "perdidos": 1
+        },
+        {
+          "posicion": 2,
+          "equipo": "UD Almería",
+          "puntos": 39,
+          "jugados": 18,
+          "ganados": 12,
+          "empatados": 3,
+          "perdidos": 3
+        },
+        {
+          "posicion": 3,
+          "equipo": "Granada CF",
+          "puntos": 32,
+          "jugados": 18,
+          "ganados": 9,
+          "empatados": 5,
+          "perdidos": 4
+        },
+        {
+          "posicion": 4,
+          "equipo": "Girona FC",
+          "puntos": 31,
+          "jugados": 18,
+          "ganados": 9,
+          "empatados": 4,
+          "perdidos": 5
+        },
+        {
+          "posicion": 5,
+          "equipo": "RCD Mallorca",
+          "puntos": 31,
+          "jugados": 18,
+          "ganados": 8,
+          "empatados": 7,
+          "perdidos": 3
+        },
+        {
+          "posicion": 6,
+          "equipo": "Burgos CF",
+          "puntos": 30,
+          "jugados": 18,
+          "ganados": 9,
+          "empatados": 3,
+          "perdidos": 6
+        },
+        {
+          "posicion": 7,
+          "equipo": "SD Eibar",
+          "puntos": 29,
+          "jugados": 18,
+          "ganados": 8,
+          "empatados": 5,
+          "perdidos": 5
+        },
+        {
+          "posicion": 8,
+          "equipo": "Córdoba CF",
+          "puntos": 29,
+          "jugados": 18,
+          "ganados": 9,
+          "empatados": 2,
+          "perdidos": 7
+        },
+        {
+          "posicion": 9,
+          "equipo": "UD Las Palmas",
+          "puntos": 27,
+          "jugados": 18,
+          "ganados": 8,
+          "empatados": 3,
+          "perdidos": 7
+        },
+        {
+          "posicion": 10,
+          "equipo": "Real Valladolid CF",
+          "puntos": 25,
+          "jugados": 18,
+          "ganados": 7,
+          "empatados": 4,
+          "perdidos": 7
+        },
+        {
+          "posicion": 11,
+          "equipo": "Real Oviedo",
+          "puntos": 25,
+          "jugados": 18,
+          "ganados": 7,
+          "empatados": 4,
+          "perdidos": 7
+        },
+        {
+          "posicion": 12,
+          "equipo": "Real Sporting de Gijón",
+          "puntos": 25,
+          "jugados": 18,
+          "ganados": 7,
+          "empatados": 4,
+          "perdidos": 7,
+          "destacado": true
+        },
+        {
+          "posicion": 13,
+          "equipo": "CD Tenerife",
+          "puntos": 23,
+          "jugados": 18,
+          "ganados": 5,
+          "empatados": 8,
+          "perdidos": 5
+        },
+        {
+          "posicion": 14,
+          "equipo": "CE Sabadell FC",
+          "puntos": 22,
+          "jugados": 18,
+          "ganados": 4,
+          "empatados": 10,
+          "perdidos": 4
+        },
+        {
+          "posicion": 15,
+          "equipo": "CD Eldense",
+          "puntos": 21,
+          "jugados": 18,
+          "ganados": 6,
+          "empatados": 3,
+          "perdidos": 9
+        },
+        {
+          "posicion": 16,
+          "equipo": "FC Andorra",
+          "puntos": 20,
+          "jugados": 18,
+          "ganados": 6,
+          "empatados": 2,
+          "perdidos": 10
+        },
+        {
+          "posicion": 17,
+          "equipo": "CD Leganés",
+          "puntos": 20,
+          "jugados": 18,
+          "ganados": 5,
+          "empatados": 5,
+          "perdidos": 8
+        },
+        {
+          "posicion": 18,
+          "equipo": "Albacete Balompié",
+          "puntos": 18,
+          "jugados": 18,
+          "ganados": 5,
+          "empatados": 3,
+          "perdidos": 10
+        },
+        {
+          "posicion": 19,
+          "equipo": "RC Celta Fortuna",
+          "puntos": 16,
+          "jugados": 18,
+          "ganados": 3,
+          "empatados": 7,
+          "perdidos": 8
+        },
+        {
+          "posicion": 20,
+          "equipo": "Real Sociedad B",
+          "puntos": 16,
+          "jugados": 18,
+          "ganados": 4,
+          "empatados": 4,
+          "perdidos": 10
+        },
+        {
+          "posicion": 21,
+          "equipo": "Cádiz CF",
+          "puntos": 15,
+          "jugados": 18,
+          "ganados": 3,
+          "empatados": 6,
+          "perdidos": 9
+        },
+        {
+          "posicion": 22,
+          "equipo": "AD Ceuta FC",
+          "puntos": 7,
+          "jugados": 18,
+          "ganados": 1,
+          "empatados": 4,
+          "perdidos": 13
+        }
+      ]
+    },
+    "champions": {
+      "noticias": [
+        {
+          "titular": "Champions femenina: clasificados, sorteo y favoritos",
+          "resumen": "Definida la fase liga femenina, Barcelona, Olympique de Lyon, Bayern y Chelsea esperan ya en cuartos, mientras el Real Madrid deberá jugar el playoff como cabeza de serie. El sorteo de hoy en Nyon dejará trazado todo el cuadro hasta la final de Varsovia del 29 de mayo.",
+          "fuente": "ESPN",
+          "enlace": "https://www.espn.cl/futbol/champions-league/nota/_/id/17643065/uefa-womens-champions-league-ultima-jornada-posibilidades-clasificados",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El Bayern de Múnich vence 4-2 al Barcelona y pasa a cuartos de final",
+          "resumen": "El Bayern sorprendió al vigente campeón con un 3-0 en 18 minutos, con doblete de Klara Bühl, y acabó segundo de la fase liga pese a los goles de Patri Guijarro y Clàudia Pina. El Barcelona, cuarto, también accede directamente a cuartos.",
+          "fuente": "Golazo News",
+          "enlace": "https://www.golazonews.com/es/news/bayern-munich-beat-barcelona-4-2-to-reach-champions-league-quarters-2026-12-17",
+          "imagen": "https://www.golazonews.com/og/44865?p=1",
+          "credito_imagen": "Steffen Prößdorf / CC BY-SA 4.0 vía Wikimedia Commons"
+        },
+        {
+          "titular": "Athenea, doblete: el Real Madrid al playoff y el Barcelona, a cuartos",
+          "resumen": "El Real Madrid ganó en Roma con doblete de Athenea del Castillo y goles de Silvia Cristóbal y Signe Bruun, pero tendrá que jugar el playoff de febrero ante Benfica o Roma. Si lo supera, en cuartos le esperaría el Barcelona o el Chelsea.",
+          "fuente": "TuFutbolero (Relevo)",
+          "enlace": "https://www.tufutbolero.com/novedades/athenea-doblete-el-real-madrid-al-playoff-y-el-barcelona-a-c-9431e7",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ],
+      "clasificacion": [
+        {
+          "posicion": 1,
+          "equipo": "Real Madrid",
+          "puntos": 18,
+          "jugados": 6,
+          "ganados": 6,
+          "empatados": 0,
+          "perdidos": 0
+        },
+        {
+          "posicion": 2,
+          "equipo": "FC Barcelona",
+          "puntos": 15,
+          "jugados": 6,
+          "ganados": 5,
+          "empatados": 0,
+          "perdidos": 1
+        },
+        {
+          "posicion": 3,
+          "equipo": "Paris Saint-Germain",
+          "puntos": 14,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 2,
+          "perdidos": 0
+        },
+        {
+          "posicion": 4,
+          "equipo": "Como 1907",
+          "puntos": 13,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 1,
+          "perdidos": 1
+        },
+        {
+          "posicion": 5,
+          "equipo": "Real Betis",
+          "puntos": 13,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 1,
+          "perdidos": 1
+        },
+        {
+          "posicion": 6,
+          "equipo": "Borussia Dortmund",
+          "puntos": 13,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 1,
+          "perdidos": 1
+        },
+        {
+          "posicion": 7,
+          "equipo": "Liverpool",
+          "puntos": 12,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 0,
+          "perdidos": 2
+        },
+        {
+          "posicion": 8,
+          "equipo": "Sporting CP",
+          "puntos": 11,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 2,
+          "perdidos": 1
+        },
+        {
+          "posicion": 9,
+          "equipo": "Arsenal",
+          "puntos": 11,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 2,
+          "perdidos": 1
+        },
+        {
+          "posicion": 10,
+          "equipo": "Aston Villa",
+          "puntos": 10,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 1,
+          "perdidos": 2
+        },
+        {
+          "posicion": 11,
+          "equipo": "Manchester City",
+          "puntos": 10,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 1,
+          "perdidos": 2
+        },
+        {
+          "posicion": 12,
+          "equipo": "Galatasaray",
+          "puntos": 10,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 1,
+          "perdidos": 2
+        },
+        {
+          "posicion": 13,
+          "equipo": "Inter de Milán",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 14,
+          "equipo": "FC Porto",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 15,
+          "equipo": "Club Brugge",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 16,
+          "equipo": "Villarreal",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 17,
+          "equipo": "Fenerbahçe",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 3,
+          "perdidos": 1
+        },
+        {
+          "posicion": 18,
+          "equipo": "Bayern de Múnich",
+          "puntos": 8,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 2,
+          "perdidos": 2
+        },
+        {
+          "posicion": 19,
+          "equipo": "Atlético de Madrid",
+          "puntos": 8,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 2,
+          "perdidos": 2
+        },
+        {
+          "posicion": 20,
+          "equipo": "Manchester United",
+          "puntos": 8,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 2,
+          "perdidos": 2
+        },
+        {
+          "posicion": 21,
+          "equipo": "Shakhtar Donetsk",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 22,
+          "equipo": "LASK Linz",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 23,
+          "equipo": "VfB Stuttgart",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 24,
+          "equipo": "Viking FK",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 25,
+          "equipo": "SSC Napoli",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 26,
+          "equipo": "RB Leipzig",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 27,
+          "equipo": "Lille OSC",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 28,
+          "equipo": "FK Bodø/Glimt",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 29,
+          "equipo": "AS Roma",
+          "puntos": 6,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 3,
+          "perdidos": 2
+        },
+        {
+          "posicion": 30,
+          "equipo": "Racing Club de Lens",
+          "puntos": 6,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 0,
+          "perdidos": 4
+        },
+        {
+          "posicion": 31,
+          "equipo": "PSV",
+          "puntos": 5,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 2,
+          "perdidos": 3
+        },
+        {
+          "posicion": 32,
+          "equipo": "SK Slavia Praha",
+          "puntos": 4,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 1,
+          "perdidos": 4
+        },
+        {
+          "posicion": 33,
+          "equipo": "AEK Atenas",
+          "puntos": 4,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 1,
+          "perdidos": 4
+        },
+        {
+          "posicion": 34,
+          "equipo": "Feyenoord",
+          "puntos": 3,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 0,
+          "perdidos": 5
+        },
+        {
+          "posicion": 35,
+          "equipo": "Sabah FK",
+          "puntos": 3,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 0,
+          "perdidos": 5
+        },
+        {
+          "posicion": 36,
+          "equipo": "ŠK Slovan Bratislava",
+          "puntos": 0,
+          "jugados": 6,
+          "ganados": 0,
+          "empatados": 0,
+          "perdidos": 6
+        }
+      ]
+    },
+    "copa": {
+      "noticias": [
+        {
+          "titular": "Redoble y clímax para orquestar los octavos de final",
+          "resumen": "Sporting, Tenerife, Real Madrid y Athletic se quedaron con los últimos cuatro billetes de octavos en una noche de prórrogas y penaltis. El sorteo se celebra hoy a las 13:00 en la Ciudad del Fútbol de Las Rozas.",
+          "fuente": "RFEF",
+          "enlace": "https://rfef.es/es/noticias/redoble-y-climax-para-orquestar-los-octavos-de-final",
+          "imagen": "https://rfef.es/sites/default/files/styles/noticias_galeria_ficha/public/galeria/resultados_0.png.webp?itok=iM6HPwBg&cb=e53f034a",
+          "credito_imagen": "RFEF"
+        },
+        {
+          "titular": "Real Madrid cumple ante el Ávila y se instala en octavos de final de la Copa del Rey",
+          "resumen": "Un Madrid de suplentes ganó 1-3 en Ávila con goles de Dumfries, Carlos Espí y Vinícius, y el Athletic firmó un set en blanco (0-6) en Granada con doblete de Robert Navarro. Sporting y Tenerife completaron el cuadro de octavos entre los equipos de Segunda.",
+          "fuente": "La Jornada Maya (AFP)",
+          "enlace": "https://www.lajornadamaya.mx/internacional/272140/real-madrid-cumple-ante-el-avila-y-se-instala-en-octavos-de-final-de-la-copa-del-rey",
+          "imagen": "https://img.lajornadamaya.mx/123461797553920copa-vini.jpeg",
+          "credito_imagen": "@realmadrid"
+        },
+        {
+          "titular": "Así se jugó una nueva jornada en la Copa del Rey: todos los resultados",
+          "resumen": "Resumen de los cuatro cruces del jueves: Cádiz 2-4 Sporting tras la prórroga, Andorra 1-1 Tenerife con pase tinerfeño en penaltis, Granada 0-6 Athletic y Real Ávila 1-3 Real Madrid. Quedan así definidos los 16 equipos de octavos.",
+          "fuente": "DSPORTS",
+          "enlace": "https://www.directvsports.com/futbol/asi-se-jugo-una-nueva-jornada-en-la-copa-del-rey-todos-los-resultados-20261217-0006.html",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ]
+    },
+    "politica": {
+      "noticias": [
+        {
+          "titular": "Gobierno, PP y Vox se emplazan a nuevas reuniones sobre economía y política exterior para el traspaso de poderes",
+          "resumen": "Primera reunión presencial del traspaso en Moncloa, con Montserrat Lluís como primera dirigente de Vox en una cita política en el palacio presidencial. Las partes acordaron reuniones técnicas el martes sobre economía y política exterior, mientras el PP pidió que no se indulte al exfiscal general Álvaro García Ortiz.",
+          "fuente": "El País",
+          "enlace": "https://elpais.com/espana/2026-12-17/gobierno-pp-y-vox-se-emplazan-a-nuevas-reuniones-sobre-economia-y-politica-exterior-para-el-traspaso-de-poderes.html",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "La Fiscalía Europea y la UDEF entran en la sede de Vox en Madrid",
+          "resumen": "Agentes de la UDEF acudieron a la sede de Vox en la calle Bambú dentro de la investigación de la Fiscalía Europea sobre contratos de asistentes de Jorge Buxadé en la Eurocámara. Los hechos podrían constituir, según la Fiscalía, fraude al presupuesto de la UE, malversación y falsedad documental; Vox lo atribuye a una persecución política.",
+          "fuente": "Cadena SER",
+          "enlace": "https://cadenaser.com/nacional/2026/12/17/la-fiscalia-europea-y-la-udef-entran-en-la-sede-de-vox-cadena-ser/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "La negociación PP-Vox avanza lenta pero Feijóo quiere tener Gobierno antes del 15 de enero",
+          "resumen": "PP y Vox quieren llegar al 23 de diciembre, constitución de las Cortes, con el acuerdo programático cerrado o encarrilado, pero inmigración y prioridad nacional siguen siendo fricción. Feijóo maneja el 15 de enero como horizonte para la investidura, sin despejar si Vox entrará en el Gobierno.",
+          "fuente": "Artículo 14",
+          "enlace": "https://www.articulo14.es/politica/la-negociacion-pp-vox-avanza-lenta-pero-feijoo-quiere-tener-gobierno-antes-del-15-de-enero-20261217.html",
+          "imagen": "https://sta.articulo14.es/main-files/uploads/2026/11/Abascal-16.jpg",
+          "credito_imagen": "EFE/Kiko Huesca"
+        },
+        {
+          "titular": "Aplausos y reconocimiento a Sánchez en su despedida tras su último Consejo Europeo",
+          "resumen": "Pedro Sánchez participó el miércoles en su último Consejo Europeo tras ocho años, con vídeo homenaje, aplausos de los Veintisiete y una fotografía dedicada de António Costa. La negociación del presupuesto europeo se aplazó a enero, cuando previsiblemente ya presida Feijóo.",
+          "fuente": "El País",
+          "enlace": "https://elpais.com/espana/2026-12-17/aplausos-y-reconocimiento-a-sanchez-en-su-despedida-tras-su-ultimo-consejo-europeo.html",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ]
+    },
+    "espana": {
+      "noticias": [
+        {
+          "titular": "Reabre la alta velocidad Madrid-Sevilla con el 60 % de los servicios tras el accidente de Urda",
+          "resumen": "La línea Madrid-Sevilla recuperó la circulación comercial 50 días después del accidente de Urda, con el 60 % de los servicios y previsión de llegar al 100 % en unos dos meses. Renfe, Ouigo e Iryo retoman las conexiones con seguimiento reforzado de Adif y nuevo procedimiento ante fallos del LZB.",
+          "fuente": "El Diario de Madrid",
+          "enlace": "https://www.eldiariodemadrid.es/sociedad/movilidad/reabre-alta-velocidad-madrid-sevilla-60-servicios-accidente-urda/20261217090506149798.html",
+          "imagen": "https://www.eldiariodemadrid.es/asset/thumbnail,1280,720,center,center/media/eldiariodemadrid/images/2026/01/27/2026012709590373870.jpg",
+          "credito_imagen": "Renfe"
+        },
+        {
+          "titular": "Tráfico prevé 24 millones de desplazamientos por carretera durante las Navidades",
+          "resumen": "La DGT activa hoy a las 15:00 la Operación Especial de Navidad, hasta la medianoche del 6 de enero, con 23,9 millones de desplazamientos largos previstos. Las tardes del 23 y el 30 de diciembre serán las más desfavorables para viajar.",
+          "fuente": "La Moncloa / DGT",
+          "enlace": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/Paginas/2026/171226-operacion-especial-navidad.aspx",
+          "imagen": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/PublishingImages/2026/171226-operacion-especial-navidad.jpg?RenditionID=32",
+          "credito_imagen": "DGT"
+        },
+        {
+          "titular": "Detenido el exciclista Óscar Freire por agredir a su exmujer y a otra persona",
+          "resumen": "Óscar Freire permanece detenido en dependencias de la Guardia Civil en Santander tras acudir, según fuentes policiales citadas por El País, al domicilio de su exmujer en Santillana del Mar y agredirla a ella y a un hombre que la acompañaba. El Gobierno de Cantabria le ha retirado el título de Hijo Predilecto.",
+          "fuente": "El País",
+          "enlace": "https://elpais.com/sociedad/2026-12-17/detenido-el-exciclista-oscar-freire-por-agredir-a-su-exmujer-y-a-otra-persona.html",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "La Xunta evita pronunciarse sobre el rescate de la AP-9 tras llevar Bruselas a España ante la justicia europea",
+          "resumen": "La Comisión Europea lleva a España ante el TJUE por las prórrogas sin licitación de la AP-9, hasta 2048, y de la AP-66, la autopista del Huerna que conecta Asturias con la Meseta, hasta 2050. BNG, PSOE y En Colectivo piden al próximo Gobierno que actúe sin esperar sentencia, mientras la Xunta prioriza la transferencia de la AP-9.",
+          "fuente": "Cadena SER",
+          "enlace": "https://cadenaser.com/galicia/2026/12/17/la-xunta-evita-pronunciarse-sobre-el-rescate-de-la-ap-9-tras-llevar-bruselas-a-espana-ante-la-justicia-europea-radio-coruna/",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ]
+    }
+  }
+}

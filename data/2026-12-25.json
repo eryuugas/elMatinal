@@ -1,0 +1,910 @@
+{
+  "fecha": "2026-12-25",
+  "secciones": {
+    "sporting": {
+      "noticias": [
+        {
+          "titular": "El Sporting supera las 6.000 entradas de abonados vendidas para la Copa ante el Barça en las primeras horas y anuncia hasta 200 euros para el público general",
+          "resumen": "Los abonados retiraron más de 6.000 localidades en las primeras horas de venta para los octavos de Copa ante el FC Barcelona (7 de enero, 21:00, El Molinón), con colas de hora y media en taquillas. Tienen su asiento reservado hasta el 29 de diciembre (gratis Socios de Honor, 25 euros Plata, 30 euros el resto); si quedan entradas, el público general pagará entre 110 y 200 euros desde el 4 de enero, y el Barça dispondrá de 550 localidades a 110 euros.",
+          "fuente": "La Rula Digital",
+          "enlace": "https://laruladigital.es/deportes/sporting-mas-6000-entradas-abonados-vendidas-barca-copa-primeras-horas/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Luis Enrique solo entrenaría en España al Sporting de Gijón",
+          "resumen": "Luis Enrique reiteró en Gavà, el 23 de diciembre, que el único club español que podría entrenar es el Sporting, y que en el cruce copero ante el Barça va «con el Sporting». La pieza repasa su vínculo con Mareo y que tiene contrato con el PSG hasta 2030, por lo que no hay regreso inmediato sobre la mesa.",
+          "fuente": "VAVEL España",
+          "enlace": "https://www.vavel.com/es/futbol/2026/12/24/1285025-luis-enrique-sporting-gijon-only-spanish-club-coach.html",
+          "imagen": "https://img.vavel.com/w1200_stock_s_photoImages_bunch_h5_6a1b671ba4128e61b277e250.jpg",
+          "credito_imagen": "Dani Vidaurre - VAVEL Images"
+        }
+      ]
+    },
+    "primera": {
+      "noticias": [
+        {
+          "titular": "El Barcelona consolidó Hegemonía en España",
+          "resumen": "Crónica de EFE fechada en Barcelona el 24 de diciembre: el Barça de Flick revalidó Liga y Supercopa en 2026, con 48 victorias en 57 partidos oficiales y 171 goles. Lamine Yamal cerró el año con 30 goles y 18 asistencias y Raphinha, con 43 tantos, lidera el Pichichi con 24; el equipo es líder con 51 puntos, ocho sobre el Real Madrid, y marca la Champions como gran objetivo de 2027.",
+          "fuente": "Americano Newspaper / EFE",
+          "enlace": "https://www.americanonewspaper.com/es/fifa/el-barcelona-consolido-hegemonia-en-espana/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "La carta a Santa Claus de Mou: Nico Paz y dos fichajes para el Real Madrid",
+          "resumen": "ESPN sostiene que Mourinho no quiere movimientos en enero y ha frenado las salidas de Endrick y Thiago Pitarch, pero repasa tres nombres que mejorarían la plantilla: Fabián Ruiz, Nico Paz (recompra de 80 millones en verano, según el medio) y Jacobo Ramón (recompra de 10 millones). Es una pieza de opinión y mercado, no fichajes cerrados.",
+          "fuente": "ESPN",
+          "enlace": "https://www.espn.cl/futbol/espana/nota/_/id/17673855/real-madrid-carta-santa-claus-mourinho-nico-paz-fichajes",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Por qué La Liga no tiene partidos en Navidad: convenio colectivo y televisión",
+          "resumen": "El parón navideño se explica, según Mundo Deportivo citado por el medio, por el convenio LaLiga-AFE, cuyo artículo 11 prohíbe partidos y actividad profesional el 24, 25 y 31 de diciembre y el 1 de enero. La competición se reanuda el sábado 2 de enero de 2027 con la jornada 18, con derbis como Espanyol-Barcelona y Rayo-Atlético.",
+          "fuente": "ALL Match",
+          "enlace": "https://allmatchball.com/es/story/100104035",
+          "imagen": "https://allmatchball.com/media/files/432e04f77f5114c12a660057e02e2ce8.webp",
+          "credito_imagen": "ALL Match"
+        },
+        {
+          "titular": "El dardo de Yago de Vega al Real Madrid tras su felicitación navideña: \"Es de agradecer que no se hayan acordado de los árbitros\"",
+          "resumen": "La SER recoge la felicitación navideña del Real Madrid, con Florentino Pérez y Mourinho deseando luchar por todo en 2027, y la ironía de Yago de Vega en El Larguero sobre las habituales quejas arbitrales del club. La pieza recuerda las críticas de Javier Tebas y del Athletic Club a Real Madrid Televisión.",
+          "fuente": "Cadena SER",
+          "enlace": "https://cadenaser.com/nacional/2026/12/24/el-dardo-de-yago-de-vega-al-real-madrid-tras-su-felicitacion-navidena-es-de-agradecer-que-no-se-hayan-acordado-de-los-arbitros-cadena-ser/",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ],
+      "clasificacion": [
+        {
+          "posicion": 1,
+          "equipo": "FC Barcelona",
+          "puntos": 51,
+          "jugados": 18,
+          "ganados": 17,
+          "empatados": 0,
+          "perdidos": 1
+        },
+        {
+          "posicion": 2,
+          "equipo": "Real Madrid CF",
+          "puntos": 43,
+          "jugados": 18,
+          "ganados": 14,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 3,
+          "equipo": "Club Atlético de Madrid",
+          "puntos": 38,
+          "jugados": 18,
+          "ganados": 12,
+          "empatados": 2,
+          "perdidos": 4
+        },
+        {
+          "posicion": 4,
+          "equipo": "Real Betis Balompié",
+          "puntos": 31,
+          "jugados": 17,
+          "ganados": 9,
+          "empatados": 4,
+          "perdidos": 4
+        },
+        {
+          "posicion": 5,
+          "equipo": "Sevilla FC",
+          "puntos": 29,
+          "jugados": 17,
+          "ganados": 8,
+          "empatados": 5,
+          "perdidos": 4
+        },
+        {
+          "posicion": 6,
+          "equipo": "Athletic Club",
+          "puntos": 27,
+          "jugados": 17,
+          "ganados": 7,
+          "empatados": 6,
+          "perdidos": 4
+        },
+        {
+          "posicion": 7,
+          "equipo": "Villarreal CF",
+          "puntos": 27,
+          "jugados": 17,
+          "ganados": 8,
+          "empatados": 3,
+          "perdidos": 6
+        },
+        {
+          "posicion": 8,
+          "equipo": "Real Sociedad de Fútbol",
+          "puntos": 25,
+          "jugados": 18,
+          "ganados": 8,
+          "empatados": 1,
+          "perdidos": 9
+        },
+        {
+          "posicion": 9,
+          "equipo": "Deportivo Alavés",
+          "puntos": 24,
+          "jugados": 17,
+          "ganados": 6,
+          "empatados": 6,
+          "perdidos": 5
+        },
+        {
+          "posicion": 10,
+          "equipo": "RCD Espanyol de Barcelona",
+          "puntos": 21,
+          "jugados": 17,
+          "ganados": 5,
+          "empatados": 6,
+          "perdidos": 6
+        },
+        {
+          "posicion": 11,
+          "equipo": "Rayo Vallecano de Madrid",
+          "puntos": 21,
+          "jugados": 17,
+          "ganados": 6,
+          "empatados": 3,
+          "perdidos": 8
+        },
+        {
+          "posicion": 12,
+          "equipo": "Real Racing Club de Santander",
+          "puntos": 21,
+          "jugados": 17,
+          "ganados": 6,
+          "empatados": 3,
+          "perdidos": 8
+        },
+        {
+          "posicion": 13,
+          "equipo": "RC Deportivo La Coruña",
+          "puntos": 19,
+          "jugados": 17,
+          "ganados": 4,
+          "empatados": 7,
+          "perdidos": 6
+        },
+        {
+          "posicion": 14,
+          "equipo": "CA Osasuna",
+          "puntos": 19,
+          "jugados": 17,
+          "ganados": 5,
+          "empatados": 4,
+          "perdidos": 8
+        },
+        {
+          "posicion": 15,
+          "equipo": "Valencia CF",
+          "puntos": 17,
+          "jugados": 17,
+          "ganados": 4,
+          "empatados": 5,
+          "perdidos": 8
+        },
+        {
+          "posicion": 16,
+          "equipo": "Getafe CF",
+          "puntos": 16,
+          "jugados": 17,
+          "ganados": 4,
+          "empatados": 4,
+          "perdidos": 9
+        },
+        {
+          "posicion": 17,
+          "equipo": "RC Celta de Vigo",
+          "puntos": 14,
+          "jugados": 17,
+          "ganados": 2,
+          "empatados": 8,
+          "perdidos": 7
+        },
+        {
+          "posicion": 18,
+          "equipo": "Levante UD",
+          "puntos": 13,
+          "jugados": 17,
+          "ganados": 2,
+          "empatados": 7,
+          "perdidos": 8
+        },
+        {
+          "posicion": 19,
+          "equipo": "Elche CF",
+          "puntos": 12,
+          "jugados": 17,
+          "ganados": 2,
+          "empatados": 6,
+          "perdidos": 9
+        },
+        {
+          "posicion": 20,
+          "equipo": "Málaga CF",
+          "puntos": 5,
+          "jugados": 17,
+          "ganados": 0,
+          "empatados": 5,
+          "perdidos": 12
+        }
+      ]
+    },
+    "segunda": {
+      "noticias": [
+        {
+          "titular": "¿Cuándo vuelve la Segunda División? Horarios de la jornada 20 y clasificación",
+          "resumen": "LaLiga Hypermotion regresa el sábado 2 de enero de 2027 con el Eibar-Real Sociedad B y cierra la jornada 20 el lunes 4 con el Eldense-Ceuta; destacan Granada-Almería, el derbi canario Las Palmas-Tenerife, Oviedo-Castellón y Mallorca-Sporting. En el parón manda el Castellón (46), seguido de Almería (39) y Burgos (33), con el Sporting décimo (28) y el Cádiz penúltimo (15).",
+          "fuente": "BetBrothers",
+          "enlace": "https://betbrothers.es/noticias/cuando-vuelve-segunda-division/",
+          "imagen": "https://betbrothers.es/media/uploads/bbes/2026/12/partido-segunda-division-racing-huesca.jpg",
+          "credito_imagen": "Cesar Ortiz Gonzalez / Shutterstock.com"
+        },
+        {
+          "titular": "Sanción a Santiago Lencina del Burgos por mostrar una camiseta",
+          "resumen": "El Comité de Disciplina sancionó a Santiago Lencina, del Burgos, por levantarse la camiseta tras marcar el tercer gol en el Girona-Burgos y mostrar el lema «DEP amigo Brandon», según consta en el acta arbitral. La resolución se hizo pública el miércoles anterior a la publicación.",
+          "fuente": "2026 Campeones",
+          "enlace": "https://www.2026campeones.com/noticia/sancion-a-santiago-lencina-del-burgos-por-mostrar-una-camiseta-406",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "FC Cartagena no negociará ventas de enero de su trío clave y exige cláusulas completas",
+          "resumen": "Según Sport, citado por el medio, el Cartagena no negociará en enero por Marcos Moreno, Iván Ribeiro ni Raúl Dacosta y remitirá a las cláusulas completas, sin plazos. Ribeiro, con cláusula de 500.000 euros, está en las listas del Cádiz y del Granada, sin oferta formal todavía.",
+          "fuente": "ALL Match",
+          "enlace": "https://allmatchball.com/es/story/100103931",
+          "imagen": "https://allmatchball.com/media/files/84f4c20bb0ed39691fb9fe1fc4e80af2.webp",
+          "credito_imagen": "ALL Match"
+        }
+      ],
+      "clasificacion": [
+        {
+          "posicion": 1,
+          "equipo": "CD Castellón",
+          "puntos": 46,
+          "jugados": 19,
+          "ganados": 14,
+          "empatados": 4,
+          "perdidos": 1
+        },
+        {
+          "posicion": 2,
+          "equipo": "UD Almería",
+          "puntos": 39,
+          "jugados": 19,
+          "ganados": 12,
+          "empatados": 3,
+          "perdidos": 4
+        },
+        {
+          "posicion": 3,
+          "equipo": "Burgos CF",
+          "puntos": 33,
+          "jugados": 19,
+          "ganados": 10,
+          "empatados": 3,
+          "perdidos": 6
+        },
+        {
+          "posicion": 4,
+          "equipo": "SD Eibar",
+          "puntos": 32,
+          "jugados": 19,
+          "ganados": 9,
+          "empatados": 5,
+          "perdidos": 5
+        },
+        {
+          "posicion": 5,
+          "equipo": "RCD Mallorca",
+          "puntos": 32,
+          "jugados": 19,
+          "ganados": 8,
+          "empatados": 8,
+          "perdidos": 3
+        },
+        {
+          "posicion": 6,
+          "equipo": "Granada CF",
+          "puntos": 32,
+          "jugados": 19,
+          "ganados": 9,
+          "empatados": 5,
+          "perdidos": 5
+        },
+        {
+          "posicion": 7,
+          "equipo": "Girona FC",
+          "puntos": 31,
+          "jugados": 19,
+          "ganados": 9,
+          "empatados": 4,
+          "perdidos": 6
+        },
+        {
+          "posicion": 8,
+          "equipo": "Córdoba CF",
+          "puntos": 30,
+          "jugados": 19,
+          "ganados": 9,
+          "empatados": 3,
+          "perdidos": 7
+        },
+        {
+          "posicion": 9,
+          "equipo": "Real Valladolid",
+          "puntos": 28,
+          "jugados": 19,
+          "ganados": 8,
+          "empatados": 4,
+          "perdidos": 7
+        },
+        {
+          "posicion": 10,
+          "equipo": "Real Sporting de Gijón",
+          "puntos": 28,
+          "jugados": 19,
+          "ganados": 8,
+          "empatados": 4,
+          "perdidos": 7,
+          "destacado": true
+        },
+        {
+          "posicion": 11,
+          "equipo": "UD Las Palmas",
+          "puntos": 27,
+          "jugados": 19,
+          "ganados": 8,
+          "empatados": 3,
+          "perdidos": 8
+        },
+        {
+          "posicion": 12,
+          "equipo": "Real Oviedo",
+          "puntos": 26,
+          "jugados": 19,
+          "ganados": 7,
+          "empatados": 5,
+          "perdidos": 7
+        },
+        {
+          "posicion": 13,
+          "equipo": "CE Sabadell FC",
+          "puntos": 25,
+          "jugados": 19,
+          "ganados": 5,
+          "empatados": 10,
+          "perdidos": 4
+        },
+        {
+          "posicion": 14,
+          "equipo": "CD Tenerife",
+          "puntos": 24,
+          "jugados": 19,
+          "ganados": 5,
+          "empatados": 9,
+          "perdidos": 5
+        },
+        {
+          "posicion": 15,
+          "equipo": "CD Eldense",
+          "puntos": 24,
+          "jugados": 19,
+          "ganados": 7,
+          "empatados": 3,
+          "perdidos": 9
+        },
+        {
+          "posicion": 16,
+          "equipo": "FC Andorra",
+          "puntos": 23,
+          "jugados": 19,
+          "ganados": 7,
+          "empatados": 2,
+          "perdidos": 10
+        },
+        {
+          "posicion": 17,
+          "equipo": "CD Leganés",
+          "puntos": 20,
+          "jugados": 19,
+          "ganados": 5,
+          "empatados": 5,
+          "perdidos": 9
+        },
+        {
+          "posicion": 18,
+          "equipo": "Albacete Balompié",
+          "puntos": 19,
+          "jugados": 19,
+          "ganados": 5,
+          "empatados": 4,
+          "perdidos": 10
+        },
+        {
+          "posicion": 19,
+          "equipo": "Real Sociedad B",
+          "puntos": 17,
+          "jugados": 19,
+          "ganados": 4,
+          "empatados": 5,
+          "perdidos": 10
+        },
+        {
+          "posicion": 20,
+          "equipo": "RC Celta Fortuna",
+          "puntos": 16,
+          "jugados": 19,
+          "ganados": 3,
+          "empatados": 7,
+          "perdidos": 9
+        },
+        {
+          "posicion": 21,
+          "equipo": "Cádiz CF",
+          "puntos": 15,
+          "jugados": 19,
+          "ganados": 3,
+          "empatados": 6,
+          "perdidos": 10
+        },
+        {
+          "posicion": 22,
+          "equipo": "AD Ceuta FC",
+          "puntos": 7,
+          "jugados": 19,
+          "ganados": 1,
+          "empatados": 4,
+          "perdidos": 14
+        }
+      ]
+    },
+    "champions": {
+      "noticias": [
+        {
+          "titular": "Flick pide la Champions para 2027 sin renunciar a la Liga",
+          "resumen": "Hansi Flick declaró en una entrevista con Sport publicada el jueves 24 que su gran deseo para 2027 es la Champions, aunque también valora encadenar una tercera Liga seguida. El Barça llega al parón segundo en la fase liga europea con 15 puntos y le basta una victoria en enero (Sporting de Portugal o Como) para asegurarse el pase directo a octavos.",
+          "fuente": "Barça Hoy",
+          "enlace": "https://barcahoy.com/flick-champions-2027-deseo-barca",
+          "imagen": "https://barcahoy.com/data/fotosno/flick-champions-2027-deseo-barca.jpg",
+          "credito_imagen": "Barça Hoy"
+        },
+        {
+          "titular": "Raphinha, revelación del Barça como nueve y sueña con la Champions",
+          "resumen": "Raphinha, reconvertido en delantero centro titular tras frustrarse el fichaje de Julián Álvarez, suma 24 goles en Liga y 5 en Champions a sus 30 años. En una entrevista con Mundo Deportivo confesó que sueña con ganar la Champions y con conquistarlo todo con el Barça en 2027.",
+          "fuente": "Golazo.hn",
+          "enlace": "https://golazo.hn/raphinha-nueve-titular-barca-sueno-champions/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Filtran el último balón de Adidas en la Champions: por qué se va tras 26 años y cuánto pagará Nike desde 2027",
+          "resumen": "Según la filtración de Footy Headlines, el balón de la final de Madrid del 5 de junio de 2027 será blanco con estrellas doradas y las sedes de las finales desde 2002, como despedida de Adidas tras 26 años. Nike tomará el relevo desde 2027-28 hasta 2031 y pagaría unos 45 millones de dólares anuales, cifra no confirmada por UEFA ni Nike; el diseño aún no es oficial.",
+          "fuente": "El Camerino",
+          "enlace": "https://elcamerino.ec/internacional/balon-filtrado-champions-league-2027-adidas-nike/",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ],
+      "clasificacion": [
+        {
+          "posicion": 1,
+          "equipo": "Real Madrid CF",
+          "puntos": 18,
+          "jugados": 6,
+          "ganados": 6,
+          "empatados": 0,
+          "perdidos": 0
+        },
+        {
+          "posicion": 2,
+          "equipo": "FC Barcelona",
+          "puntos": 15,
+          "jugados": 6,
+          "ganados": 5,
+          "empatados": 0,
+          "perdidos": 1
+        },
+        {
+          "posicion": 3,
+          "equipo": "Paris Saint-Germain FC",
+          "puntos": 14,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 2,
+          "perdidos": 0
+        },
+        {
+          "posicion": 4,
+          "equipo": "Como 1907",
+          "puntos": 13,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 1,
+          "perdidos": 1
+        },
+        {
+          "posicion": 5,
+          "equipo": "Real Betis Balompié",
+          "puntos": 13,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 1,
+          "perdidos": 1
+        },
+        {
+          "posicion": 6,
+          "equipo": "Borussia Dortmund",
+          "puntos": 13,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 1,
+          "perdidos": 1
+        },
+        {
+          "posicion": 7,
+          "equipo": "Liverpool FC",
+          "puntos": 12,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 0,
+          "perdidos": 2
+        },
+        {
+          "posicion": 8,
+          "equipo": "Sporting Clube de Portugal",
+          "puntos": 11,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 2,
+          "perdidos": 1
+        },
+        {
+          "posicion": 9,
+          "equipo": "Arsenal FC",
+          "puntos": 11,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 2,
+          "perdidos": 1
+        },
+        {
+          "posicion": 10,
+          "equipo": "Aston Villa FC",
+          "puntos": 10,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 1,
+          "perdidos": 2
+        },
+        {
+          "posicion": 11,
+          "equipo": "Manchester City FC",
+          "puntos": 10,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 1,
+          "perdidos": 2
+        },
+        {
+          "posicion": 12,
+          "equipo": "Galatasaray SK",
+          "puntos": 10,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 1,
+          "perdidos": 2
+        },
+        {
+          "posicion": 13,
+          "equipo": "FC Internazionale Milano",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 14,
+          "equipo": "FC Porto",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 15,
+          "equipo": "Club Brugge KV",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 16,
+          "equipo": "Villarreal CF",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 17,
+          "equipo": "Fenerbahçe SK",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 3,
+          "perdidos": 1
+        },
+        {
+          "posicion": 18,
+          "equipo": "FC Bayern München",
+          "puntos": 8,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 2,
+          "perdidos": 2
+        },
+        {
+          "posicion": 19,
+          "equipo": "Club Atlético de Madrid",
+          "puntos": 8,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 2,
+          "perdidos": 2
+        },
+        {
+          "posicion": 20,
+          "equipo": "Manchester United FC",
+          "puntos": 8,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 2,
+          "perdidos": 2
+        },
+        {
+          "posicion": 21,
+          "equipo": "FK Shakhtar Donetsk",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 22,
+          "equipo": "LASK Linz",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 23,
+          "equipo": "VfB Stuttgart",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 24,
+          "equipo": "Viking FK",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 25,
+          "equipo": "SSC Napoli",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 26,
+          "equipo": "RB Leipzig",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 27,
+          "equipo": "Lille OSC",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 28,
+          "equipo": "FK Bodø/Glimt",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 29,
+          "equipo": "AS Roma",
+          "puntos": 6,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 3,
+          "perdidos": 2
+        },
+        {
+          "posicion": 30,
+          "equipo": "Racing Club de Lens",
+          "puntos": 6,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 0,
+          "perdidos": 4
+        },
+        {
+          "posicion": 31,
+          "equipo": "PSV",
+          "puntos": 5,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 2,
+          "perdidos": 3
+        },
+        {
+          "posicion": 32,
+          "equipo": "SK Slavia Praha",
+          "puntos": 4,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 1,
+          "perdidos": 4
+        },
+        {
+          "posicion": 33,
+          "equipo": "PAE AEK",
+          "puntos": 4,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 1,
+          "perdidos": 4
+        },
+        {
+          "posicion": 34,
+          "equipo": "Feyenoord Rotterdam",
+          "puntos": 3,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 0,
+          "perdidos": 5
+        },
+        {
+          "posicion": 35,
+          "equipo": "Sabah FK",
+          "puntos": 3,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 0,
+          "perdidos": 5
+        },
+        {
+          "posicion": 36,
+          "equipo": "ŠK Slovan Bratislava",
+          "puntos": 0,
+          "jugados": 6,
+          "ganados": 0,
+          "empatados": 0,
+          "perdidos": 6
+        }
+      ]
+    },
+    "copa": {
+      "noticias": [
+        {
+          "titular": "Europa - Real Madrid: cuándo es, hora y dónde ver la Copa",
+          "resumen": "El Europa-Real Madrid de octavos se jugará el miércoles 6 de enero a las 21:00 en el Nou Sardenya, en abierto por La 1 y TV3, único cruce de la ronda en abierto. A 24 de diciembre no consta ninguna decisión de la RFEF de cambiar la sede, pese a los rumores, y la venta de entradas, desde el 28 de diciembre, se limita a socios del club de Gràcia.",
+          "fuente": "Oh My Football",
+          "enlace": "https://ohmyfootball.com/es/news/4278/ce-europa-v-real-madrid-copa-del-rey-date-time-and-tv-channel",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ]
+    },
+    "politica": {
+      "noticias": [
+        {
+          "titular": "El Rey insta en su mensaje de Navidad a superar el clima de división en la nueva etapa política",
+          "resumen": "Felipe VI pidió en su mensaje de Nochebuena que en la nueva legislatura prevalezcan el respeto y la concordia y advirtió contra normalizar el enfrentamiento y la división. También recordó a las víctimas de los accidentes ferroviarios de Adamuz y Urda, la crisis migratoria en Ceuta, la vivienda y la brecha entre los datos macroeconómicos y la vida diaria, según El País.",
+          "fuente": "El País",
+          "enlace": "https://elpais.com/espana/2026-12-24/el-rey-insta-en-su-mensaje-de-navidad-a-superar-el-clima-de-division-en-la-nueva-etapa-politica.html",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Feijóo y Abascal consolidan su acuerdo en las Cortes mientras el PP programa la investidura para el 11 y 12 de enero",
+          "resumen": "PP y Vox estrenaron su coordinación parlamentaria sumando 186 votos para la presidencia del Congreso y repartiéndose puestos en las Mesas de ambas cámaras, según Ceuta24Horas. El PP trabaja con celebrar la investidura de Feijóo el 11 y 12 de enero, mientras sigue sin confirmarse si Vox entrará en un Gobierno de coalición o apoyará desde el Parlamento.",
+          "fuente": "Ceuta24Horas",
+          "enlace": "https://ceuta24horas.com/2026/12/24/feijoo-y-abascal-consolidan-su-acuerdo-en-las-cortes-mientras-el-pp-programa-la-investidura-para-el-11-y-12-de-enero/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "La izquierda intenta rearmarse en un Congreso en minoría: \"Van a saco\"",
+          "resumen": "PSOE y Frente Amplio afrontan la XVI Legislatura en minoría frente a la mayoría de 186 escaños de PP, Vox y UPN que eligió a Cayetana Álvarez de Toledo presidenta del Congreso, según Artículo 14. Fuentes socialistas citadas por el medio denuncian que la nueva Mesa quiere recortar la asignación por grupo parlamentario y limitar la creación de grupos pequeños y el uso de lenguas cooficiales, extremos que Armengol criticó públicamente.",
+          "fuente": "Artículo 14",
+          "enlace": "https://www.articulo14.es/politica/la-izquierda-intenta-rearmarse-en-un-congreso-en-minoria-van-a-saco-20261224.html",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Sánchez se despide de las tropas en el exterior: “Gracias por contribuir a que España sea un país respetado en todo el mundo”",
+          "resumen": "Pedro Sánchez, presidente en funciones, se despidió por videoconferencia de los cerca de 3.000 militares españoles desplegados en el exterior en su último mensaje navideño como presidente, acompañado por Margarita Robles. Agradeció su labor en misiones de paz y en emergencias como los incendios y los accidentes de tren de este año, y recordó a los 175 militares fallecidos en misiones internacionales, según El País.",
+          "fuente": "El País",
+          "enlace": "https://elpais.com/espana/2026-12-24/sanchez-se-despide-de-las-tropas-en-el-exterior-gracias-por-contribuir-a-que-espana-sea-un-pais-respetado-en-todo-el-mundo.html",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ]
+    },
+    "espana": {
+      "noticias": [
+        {
+          "titular": "El BOE activa los últimos decretos de protección social",
+          "resumen": "El BOE del jueves publicó la entrada en vigor de la revalorización de las pensiones, la prórroga de las bonificaciones al transporte público durante 2027, la ampliación de permisos por duelo y nacimiento, la extensión del impuesto a la banca y la creación de la Tarjeta Europea de Discapacidad, según El País. El paquete combina normas del Consejo de Ministros del 22 de diciembre con cinco decretos convalidados por el Congreso.",
+          "fuente": "El País",
+          "enlace": "https://elpais.com/economia/2026-12-24/el-boe-activa-los-ultimos-decretos-de-proteccion-social.html",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Los repartidores a domicilio convocan una huelga en Navidad y Año Nuevo que afecta a 600 trabajadores en A Coruña",
+          "resumen": "Los riders están llamados a la primera huelga estatal del sector el 25 de diciembre y el 1 de enero, con más de 27.000 trabajadores afectados en toda España, según Cadena SER. Reclaman un convenio colectivo común, el pago del kilometraje real y pluses de nocturnidad, y denuncian que algunas empresas aplican convenios caducados desde 2006.",
+          "fuente": "Cadena SER",
+          "enlace": "https://cadenaser.com/galicia/2026/12/24/los-repartidores-a-domicilio-convocan-una-huelga-en-navidad-y-ano-nuevo-que-afecta-a-600-trabajadores-en-a-coruna-radio-coruna/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El tiempo en Navidad 2026: cuándo vuelven la lluvia, la nieve y las heladas según Aemet",
+          "resumen": "La predicción especial de Navidad de Aemet, difundida el jueves 24, prevé tiempo estable y sin lluvias el 25 y el 26, con nieblas matinales, heladas en el interior y máximas por encima de 20 grados en el Mediterráneo. El domingo 27 volverán las precipitaciones al norte con cota de nieve de 1.200-1.400 metros, y el lunes 28 y martes 29 una posible dana podría dejar lluvias abundantes en el este y el sur peninsular y Baleares.",
+          "fuente": "El Diario de Madrid",
+          "enlace": "https://www.eldiariodemadrid.es/madrid/tiempo-navidad-2026-lluvia-nieve-domingo-dana-aemet-nochevieja/20261224145219150241.html",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Los accidentes complican el tráfico en plena Nochebuena",
+          "resumen": "Seis accidentes complicaron la tarde de Nochebuena los desplazamientos por carretera, con el corte de la A-27 en Valls (Tarragona) como incidencia más destacada y nieve en 19 carreteras secundarias, sobre todo en Huesca, según El Folio citando el balance de la DGT. Tráfico prevé 6,33 millones de desplazamientos de largo recorrido entre el 23 y el 27 de diciembre y 23,97 millones en el conjunto de las fiestas hasta el 6 de enero.",
+          "fuente": "El Folio",
+          "enlace": "https://elfolio.es/carreteras-cortadas-nochebuena-2026/",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ]
+    }
+  }
+}

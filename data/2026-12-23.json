@@ -1,0 +1,958 @@
+{
+  "fecha": "2026-12-23",
+  "secciones": {
+    "sporting": {
+      "noticias": [
+        {
+          "titular": "Los abonados pagarán 25 ó 30 euros por ver al Barça el jueves 7 de enero",
+          "resumen": "El Sporting ya ha fijado los suplementos para los octavos de Copa ante el FC Barcelona en El Molinón, el jueves 7 de enero a las 21:00: 25 euros para los Socios de Plata, 30 para el resto de abonados y acceso gratuito para los Socios de Honor. La venta para abonados va del miércoles 23 al martes 29 de diciembre, en el Área de Abonados y en taquillas, y las localidades no retiradas se liberarán para fases posteriores. Según AS, en la junta del lunes un accionista pidió a Irarragorri que el suplemento no pasara de 20 euros, sin éxito, y el club espera la mayor recaudación por un partido de la era Orlegi.",
+          "fuente": "AS",
+          "enlace": "https://as.com/futbol/los-abonados-pagaran-25-o-30-euros-por-ver-al-barca-el-jueves-7-de-enero-f202612-n/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Un fichaje de Primera para dar un salto de nivel",
+          "resumen": "Según Killer Asturias, el Sporting no buscará en enero cubrir una carencia concreta, sino concentrar los recursos en un solo futbolista, a ser posible de Primera con pocos minutos, que eleve el nivel de una plantilla ya amplia de 26 jugadores. Larcamón se declara conforme con todas las posiciones y descarta «fichar por rellenar»; no se reforzarán ni la portería ni la delantera, y las zonas mejorables serían el carril zurdo, el centro del campo y la banda derecha tras la ausencia de Konrad. El medio estima en cerca de un millón de euros el impulso económico de la Copa para acudir al mercado, y ve lejana una salida de Diego Sánchez.",
+          "fuente": "Killer Asturias",
+          "enlace": "https://killerasturias.com/noticias/un-fichaje-de-primera-para-dar-un-salto-de-nivel",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El Sporting de Gijón convoca un foro con aficionados para el 12 de enero de 2027",
+          "resumen": "El club celebrará el 12 de enero un foro especial en el que el presidente ejecutivo, José Riestra, y el entrenador, Nico Larcamón, responderán preguntas, dudas, sugerencias y críticas de los aficionados. El proceso de inscripción para abonados se anunciará a principios de enero.",
+          "fuente": "Asturias Actualidad",
+          "enlace": "https://asturiasactualidad.es/el-sporting-de-gijon-convoca-un-foro-con-aficionados-para-el-12-de-enero-de-2027/",
+          "imagen": "https://asturiasactualidad.es/wp-content/uploads/2026/12/El-Sporting-de-Gijon-convoca-un-foro-con-aficionados-para.jpg",
+          "credito_imagen": "Asturias Actualidad"
+        }
+      ]
+    },
+    "primera": {
+      "noticias": [
+        {
+          "titular": "El Barça manda con ocho puntos de ventaja y el Athletic remonta al Betis",
+          "resumen": "La jornada 17, última de 2026, dejó al Barcelona líder con 51 puntos tras ganar 3-0 a la Real Sociedad, ocho por encima del Real Madrid, que venció 0-3 al Deportivo. El Athletic remontó en San Mamés al Betis (2-1) pese a jugar en inferioridad y se colocó sexto con 27 puntos, mientras el Atlético, tercero con 38, ganó 0-2 en Vigo. En la zona baja, Levante, Elche y Málaga ocupan las plazas de descenso.",
+          "fuente": "La Gaceta de Guardamar",
+          "enlace": "https://www.lagacetadeguardamar.com/noticia/el-barca-manda-con-ocho-puntos-de-ventaja-y-el-athletic-remonta-al-betis",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Sergio Akieme firma con el Málaga CF como primer refuerzo de invierno",
+          "resumen": "El lateral zurdo Sergio Akieme se incorpora al Málaga, colista de Primera, para lo que resta de temporada tras pasar el reconocimiento médico y firmar en La Rosaleda. Es la primera incorporación invernal del conjunto blanquiazul y se unirá al trabajo del equipo tras el parón navideño. Akieme, formado en el Rayo Vallecano, llega procedente del Stade de Reims, donde jugó en Ligue 1 y Ligue 2.",
+          "fuente": "InforMálaga",
+          "enlace": "https://informalaga.es/noticias/sergio-akieme-firma-malaga-cf-como-primer-refuerzo-invierno-d8w2v",
+          "imagen": "https://informalaga.es/storage/reducidas/1440/noticias/01MAEJDECPAQTZDWR07TA57EYX.webp",
+          "credito_imagen": "Málaga CF"
+        },
+        {
+          "titular": "LaLiga pasa el Valencia-Málaga al 10 de enero",
+          "resumen": "Según informó Mundo Deportivo el 22 de diciembre, LaLiga ha retrasado el Valencia-Málaga de Mestalla del sábado 9 al domingo 10 de enero de 2027, con inicio a las 16:15 en lugar de las 18:30. El cambio busca garantizar las 48 horas de descanso del Valencia tras su partido de Copa del Rey ante el Alavés del 7 de enero.",
+          "fuente": "NÍTIDO (con datos de Mundo Deportivo)",
+          "enlace": "https://www.nitido.cr/deportes/laliga-pasa-valencia-malaga-10-enero",
+          "imagen": "https://www.nitido.cr/_emdash/api/media/file/01MAETZS642SJQYZP73PFE6ZQ1.png",
+          "credito_imagen": "NÍTIDO"
+        }
+      ],
+      "clasificacion": [
+        {
+          "posicion": 1,
+          "equipo": "FC Barcelona",
+          "puntos": 51,
+          "jugados": 18,
+          "ganados": 17,
+          "empatados": 0,
+          "perdidos": 1
+        },
+        {
+          "posicion": 2,
+          "equipo": "Real Madrid CF",
+          "puntos": 43,
+          "jugados": 18,
+          "ganados": 14,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 3,
+          "equipo": "Club Atlético de Madrid",
+          "puntos": 38,
+          "jugados": 18,
+          "ganados": 12,
+          "empatados": 2,
+          "perdidos": 4
+        },
+        {
+          "posicion": 4,
+          "equipo": "Real Betis Balompié",
+          "puntos": 31,
+          "jugados": 17,
+          "ganados": 9,
+          "empatados": 4,
+          "perdidos": 4
+        },
+        {
+          "posicion": 5,
+          "equipo": "Sevilla FC",
+          "puntos": 29,
+          "jugados": 17,
+          "ganados": 8,
+          "empatados": 5,
+          "perdidos": 4
+        },
+        {
+          "posicion": 6,
+          "equipo": "Athletic Club",
+          "puntos": 27,
+          "jugados": 17,
+          "ganados": 7,
+          "empatados": 6,
+          "perdidos": 4
+        },
+        {
+          "posicion": 7,
+          "equipo": "Villarreal CF",
+          "puntos": 27,
+          "jugados": 17,
+          "ganados": 8,
+          "empatados": 3,
+          "perdidos": 6
+        },
+        {
+          "posicion": 8,
+          "equipo": "Real Sociedad de Fútbol",
+          "puntos": 25,
+          "jugados": 18,
+          "ganados": 8,
+          "empatados": 1,
+          "perdidos": 9
+        },
+        {
+          "posicion": 9,
+          "equipo": "Deportivo Alavés",
+          "puntos": 24,
+          "jugados": 17,
+          "ganados": 6,
+          "empatados": 6,
+          "perdidos": 5
+        },
+        {
+          "posicion": 10,
+          "equipo": "RCD Espanyol de Barcelona",
+          "puntos": 21,
+          "jugados": 17,
+          "ganados": 5,
+          "empatados": 6,
+          "perdidos": 6
+        },
+        {
+          "posicion": 11,
+          "equipo": "Rayo Vallecano de Madrid",
+          "puntos": 21,
+          "jugados": 17,
+          "ganados": 6,
+          "empatados": 3,
+          "perdidos": 8
+        },
+        {
+          "posicion": 12,
+          "equipo": "Real Racing Club de Santander",
+          "puntos": 21,
+          "jugados": 17,
+          "ganados": 6,
+          "empatados": 3,
+          "perdidos": 8
+        },
+        {
+          "posicion": 13,
+          "equipo": "RC Deportivo La Coruña",
+          "puntos": 19,
+          "jugados": 17,
+          "ganados": 4,
+          "empatados": 7,
+          "perdidos": 6
+        },
+        {
+          "posicion": 14,
+          "equipo": "CA Osasuna",
+          "puntos": 19,
+          "jugados": 17,
+          "ganados": 5,
+          "empatados": 4,
+          "perdidos": 8
+        },
+        {
+          "posicion": 15,
+          "equipo": "Valencia CF",
+          "puntos": 17,
+          "jugados": 17,
+          "ganados": 4,
+          "empatados": 5,
+          "perdidos": 8
+        },
+        {
+          "posicion": 16,
+          "equipo": "Getafe CF",
+          "puntos": 16,
+          "jugados": 17,
+          "ganados": 4,
+          "empatados": 4,
+          "perdidos": 9
+        },
+        {
+          "posicion": 17,
+          "equipo": "RC Celta de Vigo",
+          "puntos": 14,
+          "jugados": 17,
+          "ganados": 2,
+          "empatados": 8,
+          "perdidos": 7
+        },
+        {
+          "posicion": 18,
+          "equipo": "Levante UD",
+          "puntos": 13,
+          "jugados": 17,
+          "ganados": 2,
+          "empatados": 7,
+          "perdidos": 8
+        },
+        {
+          "posicion": 19,
+          "equipo": "Elche CF",
+          "puntos": 12,
+          "jugados": 17,
+          "ganados": 2,
+          "empatados": 6,
+          "perdidos": 9
+        },
+        {
+          "posicion": 20,
+          "equipo": "Málaga CF",
+          "puntos": 5,
+          "jugados": 17,
+          "ganados": 0,
+          "empatados": 5,
+          "perdidos": 12
+        }
+      ]
+    },
+    "segunda": {
+      "noticias": [
+        {
+          "titular": "El Castellón, campeón de invierno: las tres veces anteriores acabó ascendiendo",
+          "resumen": "El Castellón ya es matemáticamente campeón de invierno de Segunda tras ganar 1-0 al Granada, con dos jornadas aún por jugar de la primera vuelta. Suma 46 puntos de 57 posibles (14 victorias, 4 empates y 1 derrota), el mejor registro histórico de la categoría a estas alturas según la SER, con siete puntos sobre el Almería y trece sobre el Burgos. El medio recuerda que las tres veces anteriores que el club fue líder al ecuador (1941, 1972 y 1981) acabó ascendiendo, y destaca sus solo seis goles encajados en 19 jornadas.",
+          "fuente": "Cadena SER (Radio Castellón)",
+          "enlace": "https://cadenaser.com/comunitat-valenciana/2026/12/22/el-castellon-campeon-de-invierno-las-tres-veces-anteriores-acabo-ascendiendo-radio-castellon/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "LALIGA HYPERMOTION: resultados de la jornada 19",
+          "resumen": "La jornada 19, disputada entre el 19 y el 21 de diciembre, dejó 29 goles en 11 partidos, con seis victorias locales, tres visitantes y dos empates. Destacaron el 1-3 del Valladolid en Almería, el 3-1 del Burgos al Girona y el 3-0 del Sporting al Leganés, la mayor goleada de la jornada. El Eldense cerró la jornada el lunes 21 ganando 1-3 al Celta Fortuna, antes del parón navideño.",
+          "fuente": "Movistar Plus",
+          "enlace": "https://www.movistarplus.es/blog/laliga-hypermotion-resumen-jornada-19-resultados",
+          "imagen": "https://www.movistarplus.es/recorte/e/fhd/714ae5d816cd0d482cea651ff66f717d",
+          "credito_imagen": "Movistar Plus"
+        },
+        {
+          "titular": "Saipi abre el debate del mercado invernal en el Castellón",
+          "resumen": "La lesión de rodilla del portero Amir Saipi, con afectación del ligamento lateral interno y el menisco interno y sin plazo de recuperación fijado, obliga al líder a estudiar fichar otro guardameta en enero. Pablo Hernández admitió tras ganar al Granada que el club tendrá que valorarlo, aunque se mostró partidario de no tocar mucho una plantilla que firma una temporada extraordinaria. Con la eliminatoria copera ante el Betis en el horizonte, las alternativas actuales son el belga Matthys y Sergi Torner.",
+          "fuente": "Cadena SER (Radio Castellón)",
+          "enlace": "https://cadenaser.com/comunitat-valenciana/2026/12/22/saipi-abre-el-debate-del-mercado-invernal-en-el-castellon-radio-castellon/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Dzodic rompe el mercado: ¡8 millones más y ya vale 20!",
+          "resumen": "Según la actualización de valores de Transfermarkt recogida por la SER, Stefan Dzodic, del Almería, sube 8 millones y alcanza los 20, igualando a su compañero Sergio Arribas como futbolista más cotizado de Segunda. Detrás aparecen Vanat y Asprilla, del Girona, con 12 millones, y Holmes Júnior, Matías Orozco y Valentín Pezzolesi con 10. La plantilla más valiosa de la categoría es la del Almería, tasada en 75,5 millones, por delante del Girona (63,5) y el Mallorca (45,4).",
+          "fuente": "Cadena SER (SER Almería)",
+          "enlace": "https://cadenaser.com/andalucia/2026/12/22/dzodic-rompe-el-mercado-8-millones-mas-y-ya-vale-20-ser-almeria/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El Oviedo necesita recuperar efectivos en el parón invernal",
+          "resumen": "El Real Oviedo, duodécimo con 26 puntos y a seis del playoff, afronta el parón navideño con la enfermería como principal frente: Chris Ramos, con rotura de cruzado desde el derbi de septiembre, está prácticamente descartado para lo que queda de temporada y Dani Calvo afronta entre cuatro y cinco meses de baja. Raúl González espera recuperar a Aisar Ahmed y Estanis Pedrola para la vuelta, y recuperará por sanción a David Jiménez y Carlos Domínguez para recibir al líder, el Castellón.",
+          "fuente": "AS",
+          "enlace": "https://as.com/futbol/segunda/el-oviedo-necesita-recuperar-efectivos-en-el-paron-invernal-f202612-n/",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ],
+      "clasificacion": [
+        {
+          "posicion": 1,
+          "equipo": "CD Castellón",
+          "puntos": 46,
+          "jugados": 19,
+          "ganados": 14,
+          "empatados": 4,
+          "perdidos": 1
+        },
+        {
+          "posicion": 2,
+          "equipo": "UD Almería",
+          "puntos": 39,
+          "jugados": 19,
+          "ganados": 12,
+          "empatados": 3,
+          "perdidos": 4
+        },
+        {
+          "posicion": 3,
+          "equipo": "Burgos CF",
+          "puntos": 33,
+          "jugados": 19,
+          "ganados": 10,
+          "empatados": 3,
+          "perdidos": 6
+        },
+        {
+          "posicion": 4,
+          "equipo": "SD Eibar",
+          "puntos": 32,
+          "jugados": 19,
+          "ganados": 9,
+          "empatados": 5,
+          "perdidos": 5
+        },
+        {
+          "posicion": 5,
+          "equipo": "RCD Mallorca",
+          "puntos": 32,
+          "jugados": 19,
+          "ganados": 8,
+          "empatados": 8,
+          "perdidos": 3
+        },
+        {
+          "posicion": 6,
+          "equipo": "Granada CF",
+          "puntos": 32,
+          "jugados": 19,
+          "ganados": 9,
+          "empatados": 5,
+          "perdidos": 5
+        },
+        {
+          "posicion": 7,
+          "equipo": "Girona FC",
+          "puntos": 31,
+          "jugados": 19,
+          "ganados": 9,
+          "empatados": 4,
+          "perdidos": 6
+        },
+        {
+          "posicion": 8,
+          "equipo": "Córdoba CF",
+          "puntos": 30,
+          "jugados": 19,
+          "ganados": 9,
+          "empatados": 3,
+          "perdidos": 7
+        },
+        {
+          "posicion": 9,
+          "equipo": "Real Valladolid",
+          "puntos": 28,
+          "jugados": 19,
+          "ganados": 8,
+          "empatados": 4,
+          "perdidos": 7
+        },
+        {
+          "posicion": 10,
+          "equipo": "Real Sporting de Gijón",
+          "puntos": 28,
+          "jugados": 19,
+          "ganados": 8,
+          "empatados": 4,
+          "perdidos": 7,
+          "destacado": true
+        },
+        {
+          "posicion": 11,
+          "equipo": "UD Las Palmas",
+          "puntos": 27,
+          "jugados": 19,
+          "ganados": 8,
+          "empatados": 3,
+          "perdidos": 8
+        },
+        {
+          "posicion": 12,
+          "equipo": "Real Oviedo",
+          "puntos": 26,
+          "jugados": 19,
+          "ganados": 7,
+          "empatados": 5,
+          "perdidos": 7
+        },
+        {
+          "posicion": 13,
+          "equipo": "CE Sabadell FC",
+          "puntos": 25,
+          "jugados": 19,
+          "ganados": 5,
+          "empatados": 10,
+          "perdidos": 4
+        },
+        {
+          "posicion": 14,
+          "equipo": "CD Tenerife",
+          "puntos": 24,
+          "jugados": 19,
+          "ganados": 5,
+          "empatados": 9,
+          "perdidos": 5
+        },
+        {
+          "posicion": 15,
+          "equipo": "CD Eldense",
+          "puntos": 24,
+          "jugados": 19,
+          "ganados": 7,
+          "empatados": 3,
+          "perdidos": 9
+        },
+        {
+          "posicion": 16,
+          "equipo": "FC Andorra",
+          "puntos": 23,
+          "jugados": 19,
+          "ganados": 7,
+          "empatados": 2,
+          "perdidos": 10
+        },
+        {
+          "posicion": 17,
+          "equipo": "CD Leganés",
+          "puntos": 20,
+          "jugados": 19,
+          "ganados": 5,
+          "empatados": 5,
+          "perdidos": 9
+        },
+        {
+          "posicion": 18,
+          "equipo": "Albacete Balompié",
+          "puntos": 19,
+          "jugados": 19,
+          "ganados": 5,
+          "empatados": 4,
+          "perdidos": 10
+        },
+        {
+          "posicion": 19,
+          "equipo": "Real Sociedad B",
+          "puntos": 17,
+          "jugados": 19,
+          "ganados": 4,
+          "empatados": 5,
+          "perdidos": 10
+        },
+        {
+          "posicion": 20,
+          "equipo": "RC Celta Fortuna",
+          "puntos": 16,
+          "jugados": 19,
+          "ganados": 3,
+          "empatados": 7,
+          "perdidos": 9
+        },
+        {
+          "posicion": 21,
+          "equipo": "Cádiz CF",
+          "puntos": 15,
+          "jugados": 19,
+          "ganados": 3,
+          "empatados": 6,
+          "perdidos": 10
+        },
+        {
+          "posicion": 22,
+          "equipo": "AD Ceuta FC",
+          "puntos": 7,
+          "jugados": 19,
+          "ganados": 1,
+          "empatados": 4,
+          "perdidos": 14
+        }
+      ]
+    },
+    "champions": {
+      "noticias": [
+        {
+          "titular": "Real Madrid, Barcelona y PSG terminan 2026 como los máximos candidatos a ganar la Champions League",
+          "resumen": "El Real Madrid lidera la fase liga con pleno de 18 puntos en seis partidos y ya tiene asegurado matemáticamente el pase directo a octavos, el único equipo que lo ha logrado. Le siguen el Barcelona, con 15 puntos, y el PSG, bicampeón defensor, con 14 e invicto y con el mejor ataque del torneo. Quedan dos jornadas de fase liga, el 19-20 y el 27 de enero de 2027, y la final será el 5 de junio de 2027 en el Metropolitano.",
+          "fuente": "Express Fútbol",
+          "enlace": "https://expressfutbol.com/real-madrid-barcelona-y-psg-terminan-2026-como-los-maximos-candidatos-a-ganar-la-champions-league/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "«Ganar la Champions en el Metropolitano sería más especial que el Mundial»",
+          "resumen": "Marcos Llorente afirmó en el podcast 'El Camino de Mario' que ganar la Liga de Campeones con el Atlético en la final del Metropolitano de 2027 sería más especial que el Mundial ganado con España, porque nunca ha ocurrido algo así. El lateral, que termina contrato en junio de 2027, expresó su deseo de renovar y retirarse en el club, con una posible retirada en la temporada 2029-2030.",
+          "fuente": "BeSoccer (con información de EFE)",
+          "enlace": "https://es.besoccer.com/noticia/llorente-ganar-la-champions-en-el-metropolitano-seria-mas-especial-que-el-mundial-1449075",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "UEFA evalúa crear una cuarta competición europea de clubes",
+          "resumen": "Según el medio francés Foot Mercato, la UEFA estaría analizando crear un cuarto torneo continental que se sumaría a la Champions, la Europa League y la Conference League. Se estudian tres alternativas: un certamen con formato similar a las copas actuales, uno reservado a clubes de países con coeficientes UEFA más bajos, o recuperar la Recopa de Europa, desaparecida en 1999. Por ahora son solo opciones en discusión, sin confirmación oficial.",
+          "fuente": "Studio Fútbol (que cita a Foot Mercato)",
+          "enlace": "https://studiofutbol.com.ec/2026/12/22/uefa-evalua-crear-una-cuarta-competicion-europea-de-clubes/",
+          "imagen": "https://studiofutbol.com.ec/wp-content/uploads/2026/12/uefa-trofeos-1068x728.jpeg",
+          "credito_imagen": "Studio Fútbol"
+        },
+        {
+          "titular": "Ningún club de la Premier League ganó en Europa en una semana: ¿crisis inglesa?",
+          "resumen": "Nueve clubes ingleses jugaron competiciones europeas entre el 8 y el 10 de diciembre y ninguno ganó: cuatro empates y cinco derrotas, entre ellas las del Arsenal ante el Real Madrid (2-4) y la del Manchester City ante el Barcelona (2-1) en Champions. Citando a Opta, Claro Sports señala que es la primera vez desde noviembre de 2014 que ningún equipo inglés gana en una jornada de la fase liga o de grupos de la Champions. Pese a ello, la Premier sigue primera en el coeficiente UEFA.",
+          "fuente": "Soy Fútbol (con datos de Claro Sports y Opta)",
+          "enlace": "https://www.soyfutbol.com/ligas/ningun-club-de-la-premier-league-gano-en-europa-en-una-semana-crisis-inglesa-20261222-0054.html",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ],
+      "clasificacion": [
+        {
+          "posicion": 1,
+          "equipo": "Real Madrid CF",
+          "puntos": 18,
+          "jugados": 6,
+          "ganados": 6,
+          "empatados": 0,
+          "perdidos": 0
+        },
+        {
+          "posicion": 2,
+          "equipo": "FC Barcelona",
+          "puntos": 15,
+          "jugados": 6,
+          "ganados": 5,
+          "empatados": 0,
+          "perdidos": 1
+        },
+        {
+          "posicion": 3,
+          "equipo": "Paris Saint-Germain FC",
+          "puntos": 14,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 2,
+          "perdidos": 0
+        },
+        {
+          "posicion": 4,
+          "equipo": "Como 1907",
+          "puntos": 13,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 1,
+          "perdidos": 1
+        },
+        {
+          "posicion": 5,
+          "equipo": "Real Betis Balompié",
+          "puntos": 13,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 1,
+          "perdidos": 1
+        },
+        {
+          "posicion": 6,
+          "equipo": "Borussia Dortmund",
+          "puntos": 13,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 1,
+          "perdidos": 1
+        },
+        {
+          "posicion": 7,
+          "equipo": "Liverpool FC",
+          "puntos": 12,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 0,
+          "perdidos": 2
+        },
+        {
+          "posicion": 8,
+          "equipo": "Sporting Clube de Portugal",
+          "puntos": 11,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 2,
+          "perdidos": 1
+        },
+        {
+          "posicion": 9,
+          "equipo": "Arsenal FC",
+          "puntos": 11,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 2,
+          "perdidos": 1
+        },
+        {
+          "posicion": 10,
+          "equipo": "Aston Villa FC",
+          "puntos": 10,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 1,
+          "perdidos": 2
+        },
+        {
+          "posicion": 11,
+          "equipo": "Manchester City FC",
+          "puntos": 10,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 1,
+          "perdidos": 2
+        },
+        {
+          "posicion": 12,
+          "equipo": "Galatasaray SK",
+          "puntos": 10,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 1,
+          "perdidos": 2
+        },
+        {
+          "posicion": 13,
+          "equipo": "FC Internazionale Milano",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 14,
+          "equipo": "FC Porto",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 15,
+          "equipo": "Club Brugge KV",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 16,
+          "equipo": "Villarreal CF",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 17,
+          "equipo": "Fenerbahçe SK",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 3,
+          "perdidos": 1
+        },
+        {
+          "posicion": 18,
+          "equipo": "FC Bayern München",
+          "puntos": 8,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 2,
+          "perdidos": 2
+        },
+        {
+          "posicion": 19,
+          "equipo": "Club Atlético de Madrid",
+          "puntos": 8,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 2,
+          "perdidos": 2
+        },
+        {
+          "posicion": 20,
+          "equipo": "Manchester United FC",
+          "puntos": 8,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 2,
+          "perdidos": 2
+        },
+        {
+          "posicion": 21,
+          "equipo": "FK Shakhtar Donetsk",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 22,
+          "equipo": "LASK Linz",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 23,
+          "equipo": "VfB Stuttgart",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 24,
+          "equipo": "Viking FK",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 25,
+          "equipo": "SSC Napoli",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 26,
+          "equipo": "RB Leipzig",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 27,
+          "equipo": "Lille OSC",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 28,
+          "equipo": "FK Bodø/Glimt",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 29,
+          "equipo": "AS Roma",
+          "puntos": 6,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 3,
+          "perdidos": 2
+        },
+        {
+          "posicion": 30,
+          "equipo": "Racing Club de Lens",
+          "puntos": 6,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 0,
+          "perdidos": 4
+        },
+        {
+          "posicion": 31,
+          "equipo": "PSV",
+          "puntos": 5,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 2,
+          "perdidos": 3
+        },
+        {
+          "posicion": 32,
+          "equipo": "SK Slavia Praha",
+          "puntos": 4,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 1,
+          "perdidos": 4
+        },
+        {
+          "posicion": 33,
+          "equipo": "PAE AEK",
+          "puntos": 4,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 1,
+          "perdidos": 4
+        },
+        {
+          "posicion": 34,
+          "equipo": "Feyenoord Rotterdam",
+          "puntos": 3,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 0,
+          "perdidos": 5
+        },
+        {
+          "posicion": 35,
+          "equipo": "Sabah FK",
+          "puntos": 3,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 0,
+          "perdidos": 5
+        },
+        {
+          "posicion": 36,
+          "equipo": "ŠK Slovan Bratislava",
+          "puntos": 0,
+          "jugados": 6,
+          "ganados": 0,
+          "empatados": 0,
+          "perdidos": 6
+        }
+      ]
+    },
+    "copa": {
+      "noticias": [
+        {
+          "titular": "Horarios de los octavos de final de la Copa del Rey",
+          "resumen": "Los octavos, a partido único, se abren el martes 5 de enero con el Rayo Majadahonda-Atlético de Madrid (21:00). El miércoles 6 se juegan el Antequera-Real Sociedad (16:30), el Athletic-Deportivo (18:45) y el Europa-Real Madrid (21:00), reencuentro copero cien años después. El jueves 7 cierran la ronda el Castellón-Betis (19:00), el Tenerife-Sevilla (20:00 peninsular), el Valencia-Alavés y el Sporting-Barcelona, ambos a las 21:00.",
+          "fuente": "Radio Libertad ('Deportes en Libertad')",
+          "enlace": "https://radiolibertad.es/programas/del-remontada-del-athletic-club-ante-el-betis-y-horarios-de-octavos-de-la-copa-del-rey/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Entradas del CD Tenerife-Sevilla de Copa del Rey: el Heliodoro Rodríguez López abre la venta para el 7 de enero",
+          "resumen": "El CD Tenerife abrió el martes 22 de diciembre a las 12:00 la venta de entradas para recibir al Sevilla en octavos de Copa, el jueves 7 de enero en el Heliodoro Rodríguez López, en un partido declarado Día del Club. Los abonados tienen plazo preferente hasta el 4 de enero y sus asientos no retirados se liberarán el 5 para la venta general, con un máximo de seis entradas por persona.",
+          "fuente": "Dxt Adaptado",
+          "enlace": "https://dxtadaptado.com/entradas-tenerife-sevilla-copa-del-rey-heliodoro/",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ]
+    },
+    "politica": {
+      "noticias": [
+        {
+          "titular": "El Congreso convalida una batería de medidas sociales y el impuesto a la banca en el último día de legislatura",
+          "resumen": "La Diputación Permanente convalidó cinco reales decretos ley en su última sesión antes de la constitución de las nuevas Cortes, entre ellos la prórroga del impuesto a la banca durante 2027, con apoyo del PNV y Junts. También salieron adelante la revalorización general de las pensiones del 3,5%, la ampliación a diez días del permiso por fallecimiento de padres, hijos o cónyuges y la extensión a 20 semanas del permiso por nacimiento.",
+          "fuente": "El País",
+          "enlace": "https://elpais.com/economia/2026-12-22/el-congreso-convalida-una-bateria-de-medidas-sociales-y-el-impuesto-a-la-banca-en-el-ultimo-dia-de-legislatura.html",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Abascal admite que la investidura de Feijóo está hecha aunque no haya acuerdo cerrado",
+          "resumen": "Santiago Abascal garantizó que los votos de Vox servirán para investir a Alberto Núñez Feijóo y que Pedro Sánchez deje La Moncloa, aunque el acuerdo programático con el PP no esté cerrado antes de la ronda de consultas con el Rey. El líder de Vox no despejó si su formación entrará en un Gobierno de coalición, decisión que supeditó a la fortaleza y el alcance del pacto.",
+          "fuente": "El Diario de Málaga",
+          "enlace": "https://eldiariodemalaga.es/espana/abascal-admite-que-la-investidura-de-feijoo-esta-hecha-aunque-no-haya-acuerdo-ce/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Cayetana Álvarez de Toledo será la presidenta del Congreso de los Diputados",
+          "resumen": "El PP propuso a Cayetana Álvarez de Toledo para presidir el Congreso y a Pedro Rollán para seguir al frente del Senado, con elección prevista en la sesión constitutiva de las Cortes gracias al acuerdo con Vox sobre las Mesas. Según recoge la Cadena SER, el PSOE criticó la elección de Álvarez de Toledo y la consideró un gesto alejado de la moderación, mientras el Frente Amplio y el BNG también mostraron su rechazo.",
+          "fuente": "Cadena SER",
+          "enlace": "https://cadenaser.com/nacional/2026/12/22/cayetana-alvarez-de-toledo-sera-la-presidenta-del-congreso-de-los-diputados-cadena-ser/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El Constitucional admite el recurso a la ley valenciana que recoge la «prioridad nacional» y suspende su aplicación",
+          "resumen": "El Tribunal Constitucional admitió a trámite el recurso del Gobierno contra varios artículos de la ley de acompañamiento a los presupuestos valencianos de 2026 y suspendió su vigencia, salvo el precepto de energías renovables. La suspensión afecta, entre otros, a la llamada prioridad nacional en el acceso a vivienda y prestaciones sociales y a la obligación de mantener el rostro descubierto, sin que el tribunal se haya pronunciado aún sobre el fondo.",
+          "fuente": "El País",
+          "enlace": "https://elpais.com/espana/2026-12-22/el-constitucional-admite-el-recurso-a-la-ley-valenciana-que-recoge-la-prioridad-nacional.html",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El BOE publica el indulto a Álvaro García Ortiz",
+          "resumen": "El BOE publicó el indulto parcial al ex fiscal general Álvaro García Ortiz, que reduce a un mes la pena de dos años de inhabilitación, junto a otras tres medidas de gracia, entre ellas la del maquinista del Alvia de Angrois. El Gobierno alegó razones de justicia y equidad, mientras que, según ElConstitucional.es, el Tribunal Supremo había informado en contra al no apreciar esos motivos.",
+          "fuente": "ElConstitucional.es",
+          "enlace": "https://www.elconstitucional.es/es/nacional/el-boe-publica-el-indulto-a-alvaro-garcia-ortiz-y-otros-tres-beneficios-de-gracia-aprobados-por-el-gobierno_12729_102.html",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ]
+    },
+    "espana": {
+      "noticias": [
+        {
+          "titular": "11076, el Gordo de la Lotería de Navidad de 2026 que riega de millones Aranda de Duero",
+          "resumen": "El 11076 fue cantado a las 11:23 como Gordo de la Lotería de Navidad, con 400.000 euros por décimo, y cayó casi íntegramente en Aranda de Duero, donde se consignaron 202 series que supondrían 808 millones de euros si se vendieron todas. También se vendió en Plasencia, Málaga y Cádiz, y gran parte se repartió a través del sindicato USO entre trabajadores de empresas de la Ribera del Duero.",
+          "fuente": "Cadena SER",
+          "enlace": "https://cadenaser.com/nacional/2026/12/22/11076-el-gordo-de-la-loteria-de-navidad-de-2026-cadena-ser/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Gijón: arden 255 coches eléctricos BYD en El Musel",
+          "resumen": "El temporal arrancó unos 60 metros del muro del dique norte de El Musel en la madrugada del 20 de diciembre y el oleaje alcanzó una explanada con unos 4.400 coches BYD, donde se declaró un incendio sin heridos. La Autoridad Portuaria calcula unos 320 vehículos dañados, 255 por el fuego y alrededor de 70 por golpes, mientras la causa sigue sin confirmarse y se barajan los impactos y el agua salada en las baterías.",
+          "fuente": "Transporte.com",
+          "enlace": "https://transporte.com/gijon-musel-temporal-dique-incendio-coches-electricos-byd/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El tiempo hoy 22 de diciembre: nieve, lluvia y viento",
+          "resumen": "Un frente y una borrasca mediterránea dejaron el martes lluvias fuertes en el Cantábrico y Baleares, nevadas en montañas del norte y rachas muy fuertes en el este peninsular, según la previsión de la AEMET recogida por Ecoticias. La cota de nieve bajó a 600-800 metros en el Pirineo catalán y en Asturias podían acumularse hasta 30 centímetros en 24 horas por encima de los 1.400 metros.",
+          "fuente": "Ecoticias",
+          "enlace": "https://www.ecoticias.com/medio-ambiente/tiempo-22-diciembre-2026-espana-temporal-nieve-lluvias",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Las pernoctaciones hoteleras caen un 4,1% en noviembre pese a la subida de la tarifa media",
+          "resumen": "Las pernoctaciones hoteleras superaron los 19,3 millones en noviembre, un 4,1% menos que un año antes, con una caída del 8,4% entre residentes en España y del 1,5% entre no residentes, según datos provisionales del INE. La tarifa media por habitación ocupada subió a 121,8 euros, aunque el ingreso por habitación disponible bajó un 0,5%, hasta 77 euros.",
+          "fuente": "Capital",
+          "enlace": "https://capital.es/economia/las-pernoctaciones-hoteleras-caen-un-4-1-en-noviembre-pese-a-la-subida-de-la-tarifa-media/244242/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Los casos de gripe se disparan un 168 % en la Región de Murcia en una semana",
+          "resumen": "Las infecciones respiratorias aumentaron un 71% en la Región de Murcia en la semana del 14 al 20 de diciembre, hasta casi 12.000 episodios, y los diagnósticos de gripe crecieron un 168%, según la Consejería de Salud. Ante el repunte y la cercanía al umbral epidémico, Sanidad recomendó el uso de mascarilla en hospitales, especialmente a familiares y acompañantes que visiten a pacientes.",
+          "fuente": "ORM",
+          "enlace": "https://www.orm.es/informativos/salud-recomienda-mascarillas-en-centros-hospitalarios-de-la-region-ante-el-previsible-repunte-de-la-gripe-en-navidad/",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ]
+    }
+  }
+}

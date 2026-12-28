@@ -1,0 +1,910 @@
+{
+  "fecha": "2026-12-26",
+  "secciones": {
+    "sporting": {
+      "noticias": [
+        {
+          "titular": "El deseo más repetido en la Navidad del Sporting",
+          "resumen": "Killer Asturias recoge que el ascenso a Primera es el deseo común en las felicitaciones navideñas de directiva, cuerpo técnico y plantilla del Sporting. El equipo cerró 2026 a cuatro puntos del play-off tras ganar al Leganés, aunque el ascenso directo queda a más de diez puntos.",
+          "fuente": "Killer Asturias",
+          "enlace": "https://killerasturias.com/noticias/el-deseo-mas-repetido-en-la-navidad-del-sporting",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El Albacete tantea la cesión del defensa Diego Sánchez, pero el Sporting parece frenar su salida",
+          "resumen": "Según 5 más el descuento, que cita a La Voz de Asturias, Albacete, Córdoba y Andorra siguen a Diego Sánchez de cara a enero. El Sporting, según esa información, prefiere mantener al lateral zurdo, con contrato hasta junio de 2029, y solo estudiaría una cesión si el jugador busca más minutos.",
+          "fuente": "5 más el descuento",
+          "enlace": "https://www.5maseldescuento.es/2026/12/el-albacete-tantea-la-cesion-del-defensa-diego-sanchez-pero-el-sporting-parece-frenar-su-salida/",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ]
+    },
+    "primera": {
+      "noticias": [
+        {
+          "titular": "El Madrid no contempla el regreso de Mastantuono",
+          "resumen": "Según AS, el Real Madrid no se plantea recuperar a Franco Mastantuono en enero pese a su pérdida de protagonismo en la Fiorentina, donde ha pasado de titular a suplente. La cesión está firmada hasta final de temporada y, según el diario, el argentino no tendría sitio en la actual plantilla blanca, por lo que una salida solo pasaría por otra cesión.",
+          "fuente": "AS",
+          "enlace": "https://as.com/futbol/el-madrid-no-contempla-el-regreso-de-mastantuono-f202612-n/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El dato que demuestra que Flick ha rescatado la mejor versión de Koundé: vuelve a ser fijo en la defensa del Barça",
+          "resumen": "Cadena SER recoge el análisis de Àlex Delmàs, que destaca la recuperación de Jules Koundé como titular en los últimos cinco partidos exigentes de Liga y Champions. El francés completó 344 de 370 pases, con un 93 % de acierto, y mejoró también en solidez defensiva, con 14 rechaces y 14 recuperaciones en ese tramo.",
+          "fuente": "Cadena SER",
+          "enlace": "https://cadenaser.com/nacional/2026/12/25/el-dato-que-demuestra-que-flick-ha-rescatado-la-mejor-version-de-kounde-vuelve-a-ser-fijo-en-la-defensa-del-barca-cadena-ser/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Graff analiza a Coudet: “Va a sacar la situación del Elche adelante”",
+          "resumen": "Patricio Graff, exasistente de Eduardo Coudet en el Alavés, asegura en AS que el nuevo técnico del Elche recuperará la confianza del vestuario y mantendrá una idea de posesión y salida elaborada. Graff considera además que el equipo ilicitano debería reforzar la delantera en el mercado invernal para pelear por la permanencia.",
+          "fuente": "AS",
+          "enlace": "https://as.com/futbol/primera/graff-analiza-a-coudet-va-a-sacar-la-situacion-del-elche-adelante-f202612-n/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Movimientos del Alavés en el mercado invernal",
+          "resumen": "Según AS, la prioridad del Deportivo Alavés en enero es mantener el bloque que lo tiene noveno y con 11 puntos de margen sobre el descenso, sin fichajes si no hay salidas. El diario añade que el club no negociará por Ángel Pérez: quien lo quiera deberá pagar su cláusula de 30 millones de euros.",
+          "fuente": "AS",
+          "enlace": "https://as.com/futbol/primera/movimientos-del-alaves-en-el-mercado-invernal-f202612-n/",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ],
+      "clasificacion": [
+        {
+          "posicion": 1,
+          "equipo": "FC Barcelona",
+          "puntos": 51,
+          "jugados": 18,
+          "ganados": 17,
+          "empatados": 0,
+          "perdidos": 1
+        },
+        {
+          "posicion": 2,
+          "equipo": "Real Madrid CF",
+          "puntos": 43,
+          "jugados": 18,
+          "ganados": 14,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 3,
+          "equipo": "Club Atlético de Madrid",
+          "puntos": 38,
+          "jugados": 18,
+          "ganados": 12,
+          "empatados": 2,
+          "perdidos": 4
+        },
+        {
+          "posicion": 4,
+          "equipo": "Real Betis Balompié",
+          "puntos": 31,
+          "jugados": 17,
+          "ganados": 9,
+          "empatados": 4,
+          "perdidos": 4
+        },
+        {
+          "posicion": 5,
+          "equipo": "Sevilla FC",
+          "puntos": 29,
+          "jugados": 17,
+          "ganados": 8,
+          "empatados": 5,
+          "perdidos": 4
+        },
+        {
+          "posicion": 6,
+          "equipo": "Athletic Club",
+          "puntos": 27,
+          "jugados": 17,
+          "ganados": 7,
+          "empatados": 6,
+          "perdidos": 4
+        },
+        {
+          "posicion": 7,
+          "equipo": "Villarreal CF",
+          "puntos": 27,
+          "jugados": 17,
+          "ganados": 8,
+          "empatados": 3,
+          "perdidos": 6
+        },
+        {
+          "posicion": 8,
+          "equipo": "Real Sociedad de Fútbol",
+          "puntos": 25,
+          "jugados": 18,
+          "ganados": 8,
+          "empatados": 1,
+          "perdidos": 9
+        },
+        {
+          "posicion": 9,
+          "equipo": "Deportivo Alavés",
+          "puntos": 24,
+          "jugados": 17,
+          "ganados": 6,
+          "empatados": 6,
+          "perdidos": 5
+        },
+        {
+          "posicion": 10,
+          "equipo": "RCD Espanyol de Barcelona",
+          "puntos": 21,
+          "jugados": 17,
+          "ganados": 5,
+          "empatados": 6,
+          "perdidos": 6
+        },
+        {
+          "posicion": 11,
+          "equipo": "Rayo Vallecano de Madrid",
+          "puntos": 21,
+          "jugados": 17,
+          "ganados": 6,
+          "empatados": 3,
+          "perdidos": 8
+        },
+        {
+          "posicion": 12,
+          "equipo": "Real Racing Club de Santander",
+          "puntos": 21,
+          "jugados": 17,
+          "ganados": 6,
+          "empatados": 3,
+          "perdidos": 8
+        },
+        {
+          "posicion": 13,
+          "equipo": "RC Deportivo La Coruña",
+          "puntos": 19,
+          "jugados": 17,
+          "ganados": 4,
+          "empatados": 7,
+          "perdidos": 6
+        },
+        {
+          "posicion": 14,
+          "equipo": "CA Osasuna",
+          "puntos": 19,
+          "jugados": 17,
+          "ganados": 5,
+          "empatados": 4,
+          "perdidos": 8
+        },
+        {
+          "posicion": 15,
+          "equipo": "Valencia CF",
+          "puntos": 17,
+          "jugados": 17,
+          "ganados": 4,
+          "empatados": 5,
+          "perdidos": 8
+        },
+        {
+          "posicion": 16,
+          "equipo": "Getafe CF",
+          "puntos": 16,
+          "jugados": 17,
+          "ganados": 4,
+          "empatados": 4,
+          "perdidos": 9
+        },
+        {
+          "posicion": 17,
+          "equipo": "RC Celta de Vigo",
+          "puntos": 14,
+          "jugados": 17,
+          "ganados": 2,
+          "empatados": 8,
+          "perdidos": 7
+        },
+        {
+          "posicion": 18,
+          "equipo": "Levante UD",
+          "puntos": 13,
+          "jugados": 17,
+          "ganados": 2,
+          "empatados": 7,
+          "perdidos": 8
+        },
+        {
+          "posicion": 19,
+          "equipo": "Elche CF",
+          "puntos": 12,
+          "jugados": 17,
+          "ganados": 2,
+          "empatados": 6,
+          "perdidos": 9
+        },
+        {
+          "posicion": 20,
+          "equipo": "Málaga CF",
+          "puntos": 5,
+          "jugados": 17,
+          "ganados": 0,
+          "empatados": 5,
+          "perdidos": 12
+        }
+      ]
+    },
+    "segunda": {
+      "noticias": [
+        {
+          "titular": "Messi hace un fichaje estrella para el Eldense",
+          "resumen": "Estadio Deportivo informa, citando a César Luis Merlo, de que el Eldense de Leo Messi incorporará al delantero Martín Pino, de Godoy Cruz, con contrato hasta el 30 de junio de 2030. Pino viene de marcar 20 goles y dar 9 asistencias en Argentina y reforzaría a un Eldense que pelea por la permanencia en Segunda.",
+          "fuente": "Estadio Deportivo",
+          "enlace": "https://www.estadiodeportivo.com/futbol/eldense/messi-hace-un-fichaje-estrella-para-el-eldense-20261225-552908.html",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "¿Cuál es el récord de puntos en Segunda División?",
+          "resumen": "El Castellón llegó al parón navideño líder con 46 puntos en 19 jornadas, siete más que el Almería y trece más que el Burgos, tercero. Betfair señala que ese registro ya es récord a estas alturas y que la proyección matemática, 102 puntos, superaría los 91 del Deportivo en la temporada 2011/12.",
+          "fuente": "Betfair",
+          "enlace": "https://www.betfair.es/blog/futbol/segunda-division/cual-es-el-record-de-puntos-en-segunda-division-251226-1210.html?amp=1",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ],
+      "clasificacion": [
+        {
+          "posicion": 1,
+          "equipo": "CD Castellón",
+          "puntos": 46,
+          "jugados": 19,
+          "ganados": 14,
+          "empatados": 4,
+          "perdidos": 1
+        },
+        {
+          "posicion": 2,
+          "equipo": "UD Almería",
+          "puntos": 39,
+          "jugados": 19,
+          "ganados": 12,
+          "empatados": 3,
+          "perdidos": 4
+        },
+        {
+          "posicion": 3,
+          "equipo": "Burgos CF",
+          "puntos": 33,
+          "jugados": 19,
+          "ganados": 10,
+          "empatados": 3,
+          "perdidos": 6
+        },
+        {
+          "posicion": 4,
+          "equipo": "SD Eibar",
+          "puntos": 32,
+          "jugados": 19,
+          "ganados": 9,
+          "empatados": 5,
+          "perdidos": 5
+        },
+        {
+          "posicion": 5,
+          "equipo": "RCD Mallorca",
+          "puntos": 32,
+          "jugados": 19,
+          "ganados": 8,
+          "empatados": 8,
+          "perdidos": 3
+        },
+        {
+          "posicion": 6,
+          "equipo": "Granada CF",
+          "puntos": 32,
+          "jugados": 19,
+          "ganados": 9,
+          "empatados": 5,
+          "perdidos": 5
+        },
+        {
+          "posicion": 7,
+          "equipo": "Girona FC",
+          "puntos": 31,
+          "jugados": 19,
+          "ganados": 9,
+          "empatados": 4,
+          "perdidos": 6
+        },
+        {
+          "posicion": 8,
+          "equipo": "Córdoba CF",
+          "puntos": 30,
+          "jugados": 19,
+          "ganados": 9,
+          "empatados": 3,
+          "perdidos": 7
+        },
+        {
+          "posicion": 9,
+          "equipo": "Real Valladolid",
+          "puntos": 28,
+          "jugados": 19,
+          "ganados": 8,
+          "empatados": 4,
+          "perdidos": 7
+        },
+        {
+          "posicion": 10,
+          "equipo": "Real Sporting de Gijón",
+          "puntos": 28,
+          "jugados": 19,
+          "ganados": 8,
+          "empatados": 4,
+          "perdidos": 7,
+          "destacado": true
+        },
+        {
+          "posicion": 11,
+          "equipo": "UD Las Palmas",
+          "puntos": 27,
+          "jugados": 19,
+          "ganados": 8,
+          "empatados": 3,
+          "perdidos": 8
+        },
+        {
+          "posicion": 12,
+          "equipo": "Real Oviedo",
+          "puntos": 26,
+          "jugados": 19,
+          "ganados": 7,
+          "empatados": 5,
+          "perdidos": 7
+        },
+        {
+          "posicion": 13,
+          "equipo": "CE Sabadell FC",
+          "puntos": 25,
+          "jugados": 19,
+          "ganados": 5,
+          "empatados": 10,
+          "perdidos": 4
+        },
+        {
+          "posicion": 14,
+          "equipo": "CD Tenerife",
+          "puntos": 24,
+          "jugados": 19,
+          "ganados": 5,
+          "empatados": 9,
+          "perdidos": 5
+        },
+        {
+          "posicion": 15,
+          "equipo": "CD Eldense",
+          "puntos": 24,
+          "jugados": 19,
+          "ganados": 7,
+          "empatados": 3,
+          "perdidos": 9
+        },
+        {
+          "posicion": 16,
+          "equipo": "FC Andorra",
+          "puntos": 23,
+          "jugados": 19,
+          "ganados": 7,
+          "empatados": 2,
+          "perdidos": 10
+        },
+        {
+          "posicion": 17,
+          "equipo": "CD Leganés",
+          "puntos": 20,
+          "jugados": 19,
+          "ganados": 5,
+          "empatados": 5,
+          "perdidos": 9
+        },
+        {
+          "posicion": 18,
+          "equipo": "Albacete Balompié",
+          "puntos": 19,
+          "jugados": 19,
+          "ganados": 5,
+          "empatados": 4,
+          "perdidos": 10
+        },
+        {
+          "posicion": 19,
+          "equipo": "Real Sociedad B",
+          "puntos": 17,
+          "jugados": 19,
+          "ganados": 4,
+          "empatados": 5,
+          "perdidos": 10
+        },
+        {
+          "posicion": 20,
+          "equipo": "RC Celta Fortuna",
+          "puntos": 16,
+          "jugados": 19,
+          "ganados": 3,
+          "empatados": 7,
+          "perdidos": 9
+        },
+        {
+          "posicion": 21,
+          "equipo": "Cádiz CF",
+          "puntos": 15,
+          "jugados": 19,
+          "ganados": 3,
+          "empatados": 6,
+          "perdidos": 10
+        },
+        {
+          "posicion": 22,
+          "equipo": "AD Ceuta FC",
+          "puntos": 7,
+          "jugados": 19,
+          "ganados": 1,
+          "empatados": 4,
+          "perdidos": 14
+        }
+      ]
+    },
+    "champions": {
+      "noticias": [
+        {
+          "titular": "Opta sitúa al Real Madrid líder en Champions con el Barça como gran rival",
+          "resumen": "El superordenador de Opta proyecta al Real Madrid primero de la fase liga de la Champions y al Barcelona segundo, lo que los situaría en lados opuestos del cuadro y solo permitiría un Clásico en la final del Metropolitano. En opciones de título, el modelo da al Barça un 20,15 %, al Madrid un 16,31 % y al PSG, vigente bicampeón, un 13,99 %.",
+          "fuente": "Grada 3",
+          "enlace": "https://www.grada3.com/2026/12/25/opta-situa-al-real-madrid-lider-en-champions-con-el-barca-como-gran-rival/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Raphinha: “No es una locura llegar a los 50 goles”",
+          "resumen": "AS recoge las declaraciones de Raphinha a Mundo Deportivo, en las que el capitán azulgrana, con 24 goles en Liga y 29 en todas las competiciones, afirma soñar con ganar la Champions y la tercera Liga seguida. El diario también recoge que Hansi Flick, en una entrevista en Sport, pidió la Champions para 2027 si tuviera que elegir un título.",
+          "fuente": "AS",
+          "enlace": "https://as.com/futbol/primera/raphinha-no-es-una-locura-llegar-a-los-50-goles-f202612-n/",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ],
+      "clasificacion": [
+        {
+          "posicion": 1,
+          "equipo": "Real Madrid CF",
+          "puntos": 18,
+          "jugados": 6,
+          "ganados": 6,
+          "empatados": 0,
+          "perdidos": 0
+        },
+        {
+          "posicion": 2,
+          "equipo": "FC Barcelona",
+          "puntos": 15,
+          "jugados": 6,
+          "ganados": 5,
+          "empatados": 0,
+          "perdidos": 1
+        },
+        {
+          "posicion": 3,
+          "equipo": "Paris Saint-Germain FC",
+          "puntos": 14,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 2,
+          "perdidos": 0
+        },
+        {
+          "posicion": 4,
+          "equipo": "Como 1907",
+          "puntos": 13,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 1,
+          "perdidos": 1
+        },
+        {
+          "posicion": 5,
+          "equipo": "Real Betis Balompié",
+          "puntos": 13,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 1,
+          "perdidos": 1
+        },
+        {
+          "posicion": 6,
+          "equipo": "Borussia Dortmund",
+          "puntos": 13,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 1,
+          "perdidos": 1
+        },
+        {
+          "posicion": 7,
+          "equipo": "Liverpool FC",
+          "puntos": 12,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 0,
+          "perdidos": 2
+        },
+        {
+          "posicion": 8,
+          "equipo": "Sporting Clube de Portugal",
+          "puntos": 11,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 2,
+          "perdidos": 1
+        },
+        {
+          "posicion": 9,
+          "equipo": "Arsenal FC",
+          "puntos": 11,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 2,
+          "perdidos": 1
+        },
+        {
+          "posicion": 10,
+          "equipo": "Aston Villa FC",
+          "puntos": 10,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 1,
+          "perdidos": 2
+        },
+        {
+          "posicion": 11,
+          "equipo": "Manchester City FC",
+          "puntos": 10,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 1,
+          "perdidos": 2
+        },
+        {
+          "posicion": 12,
+          "equipo": "Galatasaray SK",
+          "puntos": 10,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 1,
+          "perdidos": 2
+        },
+        {
+          "posicion": 13,
+          "equipo": "FC Internazionale Milano",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 14,
+          "equipo": "FC Porto",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 15,
+          "equipo": "Club Brugge KV",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 16,
+          "equipo": "Villarreal CF",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 17,
+          "equipo": "Fenerbahçe SK",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 3,
+          "perdidos": 1
+        },
+        {
+          "posicion": 18,
+          "equipo": "FC Bayern München",
+          "puntos": 8,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 2,
+          "perdidos": 2
+        },
+        {
+          "posicion": 19,
+          "equipo": "Club Atlético de Madrid",
+          "puntos": 8,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 2,
+          "perdidos": 2
+        },
+        {
+          "posicion": 20,
+          "equipo": "Manchester United FC",
+          "puntos": 8,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 2,
+          "perdidos": 2
+        },
+        {
+          "posicion": 21,
+          "equipo": "FK Shakhtar Donetsk",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 22,
+          "equipo": "LASK Linz",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 23,
+          "equipo": "VfB Stuttgart",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 24,
+          "equipo": "Viking FK",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 25,
+          "equipo": "SSC Napoli",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 26,
+          "equipo": "RB Leipzig",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 27,
+          "equipo": "Lille OSC",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 28,
+          "equipo": "FK Bodø/Glimt",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 29,
+          "equipo": "AS Roma",
+          "puntos": 6,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 3,
+          "perdidos": 2
+        },
+        {
+          "posicion": 30,
+          "equipo": "Racing Club de Lens",
+          "puntos": 6,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 0,
+          "perdidos": 4
+        },
+        {
+          "posicion": 31,
+          "equipo": "PSV",
+          "puntos": 5,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 2,
+          "perdidos": 3
+        },
+        {
+          "posicion": 32,
+          "equipo": "SK Slavia Praha",
+          "puntos": 4,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 1,
+          "perdidos": 4
+        },
+        {
+          "posicion": 33,
+          "equipo": "PAE AEK",
+          "puntos": 4,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 1,
+          "perdidos": 4
+        },
+        {
+          "posicion": 34,
+          "equipo": "Feyenoord Rotterdam",
+          "puntos": 3,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 0,
+          "perdidos": 5
+        },
+        {
+          "posicion": 35,
+          "equipo": "Sabah FK",
+          "puntos": 3,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 0,
+          "perdidos": 5
+        },
+        {
+          "posicion": 36,
+          "equipo": "ŠK Slovan Bratislava",
+          "puntos": 0,
+          "jugados": 6,
+          "ganados": 0,
+          "empatados": 0,
+          "perdidos": 6
+        }
+      ]
+    },
+    "copa": {
+      "noticias": [
+        {
+          "titular": "Real Sociedad, el sueño cumplido de Pablo Marín de Logroño a la final de Copa del Rey",
+          "resumen": "VAVEL repasa la trayectoria de Pablo Marín, desde Logroño y la cantera de Zubieta hasta convertirse en protagonista de la final de Copa del Rey 2025/26 con la Real Sociedad. El reportaje recuerda que el canterano marcó el penalti decisivo de la tanda ante el Atlético de Madrid el 18 de abril de 2026.",
+          "fuente": "VAVEL",
+          "enlace": "https://www.vavel.com/es/futbol/2026/12/25/real-sociedad/1285079-pablo-marin-un-sueno-cumplido.html",
+          "imagen": "https://img.vavel.com/b/fer-y-pablo-1798122024620-1bi6jw.jpg",
+          "credito_imagen": "VAVEL"
+        }
+      ]
+    },
+    "politica": {
+      "noticias": [
+        {
+          "titular": "El PP y el PSOE cierran filas con el discurso del Rey",
+          "resumen": "PP y PSOE respaldaron, con matices, el mensaje de Nochebuena de Felipe VI, centrado en superar el enfrentamiento político a pocos días de las consultas para la investidura. Feijóo lo calificó de lúcido y reconfortante, mientras el PSOE valoró positivamente sus reflexiones, aunque Ana Redondo lamentó la ausencia de una mención a las mujeres asesinadas por violencia machista. La izquierda y varias fuerzas soberanistas criticaron, según El País, la equidistancia del discurso y la falta de referencias a la corrupción.",
+          "fuente": "El País",
+          "enlace": "https://elpais.com/espana/2026-12-25/feijoo-y-sus-barones-cierran-filas-con-el-discurso-del-rey.html",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "La sucesión de Pedro Sánchez tiene una nueva fecha clave y depende de la investidura de Feijóo",
+          "resumen": "La gestora del PSOE esperará a la investidura de Alberto Núñez Feijóo, prevista por el PP para la semana del 11 de enero, antes de decidir cuándo elegir al sucesor de Pedro Sánchez. Según Demócrata, Francina Armengol mantiene contactos con las federaciones para buscar una propuesta de calendario con amplio respaldo. El partido sigue dividido entre celebrar primarias en febrero o marzo o esperar hasta después de las elecciones municipales y autonómicas de mayo de 2027.",
+          "fuente": "Demócrata",
+          "enlace": "https://www.democrata.es/politica/sucesion-pedro-sanchez-psoe-fecha-investidura/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El recorte de PP y Vox en el Congreso golpearía hasta seis veces más a los grupos pequeños",
+          "resumen": "PP y Vox han planteado reducir a la mitad la asignación fija mensual de los grupos parlamentarios del Congreso y revisar la cantidad vinculada a cada diputado, aunque la decisión sigue pendiente en la Mesa. Una simulación de Demócrata calcula que un grupo de cinco diputados perdería el 38,8% de sus recursos si no cambiara la parte variable, frente al 5,8% de uno de 132. PSOE y ERC han pedido tiempo para estudiar la propuesta, cuyo alcance definitivo aún no se ha concretado.",
+          "fuente": "Demócrata",
+          "enlace": "https://www.democrata.es/politica/recorte-pp-vox-subvenciones-congreso/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Illa asegura que las lecciones de Macià “interpelan” en el momento de cambio de ciclo político",
+          "resumen": "La ofrenda anual a Francesc Macià en Montjuïc estuvo marcada por la nueva mayoría de PP y Vox en el Congreso y por el regreso de Carles Puigdemont a Cataluña. Salvador Illa defendió las lecciones de confianza, perseverancia y apertura del expresidente de la Generalitat, mientras Puigdemont invocó su espíritu combativo frente a quienes, en su opinión, amenazan las libertades catalanas. Oriol Junqueras criticó la elección de Cayetana Álvarez de Toledo como presidenta del Congreso y su posición sobre el catalán.",
+          "fuente": "El País",
+          "enlace": "https://elpais.com/espana/catalunya/2026-12-25/illla-asegura-que-las-lecciones-de-macia-interpelan-en-el-momento-de-cambio-de-ciclo-politico.html",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Pérez Llorca asegura que pedirá a Feijóo lo mismo que a Sánchez para mejorar la financiación autonómica valenciana",
+          "resumen": "El presidente de la Generalitat Valenciana, Juanfran Pérez Llorca, afirmó que reclamará al futuro Gobierno de Feijóo una mejora de la financiación autonómica con las mismas palabras que empleó ante Pedro Sánchez. Pérez Llorca atribuyó el 80% de la deuda valenciana, de unos 66.000 millones de euros, a la insuficiencia de recursos recibidos del Estado. También se mostró abierto a entenderse con Vox tras las elecciones autonómicas de 2027 si fuera necesario para dar estabilidad al Consell.",
+          "fuente": "El País",
+          "enlace": "https://elpais.com/espana/comunidad-valenciana/2026-12-25/perez-llorca-asegura-que-pedira-a-feijoo-lo-mismo-que-a-sanchez-para-mejorar-la-financiacion-autonomica-valenciana.html",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ]
+    },
+    "espana": {
+      "noticias": [
+        {
+          "titular": "La primera huelga nacional del reparto a domicilio llama a parar a 27.000 asalariados",
+          "resumen": "Los repartidores de Glovo, Uber Eats y Just Eat fueron llamados a parar desde la medianoche del día de Navidad hasta las 9.00 del 26 de diciembre, con una segunda jornada prevista para Año Nuevo. CC OO, respaldada por CGT, denuncia precariedad y reclama una regulación común y mejores condiciones para un sector que cifra en unos 27.000 trabajadores.",
+          "fuente": "El País",
+          "enlace": "https://elpais.com/economia/2026-12-25/la-primera-huelga-nacional-del-reparto-a-domicilio-llama-a-parar-a-27000-asalariados.html",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Ampliación de información sobre la alerta por posible presencia de semillas de Abrus precatorius, altamente tóxicas, en aceite picante procedente de España (Ref. ES2026/753)",
+          "resumen": "La AESAN amplió la alerta alimentaria al aceite de oliva virgen extra «picantona» de Doña Tomasa, en botellas de 250 ml de los lotes Q0929A y Q1123A, que se suma al aceite con guindilla, laurel y pimienta de Cap d'Urdet. La agencia recomienda no consumir los productos afectados, ya en retirada, y acudir a un centro de salud si se han ingerido y aparecen síntomas.",
+          "fuente": "AESAN",
+          "enlace": "https://www.aesan.gob.es/alertas/2026_97_amp",
+          "imagen": "https://www.aesan.gob.es/dam/jcr:bbb730f5-b285-4ffe-8c44-3271bf7affe6/Aceite%20picante2.2026-12-25-14-47-12.png",
+          "credito_imagen": "AESAN"
+        },
+        {
+          "titular": "Estabilidad generalizada para Navidad con avisos por viento, niebla y calima",
+          "resumen": "El día de Navidad transcurrió sin precipitaciones y con cielos poco nubosos o despejados en gran parte de España, según la AEMET. Aun así, hubo avisos por viento, niebla, oleaje y calima en varias comunidades, con El Hierro en nivel naranja por rachas y heladas débiles en las mesetas y zonas de montaña.",
+          "fuente": "El Diario de Málaga",
+          "enlace": "https://eldiariodemalaga.es/espana/estabilidad-generalizada-para-navidad-con-avisos-por-viento-niebla-y-calima/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Detenido el autor de un tiroteo en Sevilla que dejó dos heridos en Navidad",
+          "resumen": "Una pelea con unas veinte personas en la barriada sevillana de Padre Pío-Palmete derivó en disparos durante la madrugada de Navidad y dejó herido de bala a un joven de 18 años y lesionado a otro hombre. La Policía Nacional detuvo al presunto autor de los disparos y confirmó que la vida del joven, trasladado al hospital, no corre peligro.",
+          "fuente": "El Diario de Málaga",
+          "enlace": "https://eldiariodemalaga.es/andalucia/detenido-el-autor-de-un-tiroteo-en-sevilla-que-dejo-dos-heridos-en-navidad/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Clint Eastwood ya tiene su cruz en el cementerio de Sad Hill",
+          "resumen": "La Asociación Cultural Sad Hill colocó en el cementerio burgalés una cruz de madera con el nombre de Clint Eastwood y las fechas 1930-2026, acompañada de un poncho, un sombrero y un rifle. El homenaje se sitúa junto al árbol del ahorcado, escenario de la escena final de «El bueno, el feo y el malo», tras la muerte del actor a los 96 años.",
+          "fuente": "Flow Magazine",
+          "enlace": "https://flowmag.com/clint-eastwood-ya-tiene-su-cruz-en-sad-hill-el-cementerio-de-el-bueno-el-feo-y-el-malo/",
+          "imagen": "https://cdn.flowmag.com/d2c8efcc-c311-4e1c-932e-8f05235f63b9/clint-eastwood-96-anos-carmel-original-640x872.jpg",
+          "credito_imagen": "Flow Magazine"
+        }
+      ]
+    }
+  }
+}

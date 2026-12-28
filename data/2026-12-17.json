@@ -1,0 +1,982 @@
+{
+  "fecha": "2026-12-17",
+  "secciones": {
+    "champions": {
+      "clasificacion": [
+        {
+          "posicion": 1,
+          "equipo": "Real Madrid",
+          "puntos": 18,
+          "jugados": 6,
+          "ganados": 6,
+          "empatados": 0,
+          "perdidos": 0
+        },
+        {
+          "posicion": 2,
+          "equipo": "FC Barcelona",
+          "puntos": 15,
+          "jugados": 6,
+          "ganados": 5,
+          "empatados": 0,
+          "perdidos": 1
+        },
+        {
+          "posicion": 3,
+          "equipo": "Paris Saint-Germain",
+          "puntos": 14,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 2,
+          "perdidos": 0
+        },
+        {
+          "posicion": 4,
+          "equipo": "Como 1907",
+          "puntos": 13,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 1,
+          "perdidos": 1
+        },
+        {
+          "posicion": 5,
+          "equipo": "Real Betis",
+          "puntos": 13,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 1,
+          "perdidos": 1
+        },
+        {
+          "posicion": 6,
+          "equipo": "Borussia Dortmund",
+          "puntos": 13,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 1,
+          "perdidos": 1
+        },
+        {
+          "posicion": 7,
+          "equipo": "Liverpool",
+          "puntos": 12,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 0,
+          "perdidos": 2
+        },
+        {
+          "posicion": 8,
+          "equipo": "Sporting CP",
+          "puntos": 11,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 2,
+          "perdidos": 1
+        },
+        {
+          "posicion": 9,
+          "equipo": "Arsenal",
+          "puntos": 11,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 2,
+          "perdidos": 1
+        },
+        {
+          "posicion": 10,
+          "equipo": "Aston Villa",
+          "puntos": 10,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 1,
+          "perdidos": 2
+        },
+        {
+          "posicion": 11,
+          "equipo": "Manchester City",
+          "puntos": 10,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 1,
+          "perdidos": 2
+        },
+        {
+          "posicion": 12,
+          "equipo": "Galatasaray",
+          "puntos": 10,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 1,
+          "perdidos": 2
+        },
+        {
+          "posicion": 13,
+          "equipo": "Inter de Milán",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 14,
+          "equipo": "FC Porto",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 15,
+          "equipo": "Club Brugge",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 16,
+          "equipo": "Villarreal",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 17,
+          "equipo": "Fenerbahçe",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 3,
+          "perdidos": 1
+        },
+        {
+          "posicion": 18,
+          "equipo": "Bayern de Múnich",
+          "puntos": 8,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 2,
+          "perdidos": 2
+        },
+        {
+          "posicion": 19,
+          "equipo": "Atlético de Madrid",
+          "puntos": 8,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 2,
+          "perdidos": 2
+        },
+        {
+          "posicion": 20,
+          "equipo": "Manchester United",
+          "puntos": 8,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 2,
+          "perdidos": 2
+        },
+        {
+          "posicion": 21,
+          "equipo": "Shakhtar Donetsk",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 22,
+          "equipo": "LASK Linz",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 23,
+          "equipo": "VfB Stuttgart",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 24,
+          "equipo": "Viking FK",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 25,
+          "equipo": "SSC Napoli",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 26,
+          "equipo": "RB Leipzig",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 27,
+          "equipo": "Lille OSC",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 28,
+          "equipo": "FK Bodø/Glimt",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 29,
+          "equipo": "AS Roma",
+          "puntos": 6,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 3,
+          "perdidos": 2
+        },
+        {
+          "posicion": 30,
+          "equipo": "Racing Club de Lens",
+          "puntos": 6,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 0,
+          "perdidos": 4
+        },
+        {
+          "posicion": 31,
+          "equipo": "PSV",
+          "puntos": 5,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 2,
+          "perdidos": 3
+        },
+        {
+          "posicion": 32,
+          "equipo": "SK Slavia Praha",
+          "puntos": 4,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 1,
+          "perdidos": 4
+        },
+        {
+          "posicion": 33,
+          "equipo": "AEK Atenas",
+          "puntos": 4,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 1,
+          "perdidos": 4
+        },
+        {
+          "posicion": 34,
+          "equipo": "Feyenoord",
+          "puntos": 3,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 0,
+          "perdidos": 5
+        },
+        {
+          "posicion": 35,
+          "equipo": "Sabah FK",
+          "puntos": 3,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 0,
+          "perdidos": 5
+        },
+        {
+          "posicion": 36,
+          "equipo": "ŠK Slovan Bratislava",
+          "puntos": 0,
+          "jugados": 6,
+          "ganados": 0,
+          "empatados": 0,
+          "perdidos": 6
+        }
+      ],
+      "noticias": [
+        {
+          "credito_imagen": "",
+          "enlace": "https://elpais.com/deportes/futbol/2026-12-16/el-bayern-acaba-con-la-imbatibilidad-europea-del-barca.html",
+          "fuente": "El País",
+          "imagen": "",
+          "resumen": "El Bayern goleó 4-2 al Barça femenino en Múnich en la última jornada de la fase liga, con tres goles en apenas 18 minutos (Tanikawa y doblete de Klara Bühl) que sentenciaron el partido antes del descanso. Patri Guijarro y Clàudia Pina recortaron para las azulgranas, que sufren su primera derrota europea desde la final de mayo de 2025. Pese al tropiezo, el Barça acaba cuarto y pasa directo a cuartos de final.",
+          "titular": "El Bayern acaba con la imbatibilidad europea del Barça"
+        },
+        {
+          "credito_imagen": "",
+          "enlace": "https://elpais.com/deportes/futbol/2026-12-16/el-madrid-vuela-ante-la-roma-pero-se-queda-fuera-del-top-4-de-la-champions.html",
+          "fuente": "El País",
+          "imagen": "",
+          "resumen": "El Real Madrid femenino goleó 1-6 a la Roma en el Tre Fontane, con doblete de Athenea y goles de Schröder, Caruso de penalti, Silvia Cristóbal y Bruun, en una actuación con 35 disparos. La goleada no le bastó para entrar entre los cuatro primeros, porque la derrota del Barça en Múnich lo dejó quinto. Las blancas jugarán el playoff previo a cuartos, ante el Benfica o la propia Roma.",
+          "titular": "El Madrid vuela ante la Roma pero se queda fuera del ‘top-4’ de la Champions"
+        },
+        {
+          "credito_imagen": "FutbolHorarios",
+          "enlace": "https://futbolhorarios.com/articulos/champions-femenina-2026-27-jornada-6-resultados/",
+          "fuente": "FutbolHorarios",
+          "imagen": "https://futbolhorarios.com/img/articles/champions-femenina-2026-27-jornada-6-resultados-2.jpg",
+          "resumen": "La última jornada de la fase liga femenina, con los nueve partidos a la vez, dejó al OL Lyonnes líder con 16 puntos y sin encajar un gol, seguido del Bayern y el Chelsea (14) y el Barça (13), los cuatro directos a cuartos. Del quinto al duodécimo —Real Madrid, Manchester City, Arsenal, Juventus, PSG, Paris FC, Benfica y Roma— jugarán los playoffs de febrero. El sorteo de la fase final se celebra el viernes 18 de diciembre. La Champions masculina, en parón invernal tras seis jornadas, no vuelve hasta enero con el Real Madrid líder invicto.",
+          "titular": "UWCL jornada 6: resultados 16 diciembre"
+        }
+      ]
+    },
+    "copa": {
+      "noticias": [
+        {
+          "credito_imagen": "",
+          "enlace": "https://elpais.com/deportes/futbol/2026-12-16/el-rayo-majadahonda-no-perdona-a-la-segunda-unidad-de-osasuna.html",
+          "fuente": "El País",
+          "imagen": "",
+          "resumen": "El Rayo Majadahonda, de Primera RFEF, eliminó a Osasuna (2-1) y se convirtió en la gran sorpresa del miércoles: un gol en propia puerta de Raúl García torció la noche a un equipo navarro con siete cambios que no remontó ni con Budimir, Oroz y Moncayola. Ya son diez los equipos de Primera eliminados por rivales de categorías inferiores. Real Sociedad, Valencia y Deportivo también sufrieron para remontar sus eliminatorias, y solo el Alavés ganó con holgura.",
+          "titular": "El Rayo Majadahonda no perdona a la segunda unidad de Osasuna"
+        },
+        {
+          "credito_imagen": "",
+          "enlace": "https://cadenaser.com/nacional/2026/12/16/arosa-sc-0-5-atletico-de-madrid-resumen-resultado-y-goles-del-partido-de-dieciseisavos-de-final-de-copa-del-rey-cadena-ser/",
+          "fuente": "Cadena SER",
+          "imagen": "",
+          "resumen": "El Atlético debutó en la Copa con una goleada en A Lomba ante el Arosa, de Segunda RFEF, que aún no había encajado en el torneo. Cuti Romero abrió el marcador de cabeza y el canterano Arnau Ortiz firmó un póker en la segunda parte, sus primeros goles con el primer equipo. La nota negativa fue la lesión muscular de Hjulmand, sustituido por Koke.",
+          "titular": "Arosa SC 0-5 Atlético de Madrid: resumen, resultado y goles del partido de dieciseisavos de final de Copa del Rey"
+        },
+        {
+          "credito_imagen": "Valencia CF",
+          "enlace": "https://www.superdeporte.es/valencia-cf/2026/12/16/hugo-duro-salva-copa-humillacion-137574308.html",
+          "fuente": "Superdeporte",
+          "imagen": "https://estaticos-cdn.prensaiberica.es/clip/f156ed4f-402d-4d1f-a1bb-82749b1240e0_alta-libre-aspect-ratio_default_0_x960y360.jpg",
+          "resumen": "El Valencia evitó la eliminación en el Narcís Sala gracias a un doblete de Hugo Duro desde el punto de penalti: primero aprovechó el rechace de un lanzamiento de Pepelu al larguero y, ya en el tramo final, transformó otra pena máxima. El Sant Andreu, de Primera RFEF, se había adelantado con un gol de Alexis García y fue superior durante buena parte del partido. Superdeporte califica la actuación valencianista como la peor de la etapa de Javier Aguirre.",
+          "titular": "Hugo Duro salva la Copa, pero no la humillación"
+        },
+        {
+          "credito_imagen": "",
+          "enlace": "https://cadenaser.com/comunitat-valenciana/2026/12/16/el-castellon-vuelve-a-pasar-el-rodillo-en-copa-y-elimina-al-albacete-pese-a-la-polemica-y-la-expulsion-de-tincho-radio-castellon/",
+          "fuente": "Cadena SER (Radio Castellón)",
+          "imagen": "",
+          "resumen": "El Castellón, líder de Segunda, eliminó al Albacete (3-1) y accede a octavos por primera vez desde la temporada 1991/1992, pese a jugar 70 minutos con diez por la expulsión de Tincho. Álvaro García marcó un doblete y Kostis hizo el tercer gol tras haber marcado antes en propia puerta el tanto visitante. Corpas envió al larguero un penalti que pudo reabrir la eliminatoria.",
+          "titular": "El Castellón vuelve a pasar el rodillo en Copa y elimina al Albacete pese a la polémica y la expulsión de Tincho"
+        },
+        {
+          "credito_imagen": "",
+          "enlace": "https://as.com/futbol/copa_del_rey/el-vigente-campeon-de-copa-impone-su-ley-en-reus-f202612-n/",
+          "fuente": "AS",
+          "imagen": "",
+          "resumen": "La Real Sociedad, vigente campeona, remontó en Reus (1-2) tras irse al descanso por detrás con un gol de Pol Fernández. Óskarsson empató nada más reanudarse el partido y Aramburu culminó la remontada con un disparo desde la frontal. Oyarzabal salvó el empate local bajo palos en el minuto 84 y los txuri-urdin estarán en el sorteo de octavos de este viernes.",
+          "titular": "El vigente campeón de Copa impone su ley en Reus"
+        }
+      ]
+    },
+    "espana": {
+      "noticias": [
+        {
+          "credito_imagen": "",
+          "enlace": "https://elpais.com/espana/catalunya/2026-12-16/largas-colas-para-despedir-a-pasqual-maragall-en-la-capilla-ardiente-instalada-en-el-palau.html",
+          "fuente": "El País",
+          "imagen": "",
+          "resumen": "Más de 8.000 personas pasaron durante 13 horas por la capilla ardiente de Pasqual Maragall en el Palau de la Generalitat, cuyo horario se alargó hasta poco antes de las 22.00 por la alta afluencia. Vecinos, voluntarios olímpicos del 92, funcionarios y familiares de enfermos de alzhéimer hicieron cola por el barrio Gótico para despedir al exalcalde de Barcelona y expresidente de la Generalitat. El Ayuntamiento celebró además un pleno extraordinario de homenaje a quien fue alcalde entre 1982 y 1997.",
+          "titular": "Largas colas para despedir a Pasqual Maragall: “Este gentío es el ejemplo de que no todos los políticos son iguales”"
+        },
+        {
+          "credito_imagen": "",
+          "enlace": "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html",
+          "fuente": "El País",
+          "imagen": "",
+          "resumen": "El BOE de este miércoles detalla la revalorización de las pensiones para 2027: la subida general será del 3,5 %, en línea con la inflación media, para unos 10,8 millones de pensionistas. Las pensiones mínimas y no contributivas crecerán entre un 8,8 % y un 14,2 %, el Ingreso Mínimo Vital un 14,1 % y la pensión máxima quedará en 3.481 euros mensuales. El decreto incluye también la prórroga de las cuotas de autónomos y las nuevas bases de cotización.",
+          "titular": "Así subirán todas las pensiones en 2027, según el tipo de prestación y de los familiares a cargo"
+        },
+        {
+          "credito_imagen": "",
+          "enlace": "https://elpais.com/economia/vivienda/2026-12-16/la-compraventa-de-viviendas-se-desploma-un-224-en-octubre.html",
+          "fuente": "El País",
+          "imagen": "",
+          "resumen": "En octubre se cerraron 52.172 compraventas de viviendas en España, un 22,4 % menos que un año antes, según los datos publicados este miércoles por el INE. Las operaciones cayeron también un 4,4 % respecto a septiembre y el acumulado de enero a octubre suma 564.920 compraventas, un 5,7 % menos que en el mismo periodo de 2025. Los datos confirman el enfriamiento de las transacciones en un mercado marcado por la escasez de oferta y los precios elevados.",
+          "titular": "La compraventa de viviendas se desploma un 22,4% en octubre"
+        },
+        {
+          "credito_imagen": "",
+          "enlace": "https://cadenaser.com/andalucia/2026/12/16/vuelve-la-alta-velocidad-entre-sevilla-y-madrid-estos-son-los-horarios-y-precios-de-renfe-iryo-y-ouigo-radio-sevilla/",
+          "fuente": "Cadena SER",
+          "imagen": "",
+          "resumen": "Sevilla recupera este jueves 17 de diciembre las conexiones de alta velocidad con Madrid, con un primer AVE de Renfe que saldrá de Santa Justa a las 6.05 y llegará a la capital a las 8.53. Renfe, Iryo y Ouigo ya venden billetes, pero la reapertura será escalonada y Adif ha reducido al 60 % la oferta inicial, por lo que algunos servicios programados no están a la venta o ya están completos.",
+          "titular": "Vuelve la alta velocidad entre Sevilla y Madrid: estos son los horarios y precios de Renfe, Iryo y Ouigo"
+        },
+        {
+          "credito_imagen": "",
+          "enlace": "https://cadenaser.com/comunitat-valenciana/2026/12/16/detenido-el-actor-porno-nacho-vidal-por-una-supuesta-agresion-sexual-radio-valencia/",
+          "fuente": "Cadena SER",
+          "imagen": "",
+          "resumen": "Nacho Vidal, de 52 años, fue detenido este miércoles en Enguera (Valencia), donde reside, por un supuesto delito de agresión sexual, según fuentes de la investigación citadas por la Cadena SER. El actor se entregó en torno a las 13.30 en dependencias de la Guardia Civil y está previsto que el viernes pase a disposición judicial en Barcelona. Vidal tiene además pendiente otro juicio por un presunto homicidio imprudente durante un ritual con veneno de sapo bufo en 2019.",
+          "titular": "Detenido el actor porno Nacho Vidal por una supuesta agresión sexual"
+        }
+      ]
+    },
+    "politica": {
+      "noticias": [
+        {
+          "credito_imagen": "",
+          "enlace": "https://elpais.com/espana/2026-12-16/rajoy-tras-la-sentencia-del-caso-kitchen-respeto-las-decisiones-de-los-tribunales-me-parezcan-bien-o-mal.html",
+          "fuente": "El País",
+          "imagen": "",
+          "resumen": "Mariano Rajoy afirmó este miércoles que respeta la condena de 12 años y 3 meses a su exministro del Interior Jorge Fernández Díaz y a Francisco Martínez por la operación Kitchen, aunque recordó que el procedimiento no ha terminado porque ambos recurrirán ante el Tribunal Supremo. El PP respaldó al expresidente y sostuvo que, tras diez años de instrucción, no ha aparecido ninguna prueba de que Rajoy conociera las maniobras de su cúpula de Interior. Rajoy añadió que las responsabilidades políticas del caso ya se sustanciaron hace años.",
+          "titular": "Rajoy, tras la sentencia del ‘caso Kitchen’: “Respeto las decisiones de los tribunales, me parezcan bien o mal”"
+        },
+        {
+          "credito_imagen": "",
+          "enlace": "https://www.huffingtonpost.es/politica/vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-poderes-f202612.html",
+          "fuente": "Huffington Post",
+          "imagen": "",
+          "resumen": "Montserrat Lluís, secretaria general adjunta de Vox, representará a su partido este jueves en la primera reunión presencial en Moncloa entre los equipos del Gobierno en funciones y del PP para el traspaso de poderes. Por el Ejecutivo acudirán Félix Bolaños y Diego Rubio, y por los populares Alma Ezcurra y Marta Varela. Vox aceptó la invitación de Feijóo, pero advierte de que participar en el traspaso no le compromete a entrar en un gobierno de coalición, mientras PP y Vox siguen negociando primero el programa.",
+          "titular": "Vox confirma su asistencia a la reunión de los equipos negociadores del PP y el Gobierno para avanzar en el traspaso de poderes"
+        },
+        {
+          "credito_imagen": "",
+          "enlace": "https://cadenaser.com/nacional/2026/12/16/la-fiscalia-europea-contra-el-fraude-pide-suspender-la-inmunidad-de-jorge-buxade-para-investigar-unos-contratos-en-vox-europa-cadena-ser/",
+          "fuente": "Cadena SER",
+          "imagen": "",
+          "resumen": "La Fiscalía Europea contra el Fraude ha pedido al Parlamento Europeo que retire la inmunidad de Jorge Buxadé, jefe de la delegación de Vox en la Eurocámara, por presuntos delitos de malversación y fraude relacionados, según Vox, con contratos de asistentes locales. La presidenta de la Cámara, Roberta Metsola, remitió la solicitud a la comisión de Asuntos Jurídicos, que puede tardar semanas en tramitarla. Vox defiende que los contratos son legales y atribuye la investigación a una persecución del Gobierno de Pedro Sánchez.",
+          "titular": "La Fiscalía Europea contra el Fraude pide suspender la inmunidad de Jorge Buxadé para investigar unos contratos en Vox Europa"
+        },
+        {
+          "credito_imagen": "",
+          "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-16/los-alcaldes-del-psoe-en-la-femp-piden-que-el-congreso-para-escoger-al-sucesor-de-sanchez-sea-despues-de-las-elecciones-de-mayo.html",
+          "fuente": "El País",
+          "imagen": "",
+          "resumen": "Una delegación de alcaldes socialistas de la FEMP trasladó a Francina Armengol, presidenta de la gestora del PSOE, que el congreso extraordinario para elegir al sucesor de Pedro Sánchez debería celebrarse después de las elecciones autonómicas y municipales del 23 de mayo. Temen que un proceso interno en febrero o marzo, coincidiendo con la elaboración de listas, perjudique al partido en las urnas. Armengol ha citado el lunes a los secretarios autonómicos antes de que la gestora decida las portavocías parlamentarias.",
+          "titular": "Los alcaldes del PSOE en la FEMP piden que el congreso para escoger al sucesor de Sánchez sea después de las elecciones de mayo"
+        },
+        {
+          "credito_imagen": "",
+          "enlace": "https://www.democrata.es/politica/congreso-y-senado/colau-promete-una-oposicion-sin-tregua-a-feijoo-y-cuestiona-el-momento-del-fallo-de-kitchen/",
+          "fuente": "Demócrata",
+          "imagen": "",
+          "resumen": "Ada Colau aseguró en la reunión constitutiva del grupo parlamentario de Frente Amplio, formado por diez diputados, que su coalición no dará «ni un minuto de tregua» al futuro Gobierno de Alberto Núñez Feijóo, al que llamó «presidente de la Kitchen». Colau cuestionó que la sentencia condenatoria contra Fernández Díaz se conociera después de las elecciones generales y se preguntó si el resultado habría sido distinto de haberse publicado antes. También propuso alianzas con otras fuerzas de izquierda y describió al PSOE como un partido «descabezado» tras la salida de Sánchez.",
+          "titular": "Colau cuestiona el fallo de Kitchen y reta a Feijóo"
+        }
+      ]
+    },
+    "primera": {
+      "clasificacion": [
+        {
+          "posicion": 1,
+          "equipo": "FC Barcelona",
+          "puntos": 48,
+          "jugados": 17,
+          "ganados": 16,
+          "empatados": 0,
+          "perdidos": 1
+        },
+        {
+          "posicion": 2,
+          "equipo": "Real Madrid",
+          "puntos": 40,
+          "jugados": 17,
+          "ganados": 13,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 3,
+          "equipo": "Atlético de Madrid",
+          "puntos": 35,
+          "jugados": 17,
+          "ganados": 11,
+          "empatados": 2,
+          "perdidos": 4
+        },
+        {
+          "posicion": 4,
+          "equipo": "Real Betis",
+          "puntos": 31,
+          "jugados": 16,
+          "ganados": 9,
+          "empatados": 4,
+          "perdidos": 3
+        },
+        {
+          "posicion": 5,
+          "equipo": "Sevilla",
+          "puntos": 26,
+          "jugados": 16,
+          "ganados": 7,
+          "empatados": 5,
+          "perdidos": 4
+        },
+        {
+          "posicion": 6,
+          "equipo": "Real Sociedad",
+          "puntos": 25,
+          "jugados": 17,
+          "ganados": 8,
+          "empatados": 1,
+          "perdidos": 8
+        },
+        {
+          "posicion": 7,
+          "equipo": "Athletic Club",
+          "puntos": 24,
+          "jugados": 16,
+          "ganados": 6,
+          "empatados": 6,
+          "perdidos": 4
+        },
+        {
+          "posicion": 8,
+          "equipo": "Villarreal",
+          "puntos": 24,
+          "jugados": 16,
+          "ganados": 7,
+          "empatados": 3,
+          "perdidos": 6
+        },
+        {
+          "posicion": 9,
+          "equipo": "Alavés",
+          "puntos": 21,
+          "jugados": 16,
+          "ganados": 5,
+          "empatados": 6,
+          "perdidos": 5
+        },
+        {
+          "posicion": 10,
+          "equipo": "Racing de Santander",
+          "puntos": 21,
+          "jugados": 16,
+          "ganados": 6,
+          "empatados": 3,
+          "perdidos": 7
+        },
+        {
+          "posicion": 11,
+          "equipo": "Deportivo de la Coruña",
+          "puntos": 19,
+          "jugados": 16,
+          "ganados": 4,
+          "empatados": 7,
+          "perdidos": 5
+        },
+        {
+          "posicion": 12,
+          "equipo": "Osasuna",
+          "puntos": 19,
+          "jugados": 16,
+          "ganados": 5,
+          "empatados": 4,
+          "perdidos": 7
+        },
+        {
+          "posicion": 13,
+          "equipo": "Espanyol",
+          "puntos": 18,
+          "jugados": 16,
+          "ganados": 4,
+          "empatados": 6,
+          "perdidos": 6
+        },
+        {
+          "posicion": 14,
+          "equipo": "Rayo Vallecano",
+          "puntos": 18,
+          "jugados": 16,
+          "ganados": 5,
+          "empatados": 3,
+          "perdidos": 8
+        },
+        {
+          "posicion": 15,
+          "equipo": "Valencia",
+          "puntos": 17,
+          "jugados": 16,
+          "ganados": 4,
+          "empatados": 5,
+          "perdidos": 7
+        },
+        {
+          "posicion": 16,
+          "equipo": "Celta de Vigo",
+          "puntos": 14,
+          "jugados": 16,
+          "ganados": 2,
+          "empatados": 8,
+          "perdidos": 6
+        },
+        {
+          "posicion": 17,
+          "equipo": "Levante UD",
+          "puntos": 13,
+          "jugados": 16,
+          "ganados": 2,
+          "empatados": 7,
+          "perdidos": 7
+        },
+        {
+          "posicion": 18,
+          "equipo": "Getafe",
+          "puntos": 13,
+          "jugados": 16,
+          "ganados": 3,
+          "empatados": 4,
+          "perdidos": 9
+        },
+        {
+          "posicion": 19,
+          "equipo": "Elche",
+          "puntos": 12,
+          "jugados": 16,
+          "ganados": 2,
+          "empatados": 6,
+          "perdidos": 8
+        },
+        {
+          "posicion": 20,
+          "equipo": "Málaga",
+          "puntos": 5,
+          "jugados": 16,
+          "ganados": 0,
+          "empatados": 5,
+          "perdidos": 11
+        }
+      ],
+      "noticias": [
+        {
+          "credito_imagen": "Eurosport",
+          "enlace": "https://www.eurosport.es/futbol/copa-del-rey/2026-2027/huijsen-ko-se-pierde-lo-que-resta-de-ano-por-una-lesion-en-la-rodilla_sto23365288/story.shtml",
+          "fuente": "Eurosport",
+          "imagen": "https://imgresizer.eurosport.com/unsafe/1200x0/filters:format(jpeg)/origin-imgresizer.eurosport.com/2026/12/16/image-8b0cae6c-a25e-4023-aa3f-52714aa70bc7-85-2560-1440.jpeg",
+          "resumen": "El Real Madrid confirmó el miércoles que Dean Huijsen sufre un esguince en el ligamento lateral externo de la rodilla derecha, pendiente de evolución y sin plazo oficial de baja. El central, titular en los cinco últimos partidos blancos, no se entrenó con el grupo ese día y se pierde el cierre de 2026, empezando por la Copa ante el Ávila. En la misma sesión faltó Vinícius por un golpe, aunque Mourinho esperaba contar con él.",
+          "titular": "Huijsen, KO: se pierde lo que resta de año por una lesión en la rodilla"
+        },
+        {
+          "credito_imagen": "Sevilla FC",
+          "enlace": "https://lavozdesevilla.es/sevilla-fc-peque-rotura-ligamento-cruzado-copa-cartagena/",
+          "fuente": "La Voz de Sevilla",
+          "imagen": "https://lavozdesevilla.es/wp-content/smush-webp/2026/12/peque-1600-1024x578.jpg.webp",
+          "resumen": "El Sevilla confirmó el miércoles la rotura del ligamento cruzado anterior de la rodilla derecha de Gerard Fernández 'Peque', lesionado el martes en la Copa en Cartagena y sustituido al descanso. El club no fijó plazos, pero por el tipo de lesión se da por perdida su temporada. Es la tercera baja grave sevillista en poco más de un mes, tras las de Alfon y José Ángel Carmona.",
+          "titular": "Peque se rompe el ligamento cruzado de la rodilla derecha"
+        },
+        {
+          "credito_imagen": "",
+          "enlace": "https://as.com/futbol/primera/tebas-si-sigue-infantino-la-final-del-mundial-no-se-va-a-jugar-en-espana-f202612-n/",
+          "fuente": "AS",
+          "imagen": "",
+          "resumen": "Javier Tebas, presidente de LaLiga, afirmó tras la Asamblea de la RFEF que no tiene ninguna seguridad de que la final del Mundial 2030 se juegue en España y que, si Gianni Infantino sigue al frente de la FIFA, está seguro de que no será así. Tebas apoya públicamente al candidato francés Philippe Diallo y defendió que España está preparada, con el Bernabéu y el Camp Nou como estadios finalistas. También criticó el «relato» de Real Madrid TV, respaldando el vídeo de respuesta del Athletic.",
+          "titular": "Tebas: “Si sigue Infantino, la final del Mundial no se va a jugar en España”"
+        },
+        {
+          "credito_imagen": "",
+          "enlace": "https://cadenaser.com/nacional/2026/12/16/el-recado-al-real-madrid-que-ensalza-la-gestion-de-flick-en-el-barca-hay-equipos-donde-los-jugadores-eligen-los-partidos-cadena-ser/",
+          "fuente": "Cadena SER",
+          "imagen": "",
+          "resumen": "En El Bar de la SER, Jordi Martí elogió que Flick tenga a toda la plantilla del Barça enchufada, con suplentes como Gabriel Jesús o Gavi siendo importantes en las últimas goleadas, y lanzó un dardo sin nombrar al Real Madrid sobre los equipos donde hay jugadores que «eligen los partidos». El Barça, ya en octavos de Copa, cierra el año el sábado ante la Real Sociedad. Pedri, De Jong, Lamine Yamal y Christensen no volverán hasta 2027, según la misma información.",
+          "titular": "El 'recado' al Real Madrid que ensalza la gestión de Flick en el Barça: \"Hay equipos donde los jugadores eligen los partidos\""
+        },
+        {
+          "credito_imagen": "LALIGA",
+          "enlace": "https://www.laliga.com/noticias/horarios-de-la-jornada-19-de-laliga-ea-sports-2026-27",
+          "fuente": "LALIGA",
+          "imagen": "https://assets.laliga.com/assets/2026/12/16/large/69aa184799d3c21ccecbbec1c71655d9.jpeg",
+          "resumen": "LaLiga hizo oficiales el miércoles los horarios de la jornada 19, que se disputará entre el viernes 8 y el lunes 11 de enero de 2027. La jornada arrancará con el Elche-Getafe del viernes 8 a las 21:00 y se cerrará con el Sevilla-Celta del lunes 11 a la misma hora.",
+          "titular": "Horarios de la jornada 19 de LALIGA EA SPORTS 2026/27"
+        }
+      ]
+    },
+    "segunda": {
+      "clasificacion": [
+        {
+          "posicion": 1,
+          "equipo": "CD Castellón",
+          "puntos": 43,
+          "jugados": 18,
+          "ganados": 13,
+          "empatados": 4,
+          "perdidos": 1
+        },
+        {
+          "posicion": 2,
+          "equipo": "UD Almería",
+          "puntos": 39,
+          "jugados": 18,
+          "ganados": 12,
+          "empatados": 3,
+          "perdidos": 3
+        },
+        {
+          "posicion": 3,
+          "equipo": "Granada CF",
+          "puntos": 32,
+          "jugados": 18,
+          "ganados": 9,
+          "empatados": 5,
+          "perdidos": 4
+        },
+        {
+          "posicion": 4,
+          "equipo": "Girona FC",
+          "puntos": 31,
+          "jugados": 18,
+          "ganados": 9,
+          "empatados": 4,
+          "perdidos": 5
+        },
+        {
+          "posicion": 5,
+          "equipo": "RCD Mallorca",
+          "puntos": 31,
+          "jugados": 18,
+          "ganados": 8,
+          "empatados": 7,
+          "perdidos": 3
+        },
+        {
+          "posicion": 6,
+          "equipo": "Burgos CF",
+          "puntos": 30,
+          "jugados": 18,
+          "ganados": 9,
+          "empatados": 3,
+          "perdidos": 6
+        },
+        {
+          "posicion": 7,
+          "equipo": "SD Eibar",
+          "puntos": 29,
+          "jugados": 18,
+          "ganados": 8,
+          "empatados": 5,
+          "perdidos": 5
+        },
+        {
+          "posicion": 8,
+          "equipo": "Córdoba CF",
+          "puntos": 29,
+          "jugados": 18,
+          "ganados": 9,
+          "empatados": 2,
+          "perdidos": 7
+        },
+        {
+          "posicion": 9,
+          "equipo": "UD Las Palmas",
+          "puntos": 27,
+          "jugados": 18,
+          "ganados": 8,
+          "empatados": 3,
+          "perdidos": 7
+        },
+        {
+          "posicion": 10,
+          "equipo": "Real Valladolid CF",
+          "puntos": 25,
+          "jugados": 18,
+          "ganados": 7,
+          "empatados": 4,
+          "perdidos": 7
+        },
+        {
+          "posicion": 11,
+          "equipo": "Real Oviedo",
+          "puntos": 25,
+          "jugados": 18,
+          "ganados": 7,
+          "empatados": 4,
+          "perdidos": 7
+        },
+        {
+          "posicion": 12,
+          "equipo": "Real Sporting de Gijón",
+          "puntos": 25,
+          "jugados": 18,
+          "ganados": 7,
+          "empatados": 4,
+          "perdidos": 7,
+          "destacado": true
+        },
+        {
+          "posicion": 13,
+          "equipo": "CD Tenerife",
+          "puntos": 23,
+          "jugados": 18,
+          "ganados": 5,
+          "empatados": 8,
+          "perdidos": 5
+        },
+        {
+          "posicion": 14,
+          "equipo": "CE Sabadell FC",
+          "puntos": 22,
+          "jugados": 18,
+          "ganados": 4,
+          "empatados": 10,
+          "perdidos": 4
+        },
+        {
+          "posicion": 15,
+          "equipo": "CD Eldense",
+          "puntos": 21,
+          "jugados": 18,
+          "ganados": 6,
+          "empatados": 3,
+          "perdidos": 9
+        },
+        {
+          "posicion": 16,
+          "equipo": "FC Andorra",
+          "puntos": 20,
+          "jugados": 18,
+          "ganados": 6,
+          "empatados": 2,
+          "perdidos": 10
+        },
+        {
+          "posicion": 17,
+          "equipo": "CD Leganés",
+          "puntos": 20,
+          "jugados": 18,
+          "ganados": 5,
+          "empatados": 5,
+          "perdidos": 8
+        },
+        {
+          "posicion": 18,
+          "equipo": "Albacete Balompié",
+          "puntos": 18,
+          "jugados": 18,
+          "ganados": 5,
+          "empatados": 3,
+          "perdidos": 10
+        },
+        {
+          "posicion": 19,
+          "equipo": "RC Celta Fortuna",
+          "puntos": 16,
+          "jugados": 18,
+          "ganados": 3,
+          "empatados": 7,
+          "perdidos": 8
+        },
+        {
+          "posicion": 20,
+          "equipo": "Real Sociedad B",
+          "puntos": 16,
+          "jugados": 18,
+          "ganados": 4,
+          "empatados": 4,
+          "perdidos": 10
+        },
+        {
+          "posicion": 21,
+          "equipo": "Cádiz CF",
+          "puntos": 15,
+          "jugados": 18,
+          "ganados": 3,
+          "empatados": 6,
+          "perdidos": 9
+        },
+        {
+          "posicion": 22,
+          "equipo": "AD Ceuta FC",
+          "puntos": 7,
+          "jugados": 18,
+          "ganados": 1,
+          "empatados": 4,
+          "perdidos": 13
+        }
+      ],
+      "noticias": [
+        {
+          "credito_imagen": "",
+          "enlace": "https://as.com/futbol/segunda/ramirez-la-guerra-hibrida-que-nos-ha-querido-montar-algunos-aficionados-va-en-detrimento-de-nuestra-masa-salarial-f202612-n/",
+          "fuente": "AS",
+          "imagen": "",
+          "resumen": "Tras la Junta General de Accionistas, que aprobó las cuentas de 2025/2026 con 5,86 millones de beneficio, el presidente de la UD Las Palmas, Miguel Ángel Ramírez, cargó contra los aficionados que protestan por los precios del derbi ante el Tenerife del 3 de enero. Aseguró que ya se han vendido unas 15.000 localidades, amplió hasta el 23 de diciembre el plazo de activación de abonos y advirtió de que, si no se cumplen los ingresos previstos, no habrá margen para reforzar la plantilla en invierno. También defendió el traslado temporal a Maspalomas durante las obras del Estadio de Gran Canaria.",
+          "titular": "Ramírez: “La guerra híbrida que nos ha querido montar algunos aficionados va en detrimento de nuestra masa salarial”"
+        },
+        {
+          "credito_imagen": "",
+          "enlace": "https://iusport.com/art/153084/el-barca-supera-al-real-madrid-en-la-lista-de-ingresos-audiovisuales-de-laliga-en-la-temporada-2025-26",
+          "fuente": "IUSPORT",
+          "imagen": "",
+          "resumen": "LaLiga publicó el reparto audiovisual de 2025-2026: 183,11 millones para los clubes de Segunda, frente a 1.393,50 millones en Primera. En la categoría de plata encabezaron la lista los descendidos de la temporada anterior —Las Palmas (20,59 millones), Valladolid (20,57) y Leganés (17,68)—, gracias a las compensaciones por descenso. El Real Sporting percibió 6,94 millones.",
+          "titular": "El Barça supera al Real Madrid en el reparto de los derechos audiovisuales de LaLiga 2025-26"
+        },
+        {
+          "credito_imagen": "LaLiga",
+          "enlace": "https://www.vavel.com/es/futbol/2026/12/16/granada-cf/1283954-previa-granada-cf-athletic-club.html",
+          "fuente": "VAVEL España",
+          "imagen": "https://img.vavel.com/granada-00-girona-1797441499882-wovdrn.jpg",
+          "resumen": "El Granada, tercero de Segunda con 32 puntos y a once del líder Castellón, recibe este jueves al Athletic en Los Cármenes en una reedición de las semifinales coperas de 2020. El equipo de Pacheta solo ha perdido uno de sus últimos trece partidos, aunque llega tras empatar sin goles con el Girona y con las bajas de Rodelas, Ángelo, Pampín y Pau Casadesús. Recupera en cambio a Owen Emeka, de vuelta del Mundial sub-17 con España.",
+          "titular": "El Granada CF busca sorprender al Athletic Club en Copa del Rey con buenas sensaciones"
+        }
+      ]
+    },
+    "sporting": {
+      "noticias": [
+        {
+          "credito_imagen": "Imago",
+          "enlace": "https://www.estadiodeportivo.com/futbol/sporting-gijon/sporting-cierra-filas-pese-evidencia-de-la-crisis-reinante-mercado-de-enero-20261216-552490.html",
+          "fuente": "Estadio Deportivo",
+          "imagen": "https://images.estadiodeportivo.com/imagenes/aaf1ca42-49df-4743-8146-11e8dfeec294_1280x853.jpeg",
+          "resumen": "El Sporting, duodécimo y con seis partidos de Liga sin ganar y cuatro sin marcar, mantiene el ascenso como objetivo y no cuestiona a Nicolás Larcamón. José Riestra atribuyó parte del problema a las lesiones y expulsiones, consideró fundamental ganar el domingo al Leganés y adelantó reajustes en el mercado de enero. Larcamón, por su parte, aseguró sentirse comprometido con el proyecto y confirmó que César Gelabert está más cerca de ser titular que Antonio Casas.",
+          "titular": "El Sporting cierra filas pese a la evidencia de la crisis reinante y apunta al mercado de enero"
+        },
+        {
+          "credito_imagen": "",
+          "enlace": "https://as.com/futbol/larcamon-el-cadiz-es-un-equipo-con-potencial-sera-un-rival-exigente-f202612-n/",
+          "fuente": "AS",
+          "imagen": "",
+          "resumen": "Larcamón afronta la eliminatoria copera de Cádiz dispuesto a repartir minutos, con Gelabert ya en condiciones de ser titular y con más cautela en el regreso de Antonio Casas. El técnico no cree que su futuro corra peligro pese a sumar 3 puntos de 18 y cuatro partidos ligueros sin marcar, y defendió dar continuidad a los procesos. También dejó abierta la posible salida de Diego Sánchez en enero si el defensa busca minutos en otro equipo.",
+          "titular": "Larcamón: “El Cádiz es un equipo con potencial; será un rival exigente”"
+        },
+        {
+          "credito_imagen": "",
+          "enlace": "https://as.com/futbol/larcamon-dirigio-en-cadiz-el-ultimo-entrenamiento-previo-al-duelo-copero-f202612-n/",
+          "fuente": "AS",
+          "imagen": "",
+          "resumen": "El Sporting se entrenó el miércoles en la Ciudad Deportiva Bahía de Cádiz con los 22 futbolistas de la expedición, en el primer reencuentro con su anterior entrenador, Borja Jiménez. Son baja por lesión Álex Corredera, Alejo Sarco, Emanuel Gularte, Manu Rodríguez y Konrad de la Fuente, y la novedad de la convocatoria es el canterano Bruno Rubio. El Cádiz-Sporting de dieciseisavos se juega este jueves a las 19:00 y el Sporting ha perdido todas sus visitas coperas a Cádiz.",
+          "titular": "Larcamón dirigió en Cádiz el último entrenamiento previo al duelo copero"
+        },
+        {
+          "credito_imagen": "",
+          "enlace": "https://www.futbolasturiano.es/reencuentro-con-la-copa/",
+          "fuente": "FutbolAsturiano.es",
+          "imagen": "",
+          "resumen": "Cádiz y Sporting llegan a la eliminatoria con la cabeza puesta también en la Liga: los gaditanos, penúltimos, visitan el domingo al Andorra, y los rojiblancos reciben al Leganés a cinco puntos del playoff. Larcamón rotará dando minutos a los menos habituales y a jugadores que salen de lesión, como Gelabert. La afición cadista ha convocado una protesta consistente en dejar el estadio vacío por la situación del club.",
+          "titular": "Reencuentro en la Copa"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,926 @@
+{
+  "fecha": "2026-12-28",
+  "secciones": {
+    "sporting": {
+      "noticias": [
+        {
+          "titular": "El Sporting regresa al trabajo el lunes y anuncia un entrenamiento abierto al público",
+          "resumen": "La plantilla de Nicolás Larcamón vuelve este lunes a Mareo tras una semana de vacaciones, con una sesión vespertina y sin días de descanso en el plan semanal. El miércoles 30 habrá un entrenamiento a puertas abiertas a las 10:45 para despedir el año cerca de la afición.",
+          "fuente": "EFE",
+          "enlace": "https://daility.com/post/2161404-el-sporting-regresa-al-trabajo-el-lunes-y-anuncia-un-entrenamiento-abierto-al-pu",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El Sporting ya supera las 15.000 entradas para la visita del Barça",
+          "resumen": "Más de la mitad de los socios rojiblancos ya han pagado el suplemento para el partido de octavos del 7 de enero en El Molinón, que reencontrará al Sporting con el Barcelona una década después. El club confía en completar la asistencia de abonados antes de abrir la venta general, con precios de 110 a 200 euros.",
+          "fuente": "dondeverfutbolhoy",
+          "enlace": "https://dondeverfutbolhoy.com/noticias/sporting-ya-supera-15-000-entradas-visita-barca/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El Barça dispara casi un 50% los socios simpatizantes del Sporting",
+          "resumen": "Hasta 600 sportinguistas han adquirido el Carné Simpatizante desde que se conoció que el Barcelona será el rival en los octavos de Copa, frente a los 1.289 que había a finales de noviembre. Esos socios podrán comprar su entrada los días 28 y 29 de diciembre, con precios de entre 80 y 180 euros según carné y zona.",
+          "fuente": "Killer Asturias",
+          "enlace": "https://killerasturias.com/noticias/el-barca-dispara-casi-un-50-los-socios-simpatizantes-del-sporting",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ]
+    },
+    "primera": {
+      "noticias": [
+        {
+          "titular": "Oficial: el Levante UD ficha a Dominik Prpić",
+          "resumen": "El Levante oficializó la cesión del central croata Dominik Prpić, de 22 años, procedente del FC Porto hasta final de temporada. El club granota asume su ficha completa y dispondrá de una opción de compra de siete millones de euros. Es su primer refuerzo invernal para intentar salir de los puestos de descenso.",
+          "fuente": "Superdeporte",
+          "enlace": "https://www.superdeporte.es/levante-ud/2026/12/27/oficial-levante-ud-ficha-dominik-137851777.html",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El Espanyol vuelve a su normalidad",
+          "resumen": "El Espanyol regresó a los entrenamientos en la CE Dani Jarque tras una semana de descanso para preparar el derbi del 2 de enero ante el FC Barcelona en el RCDE Stadium. Eder Sarabia no podrá contar con los lesionados Edu Expósito, Àlex Calatrava y Gabriel Moscardo. Los blanquiazules llegan con siete jornadas sin perder desde la llegada del técnico.",
+          "fuente": "El 1900",
+          "enlace": "https://el1900.com/el-espanyol-vuelve-a-su-normalidad-entrenamientos/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Osasuna, el primero en ponerse las pilas para volver a competir: regresa con novedades",
+          "resumen": "Osasuna fue el primer equipo de LaLiga en finalizar las vacaciones navideñas y volvió al trabajo en Tajonar el 27 de diciembre. Jagoba Arrasate prepara el partido del 2 de enero en Anoeta ante la Real Sociedad tras cerrar 2026 con dos derrotas y 19 puntos en 17 jornadas. La novedad fue la presencia de Anai Morales, de vuelta tras su cesión al Logroñés, y de Aitor Fernández con el alta médica.",
+          "fuente": "Flashscore.es",
+          "enlace": "https://www.flashscore.es/noticias/futbol-laliga-osasuna-fin-vacaciones-navidad/rFbDpeyH/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Real Madrid, Atlético, FC Barcelona, Espanyol y PSG, primeros clasificados para los cuartos de final de LALIGA FC FUTURES",
+          "resumen": "Cinco equipos ganaron sus dos partidos en la jornada inaugural del XXX Torneo Internacional LALIGA FC FUTURES en el Estadio de Gran Canaria y ya están en cuartos de final. Real Madrid, Atlético de Madrid, FC Barcelona, RCD Espanyol y Paris Saint-Germain aseguraron el pase a falta de una jornada de la fase de grupos. Quedan tres plazas por decidir en los grupos B y D.",
+          "fuente": "LALIGA",
+          "enlace": "https://www.laliga.com/noticias/real-madrid-atletico-fc-barcelona-espanyol-y-psg-primeros-clasificados-para-los-cuartos-de-final-de-laliga-fc-futures",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ],
+      "clasificacion": [
+        {
+          "posicion": 1,
+          "equipo": "FC Barcelona",
+          "puntos": 51,
+          "jugados": 18,
+          "ganados": 17,
+          "empatados": 0,
+          "perdidos": 1
+        },
+        {
+          "posicion": 2,
+          "equipo": "Real Madrid CF",
+          "puntos": 43,
+          "jugados": 18,
+          "ganados": 14,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 3,
+          "equipo": "Club Atlético de Madrid",
+          "puntos": 38,
+          "jugados": 18,
+          "ganados": 12,
+          "empatados": 2,
+          "perdidos": 4
+        },
+        {
+          "posicion": 4,
+          "equipo": "Real Betis Balompié",
+          "puntos": 31,
+          "jugados": 17,
+          "ganados": 9,
+          "empatados": 4,
+          "perdidos": 4
+        },
+        {
+          "posicion": 5,
+          "equipo": "Sevilla FC",
+          "puntos": 29,
+          "jugados": 17,
+          "ganados": 8,
+          "empatados": 5,
+          "perdidos": 4
+        },
+        {
+          "posicion": 6,
+          "equipo": "Athletic Club",
+          "puntos": 27,
+          "jugados": 17,
+          "ganados": 7,
+          "empatados": 6,
+          "perdidos": 4
+        },
+        {
+          "posicion": 7,
+          "equipo": "Villarreal CF",
+          "puntos": 27,
+          "jugados": 17,
+          "ganados": 8,
+          "empatados": 3,
+          "perdidos": 6
+        },
+        {
+          "posicion": 8,
+          "equipo": "Real Sociedad de Fútbol",
+          "puntos": 25,
+          "jugados": 18,
+          "ganados": 8,
+          "empatados": 1,
+          "perdidos": 9
+        },
+        {
+          "posicion": 9,
+          "equipo": "Deportivo Alavés",
+          "puntos": 24,
+          "jugados": 17,
+          "ganados": 6,
+          "empatados": 6,
+          "perdidos": 5
+        },
+        {
+          "posicion": 10,
+          "equipo": "RCD Espanyol de Barcelona",
+          "puntos": 21,
+          "jugados": 17,
+          "ganados": 5,
+          "empatados": 6,
+          "perdidos": 6
+        },
+        {
+          "posicion": 11,
+          "equipo": "Rayo Vallecano de Madrid",
+          "puntos": 21,
+          "jugados": 17,
+          "ganados": 6,
+          "empatados": 3,
+          "perdidos": 8
+        },
+        {
+          "posicion": 12,
+          "equipo": "Real Racing Club de Santander",
+          "puntos": 21,
+          "jugados": 17,
+          "ganados": 6,
+          "empatados": 3,
+          "perdidos": 8
+        },
+        {
+          "posicion": 13,
+          "equipo": "RC Deportivo La Coruña",
+          "puntos": 19,
+          "jugados": 17,
+          "ganados": 4,
+          "empatados": 7,
+          "perdidos": 6
+        },
+        {
+          "posicion": 14,
+          "equipo": "CA Osasuna",
+          "puntos": 19,
+          "jugados": 17,
+          "ganados": 5,
+          "empatados": 4,
+          "perdidos": 8
+        },
+        {
+          "posicion": 15,
+          "equipo": "Valencia CF",
+          "puntos": 17,
+          "jugados": 17,
+          "ganados": 4,
+          "empatados": 5,
+          "perdidos": 8
+        },
+        {
+          "posicion": 16,
+          "equipo": "Getafe CF",
+          "puntos": 16,
+          "jugados": 17,
+          "ganados": 4,
+          "empatados": 4,
+          "perdidos": 9
+        },
+        {
+          "posicion": 17,
+          "equipo": "RC Celta de Vigo",
+          "puntos": 14,
+          "jugados": 17,
+          "ganados": 2,
+          "empatados": 8,
+          "perdidos": 7
+        },
+        {
+          "posicion": 18,
+          "equipo": "Levante UD",
+          "puntos": 13,
+          "jugados": 17,
+          "ganados": 2,
+          "empatados": 7,
+          "perdidos": 8
+        },
+        {
+          "posicion": 19,
+          "equipo": "Elche CF",
+          "puntos": 12,
+          "jugados": 17,
+          "ganados": 2,
+          "empatados": 6,
+          "perdidos": 9
+        },
+        {
+          "posicion": 20,
+          "equipo": "Málaga CF",
+          "puntos": 5,
+          "jugados": 17,
+          "ganados": 0,
+          "empatados": 5,
+          "perdidos": 12
+        }
+      ]
+    },
+    "segunda": {
+      "noticias": [
+        {
+          "titular": "El Racing traspasa a Juan Carlos Arana y Raúl ya tiene al 'nueve' que había pedido",
+          "resumen": "El Real Oviedo acordó con el Racing de Santander el traspaso de Juan Carlos Arana, que firma hasta junio de 2029 como primer refuerzo invernal azul. El delantero canario, de 26 años, llega para cubrir la baja de larga duración de Chris Ramos tras una etapa complicada en Santander. Cierra su paso por el Racing con 99 partidos oficiales, 31 goles y siete asistencias.",
+          "fuente": "Estadio Deportivo",
+          "enlace": "https://www.estadiodeportivo.com/futbol/racing-santander/el-racing-traspasa-a-juan-carlos-arana-y-raul-ya-tiene-al-nueve-que-habia-pedido-20261227-552970.html",
+          "imagen": "https://images.estadiodeportivo.com/imagenes/editorial/f24abc1bfc9d10dd16e5760c4aeb8edfe24a32ceef646420fc3f904245f0d3f8_1280x1151.jpeg",
+          "credito_imagen": "IMAGO / Estadio Deportivo"
+        },
+        {
+          "titular": "El Castellón lidera Segunda con una plantilla que vale menos de la mitad que la del Almería",
+          "resumen": "El Castellón lidera Segunda con 46 puntos en 19 jornadas, siete más que el Almería, con una plantilla valorada en 33,8 millones de euros frente a los 75,5 millones de su perseguidor, según datos de Transfermarkt citados por el medio. Es la quinta plantilla más valiosa de la categoría tras ganar 8,65 millones de valor desde septiembre. El Girona, segundo en valor, marcha séptimo y fuera del playoff.",
+          "fuente": "Simulaliga",
+          "enlace": "https://simulaliga.com/noticias/2026-12-27/castellon-lider-quinta-plantilla-mas-valiosa/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El Almería se interesa por Iker Losada, aunque la competencia complica su llegada",
+          "resumen": "La UD Almería tiene entre sus objetivos invernales a Iker Losada, mediapunta del Real Betis con escaso protagonismo esta temporada, según publica el medio. El Betis contemplaría una cesión para que recupere minutos, pero Almería y Girona compiten por él y el Málaga también ha irrumpido en la carrera. La preferencia del jugador por seguir en Primera complicaría la opción rojiblanca.",
+          "fuente": "El Diario de Deportes",
+          "enlace": "https://eldiariodeportes.es/2026/12/27/el-almeria-se-interesa-por-iker-losada-aunque-la-competencia-complica-su-llegada/",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ],
+      "clasificacion": [
+        {
+          "posicion": 1,
+          "equipo": "CD Castellón",
+          "puntos": 46,
+          "jugados": 19,
+          "ganados": 14,
+          "empatados": 4,
+          "perdidos": 1
+        },
+        {
+          "posicion": 2,
+          "equipo": "UD Almería",
+          "puntos": 39,
+          "jugados": 19,
+          "ganados": 12,
+          "empatados": 3,
+          "perdidos": 4
+        },
+        {
+          "posicion": 3,
+          "equipo": "Burgos CF",
+          "puntos": 33,
+          "jugados": 19,
+          "ganados": 10,
+          "empatados": 3,
+          "perdidos": 6
+        },
+        {
+          "posicion": 4,
+          "equipo": "SD Eibar",
+          "puntos": 32,
+          "jugados": 19,
+          "ganados": 9,
+          "empatados": 5,
+          "perdidos": 5
+        },
+        {
+          "posicion": 5,
+          "equipo": "RCD Mallorca",
+          "puntos": 32,
+          "jugados": 19,
+          "ganados": 8,
+          "empatados": 8,
+          "perdidos": 3
+        },
+        {
+          "posicion": 6,
+          "equipo": "Granada CF",
+          "puntos": 32,
+          "jugados": 19,
+          "ganados": 9,
+          "empatados": 5,
+          "perdidos": 5
+        },
+        {
+          "posicion": 7,
+          "equipo": "Girona FC",
+          "puntos": 31,
+          "jugados": 19,
+          "ganados": 9,
+          "empatados": 4,
+          "perdidos": 6
+        },
+        {
+          "posicion": 8,
+          "equipo": "Córdoba CF",
+          "puntos": 30,
+          "jugados": 19,
+          "ganados": 9,
+          "empatados": 3,
+          "perdidos": 7
+        },
+        {
+          "posicion": 9,
+          "equipo": "Real Valladolid",
+          "puntos": 28,
+          "jugados": 19,
+          "ganados": 8,
+          "empatados": 4,
+          "perdidos": 7
+        },
+        {
+          "posicion": 10,
+          "equipo": "Real Sporting de Gijón",
+          "puntos": 28,
+          "jugados": 19,
+          "ganados": 8,
+          "empatados": 4,
+          "perdidos": 7,
+          "destacado": true
+        },
+        {
+          "posicion": 11,
+          "equipo": "UD Las Palmas",
+          "puntos": 27,
+          "jugados": 19,
+          "ganados": 8,
+          "empatados": 3,
+          "perdidos": 8
+        },
+        {
+          "posicion": 12,
+          "equipo": "Real Oviedo",
+          "puntos": 26,
+          "jugados": 19,
+          "ganados": 7,
+          "empatados": 5,
+          "perdidos": 7
+        },
+        {
+          "posicion": 13,
+          "equipo": "CE Sabadell FC",
+          "puntos": 25,
+          "jugados": 19,
+          "ganados": 5,
+          "empatados": 10,
+          "perdidos": 4
+        },
+        {
+          "posicion": 14,
+          "equipo": "CD Tenerife",
+          "puntos": 24,
+          "jugados": 19,
+          "ganados": 5,
+          "empatados": 9,
+          "perdidos": 5
+        },
+        {
+          "posicion": 15,
+          "equipo": "CD Eldense",
+          "puntos": 24,
+          "jugados": 19,
+          "ganados": 7,
+          "empatados": 3,
+          "perdidos": 9
+        },
+        {
+          "posicion": 16,
+          "equipo": "FC Andorra",
+          "puntos": 23,
+          "jugados": 19,
+          "ganados": 7,
+          "empatados": 2,
+          "perdidos": 10
+        },
+        {
+          "posicion": 17,
+          "equipo": "CD Leganés",
+          "puntos": 20,
+          "jugados": 19,
+          "ganados": 5,
+          "empatados": 5,
+          "perdidos": 9
+        },
+        {
+          "posicion": 18,
+          "equipo": "Albacete Balompié",
+          "puntos": 19,
+          "jugados": 19,
+          "ganados": 5,
+          "empatados": 4,
+          "perdidos": 10
+        },
+        {
+          "posicion": 19,
+          "equipo": "Real Sociedad B",
+          "puntos": 17,
+          "jugados": 19,
+          "ganados": 4,
+          "empatados": 5,
+          "perdidos": 10
+        },
+        {
+          "posicion": 20,
+          "equipo": "RC Celta Fortuna",
+          "puntos": 16,
+          "jugados": 19,
+          "ganados": 3,
+          "empatados": 7,
+          "perdidos": 9
+        },
+        {
+          "posicion": 21,
+          "equipo": "Cádiz CF",
+          "puntos": 15,
+          "jugados": 19,
+          "ganados": 3,
+          "empatados": 6,
+          "perdidos": 10
+        },
+        {
+          "posicion": 22,
+          "equipo": "AD Ceuta FC",
+          "puntos": 7,
+          "jugados": 19,
+          "ganados": 1,
+          "empatados": 4,
+          "perdidos": 14
+        }
+      ]
+    },
+    "champions": {
+      "noticias": [
+        {
+          "titular": "Sin Champions hasta el 19 de enero",
+          "resumen": "La Champions League está en pausa invernal y no regresa hasta la jornada 7 de la fase liga, el 19 y 20 de enero, con partidos como el Real Madrid-LASK, el Inter-Liverpool y el Sporting CP-Barcelona. La jornada 8, que cierra la fase liga, se disputará el 27 de enero.",
+          "fuente": "FutbolHorarios",
+          "enlace": "https://futbolhorarios.com/articulos/futbol-hoy-uefa/",
+          "imagen": "https://futbolhorarios.com/img/articles/009-donde-ver-champions-2026-27-1.jpg",
+          "credito_imagen": "FutbolHorarios"
+        }
+      ],
+      "clasificacion": [
+        {
+          "posicion": 1,
+          "equipo": "Real Madrid CF",
+          "puntos": 18,
+          "jugados": 6,
+          "ganados": 6,
+          "empatados": 0,
+          "perdidos": 0
+        },
+        {
+          "posicion": 2,
+          "equipo": "FC Barcelona",
+          "puntos": 15,
+          "jugados": 6,
+          "ganados": 5,
+          "empatados": 0,
+          "perdidos": 1
+        },
+        {
+          "posicion": 3,
+          "equipo": "Paris Saint-Germain FC",
+          "puntos": 14,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 2,
+          "perdidos": 0
+        },
+        {
+          "posicion": 4,
+          "equipo": "Como 1907",
+          "puntos": 13,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 1,
+          "perdidos": 1
+        },
+        {
+          "posicion": 5,
+          "equipo": "Real Betis Balompié",
+          "puntos": 13,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 1,
+          "perdidos": 1
+        },
+        {
+          "posicion": 6,
+          "equipo": "Borussia Dortmund",
+          "puntos": 13,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 1,
+          "perdidos": 1
+        },
+        {
+          "posicion": 7,
+          "equipo": "Liverpool FC",
+          "puntos": 12,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 0,
+          "perdidos": 2
+        },
+        {
+          "posicion": 8,
+          "equipo": "Sporting Clube de Portugal",
+          "puntos": 11,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 2,
+          "perdidos": 1
+        },
+        {
+          "posicion": 9,
+          "equipo": "Arsenal FC",
+          "puntos": 11,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 2,
+          "perdidos": 1
+        },
+        {
+          "posicion": 10,
+          "equipo": "Aston Villa FC",
+          "puntos": 10,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 1,
+          "perdidos": 2
+        },
+        {
+          "posicion": 11,
+          "equipo": "Manchester City FC",
+          "puntos": 10,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 1,
+          "perdidos": 2
+        },
+        {
+          "posicion": 12,
+          "equipo": "Galatasaray SK",
+          "puntos": 10,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 1,
+          "perdidos": 2
+        },
+        {
+          "posicion": 13,
+          "equipo": "FC Internazionale Milano",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 14,
+          "equipo": "FC Porto",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 15,
+          "equipo": "Club Brugge KV",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 16,
+          "equipo": "Villarreal CF",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 17,
+          "equipo": "Fenerbahçe SK",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 3,
+          "perdidos": 1
+        },
+        {
+          "posicion": 18,
+          "equipo": "FC Bayern München",
+          "puntos": 8,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 2,
+          "perdidos": 2
+        },
+        {
+          "posicion": 19,
+          "equipo": "Club Atlético de Madrid",
+          "puntos": 8,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 2,
+          "perdidos": 2
+        },
+        {
+          "posicion": 20,
+          "equipo": "Manchester United FC",
+          "puntos": 8,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 2,
+          "perdidos": 2
+        },
+        {
+          "posicion": 21,
+          "equipo": "FK Shakhtar Donetsk",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 22,
+          "equipo": "LASK Linz",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 23,
+          "equipo": "VfB Stuttgart",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 24,
+          "equipo": "Viking FK",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 25,
+          "equipo": "SSC Napoli",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 26,
+          "equipo": "RB Leipzig",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 27,
+          "equipo": "Lille OSC",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 28,
+          "equipo": "FK Bodø/Glimt",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 29,
+          "equipo": "AS Roma",
+          "puntos": 6,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 3,
+          "perdidos": 2
+        },
+        {
+          "posicion": 30,
+          "equipo": "Racing Club de Lens",
+          "puntos": 6,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 0,
+          "perdidos": 4
+        },
+        {
+          "posicion": 31,
+          "equipo": "PSV",
+          "puntos": 5,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 2,
+          "perdidos": 3
+        },
+        {
+          "posicion": 32,
+          "equipo": "SK Slavia Praha",
+          "puntos": 4,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 1,
+          "perdidos": 4
+        },
+        {
+          "posicion": 33,
+          "equipo": "PAE AEK",
+          "puntos": 4,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 1,
+          "perdidos": 4
+        },
+        {
+          "posicion": 34,
+          "equipo": "Feyenoord Rotterdam",
+          "puntos": 3,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 0,
+          "perdidos": 5
+        },
+        {
+          "posicion": 35,
+          "equipo": "Sabah FK",
+          "puntos": 3,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 0,
+          "perdidos": 5
+        },
+        {
+          "posicion": 36,
+          "equipo": "ŠK Slovan Bratislava",
+          "puntos": 0,
+          "jugados": 6,
+          "ganados": 0,
+          "empatados": 0,
+          "perdidos": 6
+        }
+      ]
+    },
+    "copa": {
+      "noticias": [
+        {
+          "titular": "Entradas Sporting - Barça: 110 euros y una peña que se planta",
+          "resumen": "Según publicó Sport, la afición visitante pagará 110 euros por el octavo de final del 7 de enero en El Molinón, frente a los 30 euros del abonado rojiblanco. La peña azulgrana Nostra Ensenya anunció que no viajará a Gijón por ese precio, que considera un maltrato al aficionado.",
+          "fuente": "Barça Hoy",
+          "enlace": "https://barcahoy.com/entradas-sporting-barca-110-euros-aficion",
+          "imagen": "https://barcahoy.com/data/fotosno/entradas-sporting-barca-gabriel-jesus-copa.jpg",
+          "credito_imagen": "Barça Hoy"
+        },
+        {
+          "titular": "Copa del Rey: los octavos, del 5 al 7 de enero, solo uno en abierto",
+          "resumen": "Los octavos se juegan a partido único del 5 al 7 de enero, con diez equipos de Primera, tres de Segunda y tres de Primera Federación. Solo el Europa-Real Madrid del 6 de enero se emitirá en abierto por La 1 y TV3, mientras que los otros siete cruces irán por Movistar Plus+.",
+          "fuente": "FutbolHorarios",
+          "enlace": "https://futbolhorarios.com/articulos/copa-del-rey-octavos-espana-donde-ver/",
+          "imagen": "https://futbolhorarios.com/img/articles/copa-del-rey-guia-2026-27-1.jpg",
+          "credito_imagen": "FutbolHorarios"
+        }
+      ]
+    },
+    "politica": {
+      "noticias": [
+        {
+          "titular": "Vox enfría las prisas del PP por cerrar un acuerdo: “Dar una fecha es imposible”",
+          "resumen": "La negociación entre PP y Vox sigue sin calendario cerrado tras el pacto para controlar las Mesas del Congreso y el Senado. Según El País, Feijóo quiere la investidura el 11 y 12 de enero, mientras fuentes de Vox consideran prácticamente imposible cerrar el acuerdo antes de la primera quincena y aún no han decidido si entrarán en el Gobierno.",
+          "fuente": "El País",
+          "enlace": "https://elpais.com/espana/2026-12-27/vox-enfria-las-prisas-del-pp-por-cerrar-un-acuerdo-dar-una-fecha-es-imposible.html",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Feijóo pide a los grupos que no irán a consultas con el rey que reconsideren su postura",
+          "resumen": "Alberto Núñez Feijóo pidió a ERC, Junts, EH Bildu, Adelante Andalucía y BNG que acudan a la ronda de consultas de Felipe VI prevista para el 28 y 29 de diciembre. El líder del PP defendió que la discrepancia ideológica es compatible con el respeto institucional y calificó la ausencia anunciada de mala educación.",
+          "fuente": "El País",
+          "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-27/feijoo-pide-a-los-grupos-que-no-iran-a-consultas-con-el-rey-que-reconsideren-su-postura.html",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El PSOE aparca en Navidad el debate sobre la fecha de la sucesión de Sánchez",
+          "resumen": "Los dirigentes territoriales del PSOE acordaron enfriar hasta después de la investidura de Feijóo la discusión sobre cuándo celebrar el congreso que elegirá al sucesor de Pedro Sánchez. Según El País, la mayoría de líderes autonómicos que se han pronunciado prefieren esperar a las elecciones municipales y autonómicas del 23 de mayo, aunque la gestora de Francina Armengol considera viable hacerlo antes.",
+          "fuente": "El País",
+          "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-27/el-psoe-enfria-en-navidad-el-debate-sobre-la-fecha-de-la-sucesion-de-sanchez.html",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "ERC, EH Bildu y BNG constituyen un grupo conjunto en el Senado: Naciones por la Soberanía",
+          "resumen": "ERC, EH Bildu y BNG anunciaron un grupo conjunto en el Senado con 12 senadores, que será el tercero de la Cámara Alta. Las tres formaciones presentaron la alianza como un espacio estable de cooperación y advirtieron, en su comunicado, de riesgos de involución y recentralización ante un Gobierno del PP y Vox.",
+          "fuente": "Cadena SER",
+          "enlace": "https://cadenaser.com/nacional/2026/12/27/erc-eh-bildu-y-bng-constituyen-un-grupo-conjunto-en-el-senado-naciones-por-la-soberania-cadena-ser/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El PP pide más información sobre el presupuesto europeo antes de la cumbre de enero",
+          "resumen": "El PP reclamó al Gobierno en funciones más datos sobre las negociaciones del presupuesto europeo 2028-2034 antes del Consejo Europeo extraordinario del 21 y 22 de enero. Fuentes del equipo de Feijóo sostienen que el Ejecutivo saliente no facilita suficientes detalles y temen recortes para España en la PAC y los fondos de cohesión.",
+          "fuente": "Capital",
+          "enlace": "https://capital.es/actualidad/el-pp-pide-mas-informacion-sobre-el-presupuesto-europeo-antes-de-la-cumbre-de-enero/244676",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ]
+    },
+    "espana": {
+      "noticias": [
+        {
+          "titular": "Detectan una grieta de medio metro en el casco de un barco varado en Lanzarote con 1.500 litros de combustible",
+          "resumen": "Los equipos de emergencia localizaron este domingo una vía de agua de unos 50 centímetros en la embarcación encallada frente a Playa Honda, en San Bartolomé, a unos 200 metros de la costa. El reflotamiento se aplaza hasta el martes para sellar primero la grieta y achicar el agua, mientras se mantiene la prealerta por posible vertido aunque no se han detectado fugas.",
+          "fuente": "Nueva Radio",
+          "enlace": "https://www.nuevaradio.org/2026/12/27/detectan-una-grieta-de-medio-metro-en-el-casco-de-un-barco-varado-en-lanzarote-con-1-500-litros-de-combustible-se-retrasa-la-operacion-de-reflotamiento/",
+          "imagen": "https://www.nuevaradio.org/wp-content/uploads/2026/12/4f6a93b4f6cd51299a8639e719ba54b8.jpg",
+          "credito_imagen": "Europa Press"
+        },
+        {
+          "titular": "Un frente frío desploma las temperaturas en el norte, con nieve entre 1.100 y 1.400 metros y viento muy fuerte",
+          "resumen": "La AEMET prevé un descenso notable de las máximas en la Península y Baleares, especialmente en el interior de la mitad norte, con precipitaciones en el Cantábrico, el alto Ebro y el norte de Galicia. La cota de nieve se sitúa entre 1.100 y 1.400 metros, habrá heladas en ambas mesetas y rachas muy fuertes en el Ebro, el Ampurdán, el Pirineo y el norte de Baleares. Entre el lunes y el martes una posible dana podría dejar lluvias intensas en el Mediterráneo y el oeste de Andalucía.",
+          "fuente": "Ecoticias",
+          "enlace": "https://www.ecoticias.com/medio-ambiente/el-tiempo-hoy-domingo-27-diciembre-2026-aemet",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Granada vuelve a temblar de madrugada: un terremoto de magnitud 2,6 sobresalta a los vecinos",
+          "resumen": "Un seísmo de magnitud 2,6 con epicentro al sureste de Dílar y a tres kilómetros de profundidad se registró a las 2.00 horas de este domingo, según el Instituto Geográfico Nacional. Se sintió con intensidad III en Dílar, Ogíjares y La Zubia y en otros municipios del área metropolitana, sin daños personales ni materiales notificados. Es un nuevo episodio de la actividad sísmica que afecta a la provincia durante esta Navidad.",
+          "fuente": "La Voz del Sur",
+          "enlace": "https://www.lavozdelsur.es/ediciones/granada/granada-vuelve-a-temblar-de-madrugada-un-terremoto-de-magnitud-26-sobresalta-a-los-vecinos.html",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "¿Adiós a las esperas interminables y a las llamadas spam? Mañana acaba el plazo para cumplir la nueva ley",
+          "resumen": "Este lunes 28 de diciembre termina el año de adaptación a la Ley de Servicios de Atención a la Clientela para las grandes empresas y las prestadoras de servicios básicos. Deberán atender el 95% de las solicitudes personalizadas en menos de tres minutos de media, permitir hablar con una persona y resolver reclamaciones en un máximo general de 15 días hábiles. Las llamadas comerciales ya deben identificarse con numeración que empiece por 400.",
+          "fuente": "Demócrata",
+          "enlace": "https://www.democrata.es/economia/ley-atencion-cliente-llamadas-spam-plazo/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Los turistas italianos lideran el repunte de búsquedas para Nochevieja en España",
+          "resumen": "La demanda extranjera de alojamiento para el 31 de diciembre crece en los diez principales mercados emisores, encabezada por Italia con un 41% más de búsquedas, seguida de Alemania y Reino Unido, según datos de Booking. Las reservas hoteleras navideñas suben un 2,62% interanual con una tarifa media de 236 euros, mientras Aena programa 40.402 vuelos entre el 28 de diciembre y el 3 de enero.",
+          "fuente": "El Diario de Málaga",
+          "enlace": "https://eldiariodemalaga.es/economia/los-turistas-italianos-lideran-el-repunte-de-busquedas-para-nochevieja-en-espana/",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,982 @@
+{
+  "fecha": "2026-12-16",
+  "secciones": {
+    "sporting": {
+      "noticias": [
+        {
+          "titular": "Riestra ratifica a Larcamón: «Ascender, ascender y ascender»",
+          "resumen": "Pepe Riestra expresó este martes su «confianza plena» en Nicolás Larcamón pese a la mala racha y aseguró que el objetivo del ascenso sigue intacto, aunque el margen de error es ya prácticamente cero. El presidente ejecutivo, que cumplía un año en el cargo, abrió la puerta a refuerzos en el mercado de invierno y a incorporaciones en el cuerpo médico ante la plaga de lesiones. Consideró el partido del domingo contra el Leganés como «más que un partido».",
+          "fuente": "Cadena SER Asturias",
+          "enlace": "https://cadenaser.com/asturias/2026/12/15/riestra-rafitica-a-larcamon-e-insiste-en-el-objetivo-del-sporting-ascender-ascender-y-ascender-ser-gijon/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Larcamón, antes de Cádiz: Sarco y Nacho Martín disponibles y puerta abierta a la salida de Diego Sánchez",
+          "resumen": "En la previa del viaje a Cádiz para los dieciseisavos de Copa del jueves, Larcamón aclaró que lo de Alejo Sarco no fue lesión y que Nacho Martín solo tuvo fatiga, por lo que ambos pueden tener minutos; Gelabert y Antonio Casas también los tendrán en su proceso de reincorporación. Sobre Diego Sánchez dijo que le gustaría que siguiera, pero que no quiere jugadores sin ganas de estar si busca salir en enero. El técnico insistió en que su foco está en revertir la racha y en que el equipo merecería cinco o seis puntos más.",
+          "fuente": "Killer Asturias",
+          "enlace": "https://killerasturias.com/noticias/larcamon-su-futuro-mas-inmediato-y-mas-sobre-diego-sanchez",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El Ayuntamiento reclama 90.000 euros al Sporting por las obras de El Molinón",
+          "resumen": "El Ayuntamiento de Gijón estimó parcialmente el recurso del Sporting y le insta a abonar 90.000 euros por obras de mejora en El Molinón ejecutadas por el consistorio, correspondientes a las tres últimas anualidades tras prescribir los ejercicios 2020-2022. El contrato de arrendamiento obliga al club a colaborar con 30.000 euros anuales en mantenimiento, y el Sporting alegaba haber hecho otras inversiones en las instalaciones. Lo anunció este martes el portavoz municipal, Jesús Martínez Salvador.",
+          "fuente": "Cadena SER Asturias",
+          "enlace": "https://cadenaser.com/asturias/2026/12/15/el-ayuntamiento-reclama-90000-euros-al-sporting-por-obras-realizadas-en-el-molinon-ser-gijon/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Los reencuentros de Borja Jiménez con el Sporting en la Copa",
+          "resumen": "Borja Jiménez se reencontrará este jueves en Cádiz con el Sporting, siete meses después de salir del club pese a tener un año más de contrato; 14 futbolistas de la plantilla que dirigió siguen en el equipo, aunque Manu Rodríguez, uno de sus hombres de confianza, está lesionado. Jorge Sáenz, cuyo fichaje avaló Borja en su etapa final en Gijón y con quien ascendió en el Leganés, también se cruzará con él. Larcamón explicó este martes que nunca dialogó con su antecesor para no invadir su cierre de etapa.",
+          "fuente": "Killer Asturias",
+          "enlace": "https://killerasturias.com/noticias/los-otros-reencuentros-de-borja-jimenez",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ]
+    },
+    "primera": {
+      "noticias": [
+        {
+          "titular": "Paco López, nuevo entrenador del Málaga hasta 2028",
+          "resumen": "El Málaga anunció el martes la contratación de Paco López para lo que resta de temporada y la siguiente, hasta 2028. Sustituye a Juanfran Funes, destituido la semana anterior, y asume un equipo colista con 5 puntos, a ocho de la permanencia y todavía sin victorias. Debutará el domingo ante el Rayo Vallecano en Vallecas.",
+          "fuente": "El País",
+          "enlace": "https://elpais.com/deportes/futbol/2026-12-15/paco-lopez-nuevo-entrenador-del-malaga-hasta-2028.html",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Valores de mercado de LaLiga: Lamine Yamal, nuevo récord mundial con 250 millones",
+          "resumen": "Transfermarkt actualizó los valores de los 523 futbolistas de LaLiga y situó a Lamine Yamal en 250 millones de euros, tras subir 30, como el jugador más valioso del planeta. Jude Bellingham fue el más revalorizado de Primera, con un aumento de 40 millones hasta los 200, mientras Vinícius Júnior sufrió la mayor caída, de 20 millones, hasta quedarse en 110.",
+          "fuente": "Transfermarkt",
+          "enlace": "https://www.transfermarkt.mx/valores-de-mercado-laliga-lamine-nuevo-record-mundial-bellingham-abraza-los-200-m-euro-/view/news/492237",
+          "imagen": "https://img.a.transfermarkt.technology/foto/galerie/mvu-spotlight-laliga-1-1797002318-215552.png?lm=4711",
+          "credito_imagen": "©TM/IMAGO"
+        },
+        {
+          "titular": "Sin mención al penalti de Mbappé y respaldo al de Adeyemi en el programa del CTA",
+          "resumen": "El programa 14 de Tiempo de Revisión del CTA, publicado el martes, no analizó el discutido penalti de Jorge Herrando sobre Kylian Mbappé que abrió el Real Madrid 5-0 Osasuna. Sí respaldó la pena máxima señalada a Alfonso Herrero sobre Karim Adeyemi en el Málaga-Barcelona y consideró correcto el penalti por mano de Zaid Romero en el Real Sociedad-Getafe.",
+          "fuente": "AS",
+          "enlace": "https://as.com/futbol/primera/sin-mencion-al-penalti-de-mbappe-y-respaldo-al-de-adeyemi-f202612-n/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Borja Iglesias, el problema interminable en el Celta",
+          "resumen": "Borja Iglesias volvió a quedarse sin jugar con el Celta ante el Espanyol por molestias en el calentamiento y suma solo 86 minutos en la presente Liga. Claudio Giráldez espera recuperarlo para el domingo frente al Atlético de Madrid, aunque AS apunta que, si el problema persiste tras el parón navideño, el club podría verse obligado a fichar un delantero en enero.",
+          "fuente": "AS",
+          "enlace": "https://as.com/futbol/primera/borja-iglesias-el-problema-interminable-f202612-n/",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ],
+      "clasificacion": [
+        {
+          "posicion": 1,
+          "equipo": "FC Barcelona",
+          "puntos": 48,
+          "jugados": 17,
+          "ganados": 16,
+          "empatados": 0,
+          "perdidos": 1
+        },
+        {
+          "posicion": 2,
+          "equipo": "Real Madrid",
+          "puntos": 40,
+          "jugados": 17,
+          "ganados": 13,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 3,
+          "equipo": "Atlético de Madrid",
+          "puntos": 35,
+          "jugados": 17,
+          "ganados": 11,
+          "empatados": 2,
+          "perdidos": 4
+        },
+        {
+          "posicion": 4,
+          "equipo": "Real Betis",
+          "puntos": 31,
+          "jugados": 16,
+          "ganados": 9,
+          "empatados": 4,
+          "perdidos": 3
+        },
+        {
+          "posicion": 5,
+          "equipo": "Sevilla",
+          "puntos": 26,
+          "jugados": 16,
+          "ganados": 7,
+          "empatados": 5,
+          "perdidos": 4
+        },
+        {
+          "posicion": 6,
+          "equipo": "Real Sociedad",
+          "puntos": 25,
+          "jugados": 17,
+          "ganados": 8,
+          "empatados": 1,
+          "perdidos": 8
+        },
+        {
+          "posicion": 7,
+          "equipo": "Athletic Club",
+          "puntos": 24,
+          "jugados": 16,
+          "ganados": 6,
+          "empatados": 6,
+          "perdidos": 4
+        },
+        {
+          "posicion": 8,
+          "equipo": "Villarreal",
+          "puntos": 24,
+          "jugados": 16,
+          "ganados": 7,
+          "empatados": 3,
+          "perdidos": 6
+        },
+        {
+          "posicion": 9,
+          "equipo": "Alavés",
+          "puntos": 21,
+          "jugados": 16,
+          "ganados": 5,
+          "empatados": 6,
+          "perdidos": 5
+        },
+        {
+          "posicion": 10,
+          "equipo": "Racing de Santander",
+          "puntos": 21,
+          "jugados": 16,
+          "ganados": 6,
+          "empatados": 3,
+          "perdidos": 7
+        },
+        {
+          "posicion": 11,
+          "equipo": "Deportivo de la Coruña",
+          "puntos": 19,
+          "jugados": 16,
+          "ganados": 4,
+          "empatados": 7,
+          "perdidos": 5
+        },
+        {
+          "posicion": 12,
+          "equipo": "Osasuna",
+          "puntos": 19,
+          "jugados": 16,
+          "ganados": 5,
+          "empatados": 4,
+          "perdidos": 7
+        },
+        {
+          "posicion": 13,
+          "equipo": "Espanyol",
+          "puntos": 18,
+          "jugados": 16,
+          "ganados": 4,
+          "empatados": 6,
+          "perdidos": 6
+        },
+        {
+          "posicion": 14,
+          "equipo": "Rayo Vallecano",
+          "puntos": 18,
+          "jugados": 16,
+          "ganados": 5,
+          "empatados": 3,
+          "perdidos": 8
+        },
+        {
+          "posicion": 15,
+          "equipo": "Valencia",
+          "puntos": 17,
+          "jugados": 16,
+          "ganados": 4,
+          "empatados": 5,
+          "perdidos": 7
+        },
+        {
+          "posicion": 16,
+          "equipo": "Celta de Vigo",
+          "puntos": 14,
+          "jugados": 16,
+          "ganados": 2,
+          "empatados": 8,
+          "perdidos": 6
+        },
+        {
+          "posicion": 17,
+          "equipo": "Levante UD",
+          "puntos": 13,
+          "jugados": 16,
+          "ganados": 2,
+          "empatados": 7,
+          "perdidos": 7
+        },
+        {
+          "posicion": 18,
+          "equipo": "Getafe",
+          "puntos": 13,
+          "jugados": 16,
+          "ganados": 3,
+          "empatados": 4,
+          "perdidos": 9
+        },
+        {
+          "posicion": 19,
+          "equipo": "Elche",
+          "puntos": 12,
+          "jugados": 16,
+          "ganados": 2,
+          "empatados": 6,
+          "perdidos": 8
+        },
+        {
+          "posicion": 20,
+          "equipo": "Málaga",
+          "puntos": 5,
+          "jugados": 16,
+          "ganados": 0,
+          "empatados": 5,
+          "perdidos": 11
+        }
+      ]
+    },
+    "segunda": {
+      "noticias": [
+        {
+          "titular": "Movistar se asegura la Segunda División hasta 2032 por 175 millones",
+          "resumen": "Telefónica se adjudicó provisionalmente los derechos de LaLiga Hypermotion para cinco temporadas, de 2027/28 a 2031/32, por 175 millones de euros, un 40% más que el ciclo anterior (125 millones). El acuerdo incluye los 11 partidos de cada jornada y las eliminatorias de ascenso —2.340 encuentros en total— y estará disponible para clientes de Movistar y O2 y en su plataforma por internet sin necesidad de contratar su fibra. La adjudicación, anunciada el lunes por LaLiga, aún debe formalizarse en un plazo de 30 días hábiles y no afecta a la presente temporada.",
+          "fuente": "Negocios.com",
+          "enlace": "https://www.negocios.com/empresas/movistar-mueve-ficha-futbol-175-millones-euros-asegurarse-segunda-division-2032/20261215143623499888.html",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El Castellón firma el mejor arranque histórico de Segunda: 43 puntos en 18 jornadas",
+          "resumen": "El Castellón de Pablo Hernández se convirtió en el primer equipo que alcanza 43 puntos tras las 18 primeras jornadas de Segunda, superando los 42 del Betis 2010-11 y el Elche 2012-13, con 13 victorias, 4 empates y una sola derrota. Los albinegros lideran en solitario con cuatro puntos sobre el Almería y once sobre el Granada, al que reciben la próxima jornada. Desde el vestuario insisten en la prudencia pese al registro.",
+          "fuente": "Falso9",
+          "enlace": "https://www.falso9.es/2026/12/15/castellon-35/",
+          "imagen": "https://www.falso9.es/wp-content/uploads/2026/05/ID_castellon.jpg",
+          "credito_imagen": "Falso9"
+        },
+        {
+          "titular": "Aldasoro: «Necesitamos ser un equipo agresivo y ahogar al equipo rival»",
+          "resumen": "Aritz Aldasoro, novedad en el once del Oviedo en la victoria ante el Real Sociedad B que cortó la mala racha, defendió la presión alta que pide Raúl González y la necesidad de no precipitarse ante el Tenerife para encadenar dos triunfos antes de Navidad. El centrocampista cree que el equipo está creando su identidad y que en la segunda vuelta se verá más claro lo que pretende el técnico. Recordó que en Segunda «nada está decidido» y que los descendidos de Primera suelen empezar con dificultades.",
+          "fuente": "AS",
+          "enlace": "https://as.com/futbol/segunda/aldasoro-necesitamos-ser-un-equipo-agresivo-y-ahogar-al-equipo-rival-f202612-n/",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ],
+      "clasificacion": [
+        {
+          "posicion": 1,
+          "equipo": "CD Castellón",
+          "puntos": 43,
+          "jugados": 18,
+          "ganados": 13,
+          "empatados": 4,
+          "perdidos": 1
+        },
+        {
+          "posicion": 2,
+          "equipo": "UD Almería",
+          "puntos": 39,
+          "jugados": 18,
+          "ganados": 12,
+          "empatados": 3,
+          "perdidos": 3
+        },
+        {
+          "posicion": 3,
+          "equipo": "Granada CF",
+          "puntos": 32,
+          "jugados": 18,
+          "ganados": 9,
+          "empatados": 5,
+          "perdidos": 4
+        },
+        {
+          "posicion": 4,
+          "equipo": "Girona FC",
+          "puntos": 31,
+          "jugados": 18,
+          "ganados": 9,
+          "empatados": 4,
+          "perdidos": 5
+        },
+        {
+          "posicion": 5,
+          "equipo": "RCD Mallorca",
+          "puntos": 31,
+          "jugados": 18,
+          "ganados": 8,
+          "empatados": 7,
+          "perdidos": 3
+        },
+        {
+          "posicion": 6,
+          "equipo": "Burgos CF",
+          "puntos": 30,
+          "jugados": 18,
+          "ganados": 9,
+          "empatados": 3,
+          "perdidos": 6
+        },
+        {
+          "posicion": 7,
+          "equipo": "SD Eibar",
+          "puntos": 29,
+          "jugados": 18,
+          "ganados": 8,
+          "empatados": 5,
+          "perdidos": 5
+        },
+        {
+          "posicion": 8,
+          "equipo": "Córdoba CF",
+          "puntos": 29,
+          "jugados": 18,
+          "ganados": 9,
+          "empatados": 2,
+          "perdidos": 7
+        },
+        {
+          "posicion": 9,
+          "equipo": "UD Las Palmas",
+          "puntos": 27,
+          "jugados": 18,
+          "ganados": 8,
+          "empatados": 3,
+          "perdidos": 7
+        },
+        {
+          "posicion": 10,
+          "equipo": "Real Valladolid CF",
+          "puntos": 25,
+          "jugados": 18,
+          "ganados": 7,
+          "empatados": 4,
+          "perdidos": 7
+        },
+        {
+          "posicion": 11,
+          "equipo": "Real Oviedo",
+          "puntos": 25,
+          "jugados": 18,
+          "ganados": 7,
+          "empatados": 4,
+          "perdidos": 7
+        },
+        {
+          "posicion": 12,
+          "equipo": "Real Sporting de Gijón",
+          "puntos": 25,
+          "jugados": 18,
+          "ganados": 7,
+          "empatados": 4,
+          "perdidos": 7,
+          "destacado": true
+        },
+        {
+          "posicion": 13,
+          "equipo": "CD Tenerife",
+          "puntos": 23,
+          "jugados": 18,
+          "ganados": 5,
+          "empatados": 8,
+          "perdidos": 5
+        },
+        {
+          "posicion": 14,
+          "equipo": "CE Sabadell FC",
+          "puntos": 22,
+          "jugados": 18,
+          "ganados": 4,
+          "empatados": 10,
+          "perdidos": 4
+        },
+        {
+          "posicion": 15,
+          "equipo": "CD Eldense",
+          "puntos": 21,
+          "jugados": 18,
+          "ganados": 6,
+          "empatados": 3,
+          "perdidos": 9
+        },
+        {
+          "posicion": 16,
+          "equipo": "FC Andorra",
+          "puntos": 20,
+          "jugados": 18,
+          "ganados": 6,
+          "empatados": 2,
+          "perdidos": 10
+        },
+        {
+          "posicion": 17,
+          "equipo": "CD Leganés",
+          "puntos": 20,
+          "jugados": 18,
+          "ganados": 5,
+          "empatados": 5,
+          "perdidos": 8
+        },
+        {
+          "posicion": 18,
+          "equipo": "Albacete Balompié",
+          "puntos": 18,
+          "jugados": 18,
+          "ganados": 5,
+          "empatados": 3,
+          "perdidos": 10
+        },
+        {
+          "posicion": 19,
+          "equipo": "RC Celta Fortuna",
+          "puntos": 16,
+          "jugados": 18,
+          "ganados": 3,
+          "empatados": 7,
+          "perdidos": 8
+        },
+        {
+          "posicion": 20,
+          "equipo": "Real Sociedad B",
+          "puntos": 16,
+          "jugados": 18,
+          "ganados": 4,
+          "empatados": 4,
+          "perdidos": 10
+        },
+        {
+          "posicion": 21,
+          "equipo": "Cádiz CF",
+          "puntos": 15,
+          "jugados": 18,
+          "ganados": 3,
+          "empatados": 6,
+          "perdidos": 9
+        },
+        {
+          "posicion": 22,
+          "equipo": "AD Ceuta FC",
+          "puntos": 7,
+          "jugados": 18,
+          "ganados": 1,
+          "empatados": 4,
+          "perdidos": 13
+        }
+      ]
+    },
+    "champions": {
+      "noticias": [
+        {
+          "titular": "Barça y Madrid pelean por quedar en lo más alto de la Champions femenina",
+          "resumen": "El Barcelona, líder con 13 puntos y ya clasificado directo a cuartos, visita este miércoles al Bayern (3º, 11 puntos) con el objetivo de acabar primero o segundo: le basta un empate y está empatado a puntos con el OL Lyonnes, al que supera por un gol en la diferencia general. El Real Madrid, sexto con 9 puntos, visita a la Roma y necesita ganar y que fallen Bayern o Chelsea para entrar en el top 4. Abajo, ocho equipos se juegan los últimos puestos de play-off y el Austria Wien es el único ya eliminado.",
+          "fuente": "VAVEL España",
+          "enlace": "https://www.vavel.com/es/futbol/2026/12/15/futbol-femenino/1283923-barca-y-madrid-pelean-por-quedar-en-lo-mas-alto-de-la-uwcl.html",
+          "imagen": "https://img.vavel.com/b/046425fe-3f0e-4fe5-9ef9-c67c6cd539b4-1797338763309-ljx1c6.jpg",
+          "credito_imagen": "X @FCBfemeni, vía VAVEL"
+        },
+        {
+          "titular": "Kerolin se apunta a Múnich con el Barça",
+          "resumen": "Kerolin Nicoli recibió el alta médica el martes, tras lesionarse el sóleo de la pierna derecha a principios de noviembre, y viajó con el Barcelona a Múnich para cerrar la fase liga ante el Bayern. Las azulgranas llegan líderes con 13 puntos (cuatro victorias y un empate) y con el pase directo a cuartos asegurado, mientras que el Bayern aún se juega evitar el play-off. Siguen de baja Vicky López y Laia Aleixandri.",
+          "fuente": "AS",
+          "enlace": "https://as.com/futbol/kerolin-se-apunta-a-munich-f202612-n/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Quesada lamenta el poco descanso del Madrid antes de visitar a la Roma",
+          "resumen": "Pau Quesada lamentó el poco descanso del Real Madrid antes de visitar a la Roma en la última jornada de la fase liga, tras jugar el sábado a las 20:30 ante el Alavés y llegar de madrugada. El técnico aseguró que el objetivo es ganar y pelear el top 4 sin obsesionarse con los goles, ante un campeón de Italia que también se juega mucho.",
+          "fuente": "AS",
+          "enlace": "https://as.com/futbol/quesada-nos-hubiera-gustado-jugar-antes-el-sabado-y-no-haber-llegado-a-las-4-de-la-manana-f202612-n/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Así llega la última jornada de la Champions femenina: clasificados y eliminados",
+          "resumen": "ESPN repasa el panorama antes de la jornada final simultánea de este miércoles: Barcelona y Olympique de Lyon ya están en cuartos, y Arsenal, Bayern, Chelsea, Juventus, Manchester City y Real Madrid tienen asegurada al menos la eliminatoria previa, con el Austria Viena como único eliminado. Quedan dos plazas directas a cuartos, por las que Bayern y Chelsea parten mejor colocados, y varias plazas de play-off en juego.",
+          "fuente": "ESPN",
+          "enlace": "https://www.espn.cl/futbol/champions-league/nota/_/id/17643065/uefa-womens-champions-league-ultima-jornada-posibilidades-clasificados",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ],
+      "clasificacion": [
+        {
+          "posicion": 1,
+          "equipo": "Real Madrid",
+          "puntos": 18,
+          "jugados": 6,
+          "ganados": 6,
+          "empatados": 0,
+          "perdidos": 0
+        },
+        {
+          "posicion": 2,
+          "equipo": "FC Barcelona",
+          "puntos": 15,
+          "jugados": 6,
+          "ganados": 5,
+          "empatados": 0,
+          "perdidos": 1
+        },
+        {
+          "posicion": 3,
+          "equipo": "Paris Saint-Germain",
+          "puntos": 14,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 2,
+          "perdidos": 0
+        },
+        {
+          "posicion": 4,
+          "equipo": "Como 1907",
+          "puntos": 13,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 1,
+          "perdidos": 1
+        },
+        {
+          "posicion": 5,
+          "equipo": "Real Betis",
+          "puntos": 13,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 1,
+          "perdidos": 1
+        },
+        {
+          "posicion": 6,
+          "equipo": "Borussia Dortmund",
+          "puntos": 13,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 1,
+          "perdidos": 1
+        },
+        {
+          "posicion": 7,
+          "equipo": "Liverpool",
+          "puntos": 12,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 0,
+          "perdidos": 2
+        },
+        {
+          "posicion": 8,
+          "equipo": "Sporting CP",
+          "puntos": 11,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 2,
+          "perdidos": 1
+        },
+        {
+          "posicion": 9,
+          "equipo": "Arsenal",
+          "puntos": 11,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 2,
+          "perdidos": 1
+        },
+        {
+          "posicion": 10,
+          "equipo": "Aston Villa",
+          "puntos": 10,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 1,
+          "perdidos": 2
+        },
+        {
+          "posicion": 11,
+          "equipo": "Manchester City",
+          "puntos": 10,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 1,
+          "perdidos": 2
+        },
+        {
+          "posicion": 12,
+          "equipo": "Galatasaray",
+          "puntos": 10,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 1,
+          "perdidos": 2
+        },
+        {
+          "posicion": 13,
+          "equipo": "Inter de Milán",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 14,
+          "equipo": "FC Porto",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 15,
+          "equipo": "Club Brugge",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 16,
+          "equipo": "Villarreal",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 17,
+          "equipo": "Fenerbahçe",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 3,
+          "perdidos": 1
+        },
+        {
+          "posicion": 18,
+          "equipo": "Bayern de Múnich",
+          "puntos": 8,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 2,
+          "perdidos": 2
+        },
+        {
+          "posicion": 19,
+          "equipo": "Atlético de Madrid",
+          "puntos": 8,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 2,
+          "perdidos": 2
+        },
+        {
+          "posicion": 20,
+          "equipo": "Manchester United",
+          "puntos": 8,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 2,
+          "perdidos": 2
+        },
+        {
+          "posicion": 21,
+          "equipo": "Shakhtar Donetsk",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 22,
+          "equipo": "LASK Linz",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 23,
+          "equipo": "VfB Stuttgart",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 24,
+          "equipo": "Viking FK",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 25,
+          "equipo": "SSC Napoli",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 26,
+          "equipo": "RB Leipzig",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 27,
+          "equipo": "Lille OSC",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 28,
+          "equipo": "FK Bodø/Glimt",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 29,
+          "equipo": "AS Roma",
+          "puntos": 6,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 3,
+          "perdidos": 2
+        },
+        {
+          "posicion": 30,
+          "equipo": "Racing Club de Lens",
+          "puntos": 6,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 0,
+          "perdidos": 4
+        },
+        {
+          "posicion": 31,
+          "equipo": "PSV",
+          "puntos": 5,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 2,
+          "perdidos": 3
+        },
+        {
+          "posicion": 32,
+          "equipo": "SK Slavia Praha",
+          "puntos": 4,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 1,
+          "perdidos": 4
+        },
+        {
+          "posicion": 33,
+          "equipo": "AEK Atenas",
+          "puntos": 4,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 1,
+          "perdidos": 4
+        },
+        {
+          "posicion": 34,
+          "equipo": "Feyenoord",
+          "puntos": 3,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 0,
+          "perdidos": 5
+        },
+        {
+          "posicion": 35,
+          "equipo": "Sabah FK",
+          "puntos": 3,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 0,
+          "perdidos": 5
+        },
+        {
+          "posicion": 36,
+          "equipo": "ŠK Slovan Bratislava",
+          "puntos": 0,
+          "jugados": 6,
+          "ganados": 0,
+          "empatados": 0,
+          "perdidos": 6
+        }
+      ]
+    },
+    "copa": {
+      "noticias": [
+        {
+          "titular": "Real Zaragoza 0-3 FC Barcelona: tres cabezazos meten al Barça en octavos",
+          "resumen": "El Barcelona se clasificó para octavos al ganar 0-3 al Real Zaragoza con tres goles de cabeza en la primera parte: Gabriel Jesús marcó en los minutos 7 y 42 y Karim Adeyemi en el 12. João Cancelo asistió en los tres tantos, aunque fue expulsado con roja directa en el minuto 66. Antes del partido, el autocar azulgrana fue apedreado y sufrió la rotura de una luna.",
+          "fuente": "Cadena SER",
+          "enlace": "https://cadenaser.com/nacional/2026/12/15/real-zaragoza-0-3-fc-barcelona-resumen-resultado-y-goles-del-partido-de-dieciseisavos-de-final-de-la-copa-del-rey-cadena-ser/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El Antequera pone colorado al Villarreal eliminándole de la Copa",
+          "resumen": "El Antequera eliminó al Villarreal tras empatar 1-1 y ganar 4-2 en los penaltis. Gerard Moreno adelantó a los castellonenses en el minuto 20, Ilias Akhomach falló un penalti en el 58 y Adrià Gené igualó en el 61 con un disparo a la escuadra; en la tanda fallaron Pape Gueye y Alberto Moleiro.",
+          "fuente": "Flashscore.es",
+          "enlace": "https://www.flashscore.es/noticias/futbol-copa-del-rey-el-antequera-pone-colorado-al-submarino-eliminandole-de-la-copa-1-4-2-1/6LJGNzjt/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El Europa, en estado de Gràcia; el Málaga, en desgracia",
+          "resumen": "El CE Europa venció 1-0 al Málaga y regresó a unos octavos de final de Copa 59 años después, tras haber eliminado también al Rayo Vallecano en la ronda anterior. Khalid Noureddine decidió el partido en el minuto 81 con un cabezazo a la salida de un córner, su sexto gol en la competición según AS.",
+          "fuente": "AS",
+          "enlace": "https://as.com/futbol/el-europa-en-estado-de-gracia-el-malaga-en-desgracia-f202612-n/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Zamora 0-3 Betis: Fidalgo y Ruibal aclaran los octavos",
+          "resumen": "El Real Betis ganó 0-3 en el Ruta de la Plata y avanzó a octavos sin dar opción a la sorpresa. Álvaro Fidalgo abrió el marcador en el minuto 33, Aitor Ruibal amplió la ventaja en el 69 aprovechando un rechace e Iker Losada cerró la eliminatoria en el 86.",
+          "fuente": "Estadio Deportivo",
+          "enlace": "https://www.estadiodeportivo.com/futbol/copa-del-rey/zamora-0-3-betis-fidalgo-y-ruibal-disipan-la-niebla-zamorana-para-aclarar-los-octavos-20261215-552450.html",
+          "imagen": "https://images.estadiodeportivo.com/imagenes/editorial/545f8411dfa19b9f42aa2bde09a24784ebfdefdefcf66b71135d9c9b7bbd8a5d_1280x854.jpeg",
+          "credito_imagen": "IMAGO / Estadio Deportivo"
+        },
+        {
+          "titular": "Cartagena 1-1 Sevilla (0-2 en penaltis): Fran González salva el fracaso copero sevillista",
+          "resumen": "El Sevilla necesitó los penaltis para eliminar al Cartagena después de empatar 1-1 tras la prórroga. Manu Bueno adelantó a los nervionenses en el minuto 41 e Ibán Ribeiro igualó en el 85; en la tanda, el Cartagena falló sus cuatro lanzamientos y el Sevilla se impuso por 0-2 con aciertos de Kochorashvili y Stassin.",
+          "fuente": "Estadio Deportivo",
+          "enlace": "https://www.estadiodeportivo.com/futbol/copa-del-rey/cartagena-1-0-1-2-sevilla-fran-gonzalez-y-los-penaltis-salvan-el-fracaso-copero-sevillista-20261215-552457.html",
+          "imagen": "https://images.estadiodeportivo.com/imagenes/editorial/b72b385cd6822bd549bd487ff89f255989f7bf678fdedebd5e96a5b1df8a84f6_1280x720.jpeg",
+          "credito_imagen": "SFC / Estadio Deportivo"
+        }
+      ]
+    },
+    "politica": {
+      "noticias": [
+        {
+          "titular": "La Audiencia Nacional condena a 12 años de cárcel al exministro Jorge Fernández Díaz por el caso Kitchen",
+          "resumen": "La Audiencia Nacional condenó a Jorge Fernández Díaz y a su ex número dos en Interior, Francisco Martínez, a 12 años y tres meses de prisión por descubrimiento y revelación de secretos, encubrimiento y malversación. El tribunal considera probado que desde 2013 se desplegó una operación ilegal, financiada con fondos reservados, para obtener o sustraer pruebas que Luis Bárcenas pudiera guardar sobre dirigentes del PP. También fueron condenados Eugenio Pino, José Manuel Villarejo y Andrés Gómez Gordo a 11 años y 11 meses, y Sergio Ríos a nueve años y tres meses; la sentencia no es firme y las defensas anunciaron recurso.",
+          "fuente": "El País",
+          "enlace": "https://elpais.com/espana/2026-12-15/la-audiencia-nacional-condena-a-12-anos-de-carcel-al-exministro-fernandez-diaz-por-kitchen.html",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Intrahistoria de las dos horas en Moncloa: cordialidad solo en las formas",
+          "resumen": "Pedro Sánchez y Alberto Núñez Feijóo acordaron crear un equipo conjunto para coordinar el traspaso de poderes, integrado por Félix Bolaños y Diego Rubio por el Gobierno en funciones, y por Alma Ezcurra y Marta Varela por el PP, con un puesto ofrecido también a Vox. Feijóo pidió información sobre el Consejo Europeo, Gibraltar, Marruecos, los Presupuestos y los próximos Consejos de Ministros, incluido el posible indulto al exfiscal general Álvaro García Ortiz. Según fuentes socialistas citadas por Artículo 14, la cordialidad pública no eliminó la distancia política entre ambos.",
+          "fuente": "Artículo 14",
+          "enlace": "https://www.articulo14.es/politica/intrahistoria-de-las-dos-horas-de-sanchez-y-feijoo-en-moncloa-cordialidad-solo-en-las-formas-20261215.html",
+          "imagen": "https://sta.articulo14.es/main-files/uploads/2026/12/feijoo-sanchez-14-12-2.jpg",
+          "credito_imagen": "Jorge Herrera / Artículo 14"
+        },
+        {
+          "titular": "El PP de Ayuso celebra su cena de Navidad con Feijóo a un paso de La Moncloa: «Aplicamos la prioridad humana»",
+          "resumen": "Isabel Díaz Ayuso defendió en la cena de Navidad del PP madrileño una «prioridad humana» para los inmigrantes que, en sus palabras, trabajan, pelean y aman España, frente a la «prioridad nacional» que reclama Vox en plena negociación para la investidura de Feijóo. El acto comenzó con cinco residentes en Madrid procedentes de Bolivia, Venezuela, Colombia, Rumanía y República Dominicana entregando pascueros a Ayuso, Feijóo y José Luis Martínez-Almeida. Feijóo agradeció a Ayuso su implicación en la campaña electoral y afirmó que sin ella la victoria no habría sido posible.",
+          "fuente": "El País",
+          "enlace": "https://elpais.com/espana/2026-12-15/el-pp-de-ayuso-celebra-su-cena-de-navidad-con-feijoo-a-un-paso-de-la-moncloa-aplicamos-la-prioridad-humana.html",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Vox pide al Supremo anular los resultados del 29N en Melilla y repetir las elecciones",
+          "resumen": "Vox presentó un recurso contencioso-electoral ante el Tribunal Supremo para pedir la nulidad de los resultados de las elecciones generales del 29 de noviembre en Melilla, donde el PSOE ganó por primera vez desde 1993. La formación de Santiago Abascal alega, según recoge Cadena SER, una participación supuestamente irregular de personas no residentes y un aumento «desproporcionado» del voto socialista, y solicita que se comprueben los datos censales y su impacto en el resultado. El recurso llegó después de que la Junta Electoral Central rechazara las reclamaciones de PP y Vox sobre el voto exterior.",
+          "fuente": "Cadena SER",
+          "enlace": "https://cadenaser.com/nacional/2026/12/15/vox-pide-elevar-al-supremo-los-resultados-del-29n-en-melilla-solicita-su-nulidad-y-la-repeticion-electoral-cadena-ser/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El Constitucional suspende la ley madrileña del concebido no nacido",
+          "resumen": "El Pleno del Tribunal Constitucional admitió a trámite el recurso del Gobierno contra la Ley 5/2026 de la Comunidad de Madrid, que reconoce al concebido en la aplicación de medidas de apoyo a la familia, y acordó suspender su vigencia y aplicación. La suspensión rige desde el 26 de noviembre de 2026 para las partes del proceso y desde su publicación en el BOE para terceros. El Gobierno sostiene que la consideración jurídica del nasciturus forma parte de la competencia exclusiva estatal en legislación civil, cuestión que el Constitucional todavía debe resolver sobre el fondo.",
+          "fuente": "Diario Día",
+          "enlace": "https://diariodia.es/2026/12/15/el-tc-admite-a-tramite-el-recurso-del-gobierno-y-suspende-la-ley-del-concebido-no-nacido-de-la-comunidad-de-madrid/",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ]
+    },
+    "espana": {
+      "noticias": [
+        {
+          "titular": "Las pensiones subirán un 3,5% en 2027",
+          "resumen": "El Consejo de Ministros aprobó una subida general del 3,5% para las pensiones contributivas en 2027, mientras que las mínimas, las no contributivas y el ingreso mínimo vital aumentarán entre el 8,8% y el 14,2%, según la modalidad. La pensión media de jubilación pasará de 1.581 a unos 1.636 euros mensuales, unos 774 euros adicionales al año incluyendo las pagas extraordinarias. La medida beneficiará a más de diez millones de personas.",
+          "fuente": "Cadena SER",
+          "enlace": "https://cadenaser.com/nacional/2026/12/15/el-consejo-de-ministros-aprueba-hoy-la-subida-de-las-pensiones-del-35-para-2027-cuanto-subira-la-de-jubilacion-cadena-ser/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Adif reabrirá la línea Madrid-Sevilla de alta velocidad el jueves 17 de diciembre",
+          "resumen": "Adif anunció que la circulación comercial entre Madrid y Sevilla se restablecerá el jueves 17 de diciembre, tras completar las pruebas de seguridad posteriores al cierre provocado por el choque del 28 de octubre en Urda (Toledo) entre un AVE de Renfe y una unidad de Iryo. La recuperación será escalonada: comenzará con alrededor del 60% de las circulaciones habituales y alcanzará el 100% en un plazo aproximado de dos meses.",
+          "fuente": "El País",
+          "enlace": "https://elpais.com/economia/2026-12-15/adif-reabrira-la-linea-madrid-sevilla-de-alta-velocidad-el-jueves-17-de-diciembre.html",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El féretro de Maragall descansa en la Generalitat, que abre este miércoles la capilla ardiente",
+          "resumen": "Los actos de despedida de Pasqual Maragall comenzaron en el Parlament, donde su féretro fue cubierto con una senyera bordada con el número 127, su lugar en la lista histórica de presidentes de la Generalitat, antes de ser trasladado al Palau de la Generalitat. En la plaza de Sant Jaume lo recibieron el presidente Salvador Illa, el alcalde Jaume Collboni, seis expresidentes catalanes y cinco exalcaldes de Barcelona. La capilla ardiente abrirá al público el miércoles de 9.00 a 21.00, y el acto institucional de despedida se celebrará el jueves.",
+          "fuente": "Diario Día",
+          "enlace": "https://diariodia.es/2026/12/15/el-feretro-de-maragall-descansa-en-la-generalitat-que-abre-este-miercoles-la-capilla-ardiente/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Los docentes de Madrid siguen firmes tras más de 60 días de huelga educativa",
+          "resumen": "Miles de docentes marcharon por el centro de Madrid —2.500 personas según la Delegación del Gobierno— en la primera manifestación tras cumplirse dos meses de huelga, ya la más larga de la educación pública madrileña. El comité reclama reducir las horas lectivas y las ratios, contratar más especialistas en diversidad, subir el sueldo 600 euros mensuales, aliviar la burocracia y renovar los edificios. La Consejería de Educación cifra el seguimiento en menos del 3% de los cerca de 65.000 profesores convocados.",
+          "fuente": "El País",
+          "enlace": "https://elpais.com/educacion/2026-12-15/los-docentes-de-madrid-siguen-firmes-tras-mas-de-60-dias-de-huelga-educativa-la-comunidad-no-nos-escucha.html",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "«La bola negra» iguala el récord histórico con 20 nominaciones a los premios Goya",
+          "resumen": "La bola negra, de Javier Calvo y Javier Ambrossi, obtuvo 20 nominaciones a la 41.ª edición de los Premios Goya e igualó el récord histórico de El buen patrón. Le siguen El ser querido, de Rodrigo Sorogoyen, con 14 candidaturas; Amarga Navidad, de Pedro Almodóvar, con nueve; Cinco minutos más, con siete, y Sacamantecas, con seis. La gala se celebrará el 6 de febrero en Pamplona.",
+          "fuente": "El País",
+          "enlace": "https://elpais.com/cultura/premios-goya/2026-12-15/las-nominaciones-a-los-41-premios-goya.html",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ]
+    }
+  }
+}
