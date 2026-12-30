@@ -1,0 +1,982 @@
+{
+  "fecha": "2026-12-29",
+  "secciones": {
+    "sporting": {
+      "noticias": [
+        {
+          "titular": "2026 se cierra con más sonrisas en Mareo",
+          "resumen": "El Sporting regresó este lunes por la tarde a Mareo tras las vacaciones navideñas, con una semana intensa y sin descansos —incluido entrenamiento el 1 de enero— para preparar la visita al Mallorca del domingo a las 21:00. Alejo Sarco y Álex Corredera apuntan a reincorporarse al grupo y Manu Rodríguez, operado hace más de dos meses, podría volver durante la semana, mientras Konrad de la Fuente sigue recuperándose.",
+          "fuente": "Killer Asturias",
+          "enlace": "https://killerasturias.com/noticias/2026-se-cierra-con-mas-sonrisas-en-mareo",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Cuenca afronta con ilusión la visita del Barça a El Molinón y Rosas pide centrarse en competir: \"Ni relación ni hostias\"",
+          "resumen": "Andrés Cuenca, central cedido por el Como y formado en el Barcelona, cuenta que sus antiguos compañeros ya le han escrito de cara a los octavos de Copa del 7 de enero en El Molinón. El capitán Guille Rosas rebaja el romanticismo y pide competir «contra el Barça y contra quien sea», recordando que antes el equipo empieza el año en Liga en Mallorca el 3 de enero.",
+          "fuente": "La Rula Digital",
+          "enlace": "https://laruladigital.es/deportes/sporting-cuenca-rosas-reacciones-copa-barcelona-molinon-7-enero/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El empujón de Pablo Vázquez: Un futuro incierto, méritos y el mercado",
+          "resumen": "Pablo Vázquez termina contrato en 2027 y, al entrar el nuevo año, podrá negociar libremente con otros equipos, sin que por ahora haya conversaciones con el Sporting sobre su futuro. El central ha recuperado protagonismo y cerró el año con tres porterías a cero seguidas en liga y un gol ante el Leganés, aunque su continuidad sigue en el aire.",
+          "fuente": "Killer Asturias",
+          "enlace": "https://killerasturias.com/noticias/el-empujon-de-pablo-vazquez-un-futuro-incierto-meritos-y-el-mercado",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "La gran cuesta de enero para el Sporting",
+          "resumen": "El Sporting afronta un enero durísimo con seis encuentros: cuatro rivales de Segunda que le superan en la tabla (Mallorca, Córdoba, Burgos y Castellón), la visita a Las Palmas y la eliminatoria de Copa ante el Barcelona. El equipo solo ha ganado a uno de los equipos que le aventajan esta temporada, por lo que el mes servirá de reválida para sus aspiraciones.",
+          "fuente": "Killer Asturias",
+          "enlace": "https://killerasturias.com/noticias/la-gran-cuesta-de-enero-para-el-sporting",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ]
+    },
+    "primera": {
+      "noticias": [
+        {
+          "titular": "Lamine se corona en Dubái",
+          "resumen": "Lamine Yamal fue el gran protagonista azulgrana en los Globe Soccer Awards de Dubái, donde recibió los premios a mejor jugador de LaLiga de la temporada pasada y MVP, mientras Hansi Flick fue elegido mejor entrenador liguero, Joan García se llevó la mejor parada y Pau Cubarsí el galardón a jugador emergente. El PSG dominó buena parte de los premios internacionales y Kylian Mbappé fue reconocido como mejor delantero. Lamine, que seguía en Dubái su plan de recuperación, apunta a reaparecer en el derbi ante el Espanyol del 2 de enero.",
+          "fuente": "AS",
+          "enlace": "https://as.com/futbol/lamine-se-corona-en-dubai-f202612-n/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "¡Fichado! El Villarreal ficha a una de las revelaciones de la Eredivisie para olvidar a Ilias Akhomach",
+          "resumen": "El Villarreal alcanzó un acuerdo con el SC Cambuur por Ilyes Hamache, extremo franco-argelino de 23 años que firma hasta junio de 2032. Hamache, autor de 7 goles y 4 asistencias en 16 partidos esta temporada según Superdeporte, estaba previsto que se ejercitara ya el lunes en la sesión a puerta abierta del Mini Estadi. Su llegada se produce en paralelo a la salida de Ilias Akhomach hacia el Valencia.",
+          "fuente": "Superdeporte",
+          "enlace": "https://www.superdeporte.es/villarreal-cf/2026/12/28/villarreal-fichaje-revelaciones-eredivisie-137886022.html",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El Valencia cierra el fichaje de Ilias Akhomach y traslada oferta a la Roma por Dovbyk",
+          "resumen": "Según la Cadena SER, el Valencia cerró su primer refuerzo invernal con Ilias Akhomach, procedente del Villarreal, por 3,5 millones de euros, reservándose el club amarillo un 20% de una futura plusvalía y bonus por objetivos. El extremo se compromete por lo que resta de temporada y tres años más. El Valencia también trasladó a la Roma una oferta por Artem Dovbyk, aunque esa operación no estaba cerrada.",
+          "fuente": "Cadena SER",
+          "enlace": "https://cadenaser.com/comunitat-valenciana/2026/12/28/el-valencia-cierra-el-fichaje-de-ilias-akhomach-y-traslada-oferta-a-la-roma-por-dovbyk-radio-valencia/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El Everton da un paso al frente por Roberto",
+          "resumen": "Según AS, citando a The Times, el Everton habría realizado un primer acercamiento por Roberto Fernández y estaría dispuesto a pagar los 35 millones de euros de su cláusula para clubes extranjeros. La cláusula subirá a 40 millones en la segunda quincena del mercado invernal, por lo que la decisión tendría que ser rápida. De momento no consta que se haya ejecutado la cláusula ni que el delantero del Espanyol haya aceptado salir.",
+          "fuente": "AS",
+          "enlace": "https://as.com/futbol/primera/el-everton-da-un-paso-al-frente-por-roberto-f202612-n/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El Racing cierra la cesión de Thiago Pitarch, centrocampista del Real Madrid, hasta final de temporada",
+          "resumen": "La Cadena SER dio por cerrada la cesión de Thiago Pitarch del Real Madrid al Racing de Santander hasta final de temporada, tras obtener el visto bueno de José Mourinho. El Racing llevaba semanas trabajando en la operación y ya había intentado incorporar al centrocampista en verano, cuando una lesión lo impidió. Su llegada se había retrasado respecto a la intención inicial de que se sumara a los entrenamientos del lunes.",
+          "fuente": "Cadena SER",
+          "enlace": "https://cadenaser.com/cantabria/2026/12/28/el-racing-cierra-la-cesion-de-thiago-pitarch-centrocampista-del-real-madrid-hasta-final-de-temporada-radio-santander/",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ],
+      "clasificacion": [
+        {
+          "posicion": 1,
+          "equipo": "FC Barcelona",
+          "puntos": 51,
+          "jugados": 18,
+          "ganados": 17,
+          "empatados": 0,
+          "perdidos": 1
+        },
+        {
+          "posicion": 2,
+          "equipo": "Real Madrid CF",
+          "puntos": 43,
+          "jugados": 18,
+          "ganados": 14,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 3,
+          "equipo": "Club Atlético de Madrid",
+          "puntos": 38,
+          "jugados": 18,
+          "ganados": 12,
+          "empatados": 2,
+          "perdidos": 4
+        },
+        {
+          "posicion": 4,
+          "equipo": "Real Betis Balompié",
+          "puntos": 31,
+          "jugados": 17,
+          "ganados": 9,
+          "empatados": 4,
+          "perdidos": 4
+        },
+        {
+          "posicion": 5,
+          "equipo": "Sevilla FC",
+          "puntos": 29,
+          "jugados": 17,
+          "ganados": 8,
+          "empatados": 5,
+          "perdidos": 4
+        },
+        {
+          "posicion": 6,
+          "equipo": "Athletic Club",
+          "puntos": 27,
+          "jugados": 17,
+          "ganados": 7,
+          "empatados": 6,
+          "perdidos": 4
+        },
+        {
+          "posicion": 7,
+          "equipo": "Villarreal CF",
+          "puntos": 27,
+          "jugados": 17,
+          "ganados": 8,
+          "empatados": 3,
+          "perdidos": 6
+        },
+        {
+          "posicion": 8,
+          "equipo": "Real Sociedad de Fútbol",
+          "puntos": 25,
+          "jugados": 18,
+          "ganados": 8,
+          "empatados": 1,
+          "perdidos": 9
+        },
+        {
+          "posicion": 9,
+          "equipo": "Deportivo Alavés",
+          "puntos": 24,
+          "jugados": 17,
+          "ganados": 6,
+          "empatados": 6,
+          "perdidos": 5
+        },
+        {
+          "posicion": 10,
+          "equipo": "RCD Espanyol de Barcelona",
+          "puntos": 21,
+          "jugados": 17,
+          "ganados": 5,
+          "empatados": 6,
+          "perdidos": 6
+        },
+        {
+          "posicion": 11,
+          "equipo": "Rayo Vallecano de Madrid",
+          "puntos": 21,
+          "jugados": 17,
+          "ganados": 6,
+          "empatados": 3,
+          "perdidos": 8
+        },
+        {
+          "posicion": 12,
+          "equipo": "Real Racing Club de Santander",
+          "puntos": 21,
+          "jugados": 17,
+          "ganados": 6,
+          "empatados": 3,
+          "perdidos": 8
+        },
+        {
+          "posicion": 13,
+          "equipo": "RC Deportivo La Coruña",
+          "puntos": 19,
+          "jugados": 17,
+          "ganados": 4,
+          "empatados": 7,
+          "perdidos": 6
+        },
+        {
+          "posicion": 14,
+          "equipo": "CA Osasuna",
+          "puntos": 19,
+          "jugados": 17,
+          "ganados": 5,
+          "empatados": 4,
+          "perdidos": 8
+        },
+        {
+          "posicion": 15,
+          "equipo": "Valencia CF",
+          "puntos": 17,
+          "jugados": 17,
+          "ganados": 4,
+          "empatados": 5,
+          "perdidos": 8
+        },
+        {
+          "posicion": 16,
+          "equipo": "Getafe CF",
+          "puntos": 16,
+          "jugados": 17,
+          "ganados": 4,
+          "empatados": 4,
+          "perdidos": 9
+        },
+        {
+          "posicion": 17,
+          "equipo": "RC Celta de Vigo",
+          "puntos": 14,
+          "jugados": 17,
+          "ganados": 2,
+          "empatados": 8,
+          "perdidos": 7
+        },
+        {
+          "posicion": 18,
+          "equipo": "Levante UD",
+          "puntos": 13,
+          "jugados": 17,
+          "ganados": 2,
+          "empatados": 7,
+          "perdidos": 8
+        },
+        {
+          "posicion": 19,
+          "equipo": "Elche CF",
+          "puntos": 12,
+          "jugados": 17,
+          "ganados": 2,
+          "empatados": 6,
+          "perdidos": 9
+        },
+        {
+          "posicion": 20,
+          "equipo": "Málaga CF",
+          "puntos": 5,
+          "jugados": 17,
+          "ganados": 0,
+          "empatados": 5,
+          "perdidos": 12
+        }
+      ]
+    },
+    "segunda": {
+      "noticias": [
+        {
+          "titular": "El Oviedo revoluciona su delantera: llega Arana, se van Morales y Mingo",
+          "resumen": "El Real Oviedo incorporó a Juan Carlos Arana, procedente del Racing de Santander, con contrato hasta junio de 2029, para reforzar un ataque castigado por la lesión de Chris Ramos. En sentido contrario, Víctor Mingo salió cedido al Racing de Ferrol hasta final de temporada y José Luis Morales dejó el club tras resolverse su contrato, después de solo siete partidos y ningún gol. Arana estaba citado para el regreso a los entrenamientos del lunes, con la vista puesta en el partido ante el Castellón.",
+          "fuente": "Cadena SER",
+          "enlace": "https://cadenaser.com/asturias/2026/12/28/el-oviedo-revoluciona-su-delantera-llega-arana-se-van-morales-y-mingo-radio-asturias/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Alejandro Pozo vuelve a sonar para el Cádiz",
+          "resumen": "Alejandro Pozo, actualmente en el ADO Den Haag, está en la lista del Cádiz para reforzar la banda derecha en enero y su fichaje es, según AS, «una posibilidad más que real». El futbolista de 27 años ya estuvo en la agenda cadista en verano y apenas ha jugado cuatro partidos desde septiembre en Países Bajos. Su posible regreso aportaría experiencia: suma 169 partidos en Segunda y más de 103 en Primera.",
+          "fuente": "AS",
+          "enlace": "https://as.com/futbol/segunda/alejandro-pozo-vuelvea-sonar-para-el-cadiz-f202612-n/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Gonzalo Petit podría salir del Cádiz rumbo al Real Madrid Castilla",
+          "resumen": "Según Matteo Moretto en Radio MARCA, recogido por La Gaceta de Cádiz, el Real Madrid está interesado en Gonzalo Petit para su filial y ya ha habido contactos entre las partes. El delantero uruguayo, cedido por el Betis al Cádiz, no ha tenido continuidad y su continuidad en el conjunto amarillo no está garantizada. Para que salga en enero, Cádiz y Betis tendrían que resolver antes la cesión actual.",
+          "fuente": "La Gaceta de Cádiz",
+          "enlace": "https://lagacetadecadiz.es/gonzalo-petit-podria-salir-del-cadiz-rumbo-al-real-madrid-castilla/",
+          "imagen": "https://lagacetadecadiz.es/wp-content/uploads/2026/10/petit-cadiz-3-1024x683.jpg",
+          "credito_imagen": "La Gaceta de Cádiz"
+        },
+        {
+          "titular": "El Leganés vuelve al trabajo mirando a Morata y al mercado",
+          "resumen": "El Leganés regresó el lunes por la tarde a los entrenamientos tras una semana de vacaciones, con solo 20 puntos y después de cerrar 2026 perdiendo 3-0 en El Molinón. Luis Carrión está pendiente de la evolución de Morata y Rubén Peña de cara al partido ante el Celta B del 4 de enero. En los despachos, el club busca al menos dos refuerzos invernales, con los laterales y el centro del campo como principales carencias.",
+          "fuente": "AS",
+          "enlace": "https://as.com/futbol/el-leganes-vuelve-al-trabajo-mirando-a-morata-y-al-mercado-f202612-n/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El Almería regresa al césped con dos ausencias en la enfermería",
+          "resumen": "El Almería volvió a entrenar tras el parón navideño para preparar el derbi ante el Granada, con la intención de cortar una racha de cuatro partidos sin ganar pese a mantenerse segundo en la clasificación. Daijiro Chirino y Quim Junyent seguían en la enfermería, mientras Rodrigo Ely continuaba trabajando en solitario y acercaba su reaparición tras tres meses sin competir. El equipo tenía previsto entrenar también el 31 de diciembre y el 1 de enero antes de viajar a Granada.",
+          "fuente": "AS",
+          "enlace": "https://as.com/futbol/segunda/el-almeria-regresa-al-cesped-con-dos-ausencias-en-la-enfermeria-f202612-n/",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ],
+      "clasificacion": [
+        {
+          "posicion": 1,
+          "equipo": "CD Castellón",
+          "puntos": 46,
+          "jugados": 19,
+          "ganados": 14,
+          "empatados": 4,
+          "perdidos": 1
+        },
+        {
+          "posicion": 2,
+          "equipo": "UD Almería",
+          "puntos": 39,
+          "jugados": 19,
+          "ganados": 12,
+          "empatados": 3,
+          "perdidos": 4
+        },
+        {
+          "posicion": 3,
+          "equipo": "Burgos CF",
+          "puntos": 33,
+          "jugados": 19,
+          "ganados": 10,
+          "empatados": 3,
+          "perdidos": 6
+        },
+        {
+          "posicion": 4,
+          "equipo": "SD Eibar",
+          "puntos": 32,
+          "jugados": 19,
+          "ganados": 9,
+          "empatados": 5,
+          "perdidos": 5
+        },
+        {
+          "posicion": 5,
+          "equipo": "RCD Mallorca",
+          "puntos": 32,
+          "jugados": 19,
+          "ganados": 8,
+          "empatados": 8,
+          "perdidos": 3
+        },
+        {
+          "posicion": 6,
+          "equipo": "Granada CF",
+          "puntos": 32,
+          "jugados": 19,
+          "ganados": 9,
+          "empatados": 5,
+          "perdidos": 5
+        },
+        {
+          "posicion": 7,
+          "equipo": "Girona FC",
+          "puntos": 31,
+          "jugados": 19,
+          "ganados": 9,
+          "empatados": 4,
+          "perdidos": 6
+        },
+        {
+          "posicion": 8,
+          "equipo": "Córdoba CF",
+          "puntos": 30,
+          "jugados": 19,
+          "ganados": 9,
+          "empatados": 3,
+          "perdidos": 7
+        },
+        {
+          "posicion": 9,
+          "equipo": "Real Valladolid",
+          "puntos": 28,
+          "jugados": 19,
+          "ganados": 8,
+          "empatados": 4,
+          "perdidos": 7
+        },
+        {
+          "posicion": 10,
+          "equipo": "Real Sporting de Gijón",
+          "puntos": 28,
+          "jugados": 19,
+          "ganados": 8,
+          "empatados": 4,
+          "perdidos": 7,
+          "destacado": true
+        },
+        {
+          "posicion": 11,
+          "equipo": "UD Las Palmas",
+          "puntos": 27,
+          "jugados": 19,
+          "ganados": 8,
+          "empatados": 3,
+          "perdidos": 8
+        },
+        {
+          "posicion": 12,
+          "equipo": "Real Oviedo",
+          "puntos": 26,
+          "jugados": 19,
+          "ganados": 7,
+          "empatados": 5,
+          "perdidos": 7
+        },
+        {
+          "posicion": 13,
+          "equipo": "CE Sabadell FC",
+          "puntos": 25,
+          "jugados": 19,
+          "ganados": 5,
+          "empatados": 10,
+          "perdidos": 4
+        },
+        {
+          "posicion": 14,
+          "equipo": "CD Tenerife",
+          "puntos": 24,
+          "jugados": 19,
+          "ganados": 5,
+          "empatados": 9,
+          "perdidos": 5
+        },
+        {
+          "posicion": 15,
+          "equipo": "CD Eldense",
+          "puntos": 24,
+          "jugados": 19,
+          "ganados": 7,
+          "empatados": 3,
+          "perdidos": 9
+        },
+        {
+          "posicion": 16,
+          "equipo": "FC Andorra",
+          "puntos": 23,
+          "jugados": 19,
+          "ganados": 7,
+          "empatados": 2,
+          "perdidos": 10
+        },
+        {
+          "posicion": 17,
+          "equipo": "CD Leganés",
+          "puntos": 20,
+          "jugados": 19,
+          "ganados": 5,
+          "empatados": 5,
+          "perdidos": 9
+        },
+        {
+          "posicion": 18,
+          "equipo": "Albacete Balompié",
+          "puntos": 19,
+          "jugados": 19,
+          "ganados": 5,
+          "empatados": 4,
+          "perdidos": 10
+        },
+        {
+          "posicion": 19,
+          "equipo": "Real Sociedad B",
+          "puntos": 17,
+          "jugados": 19,
+          "ganados": 4,
+          "empatados": 5,
+          "perdidos": 10
+        },
+        {
+          "posicion": 20,
+          "equipo": "RC Celta Fortuna",
+          "puntos": 16,
+          "jugados": 19,
+          "ganados": 3,
+          "empatados": 7,
+          "perdidos": 9
+        },
+        {
+          "posicion": 21,
+          "equipo": "Cádiz CF",
+          "puntos": 15,
+          "jugados": 19,
+          "ganados": 3,
+          "empatados": 6,
+          "perdidos": 10
+        },
+        {
+          "posicion": 22,
+          "equipo": "AD Ceuta FC",
+          "puntos": 7,
+          "jugados": 19,
+          "ganados": 1,
+          "empatados": 4,
+          "perdidos": 14
+        }
+      ]
+    },
+    "champions": {
+      "noticias": [
+        {
+          "titular": "El reloj del mercado europeo hace 'tic-tac' hasta el 4 de febrero: tres fichas más para la UEFA y a correr, que cierra a las 23:59",
+          "resumen": "Los clubes europeos podrán comunicar hasta tres nuevas incorporaciones en su Lista A hasta las 23:59 del 4 de febrero de 2027, una vez finalizada la fase de liga y antes de las eliminatorias. Se mantiene el límite de 25 futbolistas y la cuota de ocho jugadores formados localmente. En la Champions están implicados cinco clubes españoles: Barcelona, Real Madrid, Atlético de Madrid, Villarreal y Betis.",
+          "fuente": "Elfichaje.com",
+          "enlace": "https://elfichaje.com/2026/12/28/el-reloj-del-mercado-europeo-hace-tic-tac-hasta-el-4-de-febrero-tres-fichas-mas-para-la-uefa-y-a-correr-que-cierra-a-las-2359/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Entradas de Sporting y Barcelona, agotadas",
+          "resumen": "El Sporting CP agotó las entradas para recibir al Barcelona el 20 de enero en la jornada 7 de la fase liga de la Champions, tres semanas antes del partido, según ClutchBrief citando a A Bola. Solo podría liberarse un pequeño número de localidades mediante el sistema Gameback. El Sporting llegará a esa cita octavo con 11 puntos y el Barcelona segundo con 15, tras seis jornadas.",
+          "fuente": "ClutchBrief",
+          "enlace": "https://clutchbrief.com/es/futbol/articulo/entradas-sporting-barcelona-agotadas",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ],
+      "clasificacion": [
+        {
+          "posicion": 1,
+          "equipo": "Real Madrid CF",
+          "puntos": 18,
+          "jugados": 6,
+          "ganados": 6,
+          "empatados": 0,
+          "perdidos": 0
+        },
+        {
+          "posicion": 2,
+          "equipo": "FC Barcelona",
+          "puntos": 15,
+          "jugados": 6,
+          "ganados": 5,
+          "empatados": 0,
+          "perdidos": 1
+        },
+        {
+          "posicion": 3,
+          "equipo": "Paris Saint-Germain FC",
+          "puntos": 14,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 2,
+          "perdidos": 0
+        },
+        {
+          "posicion": 4,
+          "equipo": "Como 1907",
+          "puntos": 13,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 1,
+          "perdidos": 1
+        },
+        {
+          "posicion": 5,
+          "equipo": "Real Betis Balompié",
+          "puntos": 13,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 1,
+          "perdidos": 1
+        },
+        {
+          "posicion": 6,
+          "equipo": "Borussia Dortmund",
+          "puntos": 13,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 1,
+          "perdidos": 1
+        },
+        {
+          "posicion": 7,
+          "equipo": "Liverpool FC",
+          "puntos": 12,
+          "jugados": 6,
+          "ganados": 4,
+          "empatados": 0,
+          "perdidos": 2
+        },
+        {
+          "posicion": 8,
+          "equipo": "Sporting Clube de Portugal",
+          "puntos": 11,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 2,
+          "perdidos": 1
+        },
+        {
+          "posicion": 9,
+          "equipo": "Arsenal FC",
+          "puntos": 11,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 2,
+          "perdidos": 1
+        },
+        {
+          "posicion": 10,
+          "equipo": "Aston Villa FC",
+          "puntos": 10,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 1,
+          "perdidos": 2
+        },
+        {
+          "posicion": 11,
+          "equipo": "Manchester City FC",
+          "puntos": 10,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 1,
+          "perdidos": 2
+        },
+        {
+          "posicion": 12,
+          "equipo": "Galatasaray SK",
+          "puntos": 10,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 1,
+          "perdidos": 2
+        },
+        {
+          "posicion": 13,
+          "equipo": "FC Internazionale Milano",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 14,
+          "equipo": "FC Porto",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 15,
+          "equipo": "Club Brugge KV",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 16,
+          "equipo": "Villarreal CF",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 3,
+          "empatados": 0,
+          "perdidos": 3
+        },
+        {
+          "posicion": 17,
+          "equipo": "Fenerbahçe SK",
+          "puntos": 9,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 3,
+          "perdidos": 1
+        },
+        {
+          "posicion": 18,
+          "equipo": "FC Bayern München",
+          "puntos": 8,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 2,
+          "perdidos": 2
+        },
+        {
+          "posicion": 19,
+          "equipo": "Club Atlético de Madrid",
+          "puntos": 8,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 2,
+          "perdidos": 2
+        },
+        {
+          "posicion": 20,
+          "equipo": "Manchester United FC",
+          "puntos": 8,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 2,
+          "perdidos": 2
+        },
+        {
+          "posicion": 21,
+          "equipo": "FK Shakhtar Donetsk",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 22,
+          "equipo": "LASK Linz",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 23,
+          "equipo": "VfB Stuttgart",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 24,
+          "equipo": "Viking FK",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 25,
+          "equipo": "SSC Napoli",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 26,
+          "equipo": "RB Leipzig",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 27,
+          "equipo": "Lille OSC",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 28,
+          "equipo": "FK Bodø/Glimt",
+          "puntos": 7,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 1,
+          "perdidos": 3
+        },
+        {
+          "posicion": 29,
+          "equipo": "AS Roma",
+          "puntos": 6,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 3,
+          "perdidos": 2
+        },
+        {
+          "posicion": 30,
+          "equipo": "Racing Club de Lens",
+          "puntos": 6,
+          "jugados": 6,
+          "ganados": 2,
+          "empatados": 0,
+          "perdidos": 4
+        },
+        {
+          "posicion": 31,
+          "equipo": "PSV",
+          "puntos": 5,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 2,
+          "perdidos": 3
+        },
+        {
+          "posicion": 32,
+          "equipo": "SK Slavia Praha",
+          "puntos": 4,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 1,
+          "perdidos": 4
+        },
+        {
+          "posicion": 33,
+          "equipo": "PAE AEK",
+          "puntos": 4,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 1,
+          "perdidos": 4
+        },
+        {
+          "posicion": 34,
+          "equipo": "Feyenoord Rotterdam",
+          "puntos": 3,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 0,
+          "perdidos": 5
+        },
+        {
+          "posicion": 35,
+          "equipo": "Sabah FK",
+          "puntos": 3,
+          "jugados": 6,
+          "ganados": 1,
+          "empatados": 0,
+          "perdidos": 5
+        },
+        {
+          "posicion": 36,
+          "equipo": "ŠK Slovan Bratislava",
+          "puntos": 0,
+          "jugados": 6,
+          "ganados": 0,
+          "empatados": 0,
+          "perdidos": 6
+        }
+      ]
+    },
+    "copa": {
+      "noticias": [
+        {
+          "titular": "El CE Europa no dará entradas al Real Madrid y el club blanco hace igual con el Castilla",
+          "resumen": "El CE Europa comunicó al Real Madrid que no podrá ofrecer entradas a la afición visitante en los octavos de Copa en el Nou Sardenya, por motivos de aforo y seguridad: el estadio quedará en 3.420 espectadores, por debajo de sus más de 4.000 socios, por la instalación del VAR y los protocolos de un partido de alto riesgo. El club blanco respondió no vendiendo localidades a la afición escapulada para el Real Madrid Castilla–Europa del 2 de enero en Primera RFEF.",
+          "fuente": "IUSPORT",
+          "enlace": "https://iusport.com/art/153359/el-ce-europa-no-dara-entradas-al-real-madrid-y-el-club-blanco-hace-igual-con-el-castilla",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "La Copa del Rey Mapfre definirá sus cuartos de final el viernes 8 de enero",
+          "resumen": "La RFEF confirmó que el sorteo de cuartos de final se celebrará el viernes 8 de enero a las 13:00 en la Ciudad del Fútbol de Las Rozas, con los ocho vencedores de los octavos del 5, 6 y 7 de enero. Los clasificados se repartirán en tantos bombos como categorías queden representadas, priorizando cruces entre divisiones distintas, y los cuartos serán a partido único antes de unas semifinales a ida y vuelta.",
+          "fuente": "RFEF",
+          "enlace": "https://rfef.es/es/noticias/la-copa-del-rey-mapfre-definira-sus-cuartos-de-final-el-viernes-8-de-enero",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Castalia se prepara para una noche de Copa 35 años después",
+          "resumen": "El Castellón hizo oficiales los precios para los octavos ante el Real Betis del jueves 7 de enero a las 19:00 en Castalia, con venta para abonados desde este lunes y general desde el 31 de diciembre. El público general pagará entre 27,50 y 50 euros y la afición bética dispondrá de 300 entradas a 35 euros, en la primera presencia albinegra en octavos en 35 años.",
+          "fuente": "Cadena SER",
+          "enlace": "https://cadenaser.com/comunitat-valenciana/2026/12/28/castalia-se-prepara-para-una-noche-de-copa-35-anos-despues-radio-castellon/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "LAS ENTRADAS PARA LA VISITA AL CD TENERIFE EN LA COPA DEL REY A LA VENTA ESTE LUNES DESDE LAS 12 HORAS",
+          "resumen": "El Sevilla FC puso a la venta este lunes 28 de diciembre las 230 entradas visitantes enviadas por el CD Tenerife, a 30 euros, para los octavos del 7 de enero en el Heliodoro Rodríguez López. Ante la alta demanda, la adquisición se hace por inscripción con posible sorteo hasta el 29 de diciembre a las 23:59.",
+          "fuente": "Sevilla FC",
+          "enlace": "https://sevillafc.es/actualidad/noticias/entradas-visitante-cd-tenerife-sevilla-fc-octavos-copa-rey-2026-2027",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ]
+    },
+    "politica": {
+      "noticias": [
+        {
+          "titular": "Las fuerzas de izquierdas y el PNV trasladan al Rey su temor a un Gobierno con Vox",
+          "resumen": "En la primera jornada de la ronda de consultas de Felipe VI, Frente Amplio, Compromís y PNV trasladaron al monarca su rechazo a un Ejecutivo que dependa de Vox, que Ada Colau calificó, según El País, de «amenaza real para la democracia». UPN confirmó que respaldará la investidura de Alberto Núñez Feijóo, mientras Coalición Canaria seguía esperando la llamada del líder popular para definir su voto. ERC, EH Bildu, Junts, Adelante Andalucía y BNG no acudieron a Zarzuela, y este martes será el turno de Vox, PSOE y PP.",
+          "fuente": "El País",
+          "enlace": "https://elpais.com/espana/2026-12-28/las-fuerzas-de-izquierdas-y-el-pnv-trasladan-al-rey-su-temor-a-un-gobierno-con-vox.html",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Feijóo pide \"contención\" ante el ataque de Trump a Cuba, Vox lo respalda y la izquierda lo condena",
+          "resumen": "El ataque de Estados Unidos a Cuba dividió a los partidos españoles: según Demócrata, Feijóo pidió «contención y respeto al Derecho Internacional» sin condenar expresamente la operación, mientras Santiago Abascal respaldó cualquier acción que limite la capacidad ofensiva del régimen cubano. PSOE, Sumar, IU, ERC, BNG, Compromís y Frente Amplio condenaron la intervención y reclamaron respeto a la soberanía cubana y a la legalidad internacional.",
+          "fuente": "Demócrata",
+          "enlace": "https://www.democrata.es/politica/reacciones-politicas-espana-ataque-estados-unidos-cuba/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Coalición Canaria alerta de que el recorte propuesto para los grupos del Congreso puede afectar a su personal",
+          "resumen": "Coalición Canaria y Municipalistas Primero Canarias advirtieron de que los grupos minoritarios podrían quedarse «prácticamente sin personal» si prospera la propuesta de PP y Vox de reducir a la mitad la asignación fija de cada grupo y aumentar la parte por diputado. La asignación fija de referencia era de 30.346,72 euros mensuales por grupo, según Capital, y la decisión quedó aplazada a la reunión de la Mesa del Congreso del 7 de enero de 2027. El PP defiende el cambio como un reparto más equitativo.",
+          "fuente": "Capital",
+          "enlace": "https://capital.es/actualidad/coalicion-canaria-alerta-de-que-el-recorte-propuesto-para-los-grupos-del-congreso-puede-afectar-a-su-personal/244844/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "EH Bildu, Esquerra y BNG forman un solo grupo en el Senado, el tercero de la Cámara, para hacer oposición a PP y Vox",
+          "resumen": "EH Bildu, ERC y BNG acordaron constituir en el Senado el grupo conjunto «Naciones por la Soberanía», integrado por 12 senadores y tercero en representación de la Cámara Alta, según informaron las tres formaciones. Las tres fuerzas presentan la alianza como una coordinación estable para ejercer una oposición firme al futuro Gobierno de PP y Vox y defender el autogobierno, las lenguas propias y los derechos sociales.",
+          "fuente": "Diario Red",
+          "enlace": "https://www.diario-red.com/espana/eh-bildu-esquerra-bng-forman-solo-grupo-senado-tercero-camara-hacer-oposicion-pp-vox/20261227191622082687.html",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Òmnium pide a Illa defender el catalán y la escuela",
+          "resumen": "El presidente de Òmnium Cultural, Xavier Antich, reclamó a Salvador Illa un «compromiso valiente y ambicioso» en defensa del autogobierno y del catalán ante un posible Gobierno de PP y Vox, según Demócrata a partir de un comunicado de la entidad. Antich trasladó también su preocupación por los planes que atribuye al futuro Ejecutivo sobre el catalán en la escuela y pidió un frente común de instituciones, sociedad civil y ciudadanía.",
+          "fuente": "Demócrata",
+          "enlace": "https://www.democrata.es/actualidad/omnium-reclama-a-illa-una-defensa-ambiciosa-del-autogobierno-y-del-catalan-ante-pp-y-vox/",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ]
+    },
+    "espana": {
+      "noticias": [
+        {
+          "titular": "Evacuado un tren de alta velocidad de la ruta Barcelona-Madrid tras chocar con unos jabalíes",
+          "resumen": "Los Bomberos de la Generalitat evacuaron a los 461 pasajeros de un tren Ouigo Barcelona-Madrid que chocó con dos jabalíes a la altura de Subirats poco antes de las diez de la noche del domingo, sin que se produjeran heridos. El transbordo a otro tren concluyó hacia las cuatro de la madrugada del lunes y la prealerta del plan Ferrocat se cerró poco después de las seis. El tráfico ferroviario no se cortó, al habilitarse un paso alternativo por otra vía.",
+          "fuente": "El País",
+          "enlace": "https://elpais.com/espana/catalunya/2026-12-28/evacuado-un-tren-de-alta-velocidad-de-la-ruta-barcelona-madrid-tras-chocar-con-unos-jabalies.html",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "La AEMPS ordena retirar 'Viltalfer' por contener tadalafilo y sildenafilo sin declarar en el etiquetado",
+          "resumen": "La Agencia Española de Medicamentos y Productos Sanitarios ordenó el cese de comercialización y la retirada de «Viltalfer», vendido como producto natural pese a contener tadalafilo y sildenafilo no declarados en el etiquetado. La AEMPS advierte de que su consumo puede causar daños graves y reacciones adversas, especialmente cardiovasculares, por las contraindicaciones e interacciones de ambos principios activos.",
+          "fuente": "Infosalus",
+          "enlace": "https://www.infosalus.com/farmacia/noticia-aemps-ordena-retirar-viltalfer-contener-tadalafilo-sildenafilo-declarar-etiquetado-20261228125516.html",
+          "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261228125516_690.jpg",
+          "credito_imagen": "AEMPS"
+        },
+        {
+          "titular": "El Ibex cierra plano, con una subida del 0,03%, y salva los 19.500 puntos tras el ataque a Cuba",
+          "resumen": "El Ibex 35 cerró el lunes con una subida del 0,03%, hasta los 19.537,6 puntos, en una sesión marcada por el bombardeo estadounidense de una instalación del puerto de La Habana. Analistas de Bankinter y Renta 4 citados por Capital consideran limitado el impacto económico directo, aunque advierten de un nuevo foco de riesgo e incertidumbre. Repsol encabezó las subidas del selectivo, con un 1,5%, y Amadeus registró la mayor caída, del 1,57%.",
+          "fuente": "Capital",
+          "enlace": "https://capital.es/economia/mercados-e-inversion/el-ibex-cierra-plano-con-una-subida-del-0-03-y-salva-los-19-500-puntos-tras-el-ataque-a-cuba/244876",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "El precio medio del suelo urbano aumentó un 22,7% en el tercer trimestre",
+          "resumen": "El precio medio del metro cuadrado de suelo urbano se situó en 205,92 euros en el tercer trimestre de 2026, un 22,7% más que un año antes, según datos del Ministerio de Vivienda y Agenda Urbana consultados por Europa Press. En los municipios de más de 50.000 habitantes alcanzó los 422,49 euros, mientras las transacciones de suelo bajaron un 4,8% interanual, hasta 7.112 operaciones.",
+          "fuente": "DiarioFinanciero",
+          "enlace": "https://diariofinanciero.com/el-precio-medio-del-suelo-urbano-aumento-un-227-en-el-tercer-trimestre/",
+          "imagen": "",
+          "credito_imagen": ""
+        },
+        {
+          "titular": "Navidades de récord en Barcelona: nunca antes se había visto algo igual a estas alturas del año",
+          "resumen": "Barcelona batió su récord de temperatura máxima de diciembre al alcanzar 22,6 grados a las 22.24 horas de la noche de Navidad, según el Servicio Meteorológico de Cataluña y el Observatorio Fabra citados por la Cadena SER. La marca supera los 22,4 grados del 31 de diciembre de 2022 en los 113 años de historia de la estación. El calor fue general en el Mediterráneo, con más de 26 grados en La Aldea de San Nicolás (Las Palmas), en contraste con las nieblas frías del interior.",
+          "fuente": "Cadena SER",
+          "enlace": "https://cadenaser.com/nacional/2026/12/28/navidades-de-record-en-barcelona-nunca-antes-se-habia-visto-algo-igual-a-estas-alturas-del-ano-cadena-ser/",
+          "imagen": "",
+          "credito_imagen": ""
+        }
+      ]
+    }
+  }
+}
